@@ -110,6 +110,18 @@ body .about-header .about-image img {
   filter: invert(1);
 }
 
+// Signature artwork: swap to the light-ink file on the charcoal ground.
+// Quarto layers the dark bundle over the light one instead of replacing it, so
+// the light bundle's "hide .sig-ink-light" rule is still live here — undo it
+// with a more specific selector rather than relying on stylesheet order.
+.bw-signature .sig-ink-dark {
+  display: none;
+}
+
+body.quarto-dark .bw-signature .sig-ink-light {
+  display: inline;
+}
+
 // Footer links
 .nav-footer {
   a,

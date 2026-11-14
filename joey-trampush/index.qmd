@@ -9,13 +9,6 @@ subtitle: |
 description-meta: "Joey W. Trampush, Ph.D., is a pediatric neuropsychologist and the founder and chief neuropsychologist at BrainWorkUp Neuropsychology, LLC."
 toc: false
 include-in-header: canonical-joey-trampush.html
-# aliases:
-#   - "trampush.html"
-#   - "about.html"
-#   - "../docs/about/joey-trampush/"
-#   - "joeytrampush.com/docs/trampush/"
-#   - "joeytrampush.com/docs/joey-trampush/"
-#   - "../docs/joey-trampush/"
 tags:
   - neuropsychology
   - Joey Trampush
@@ -111,6 +104,8 @@ My approach is grounded in the utilization of open-source data science tools, al
 
 #### Curriculum Vitae
 
+- [online](https://resume-request-form-cd-55a85ec211.netlify.app/)
+
 - [{{< fa file-pdf title="Download CV" >}}](/joey-trampush/cv.pdf)
 
 - [Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
@@ -127,9 +122,16 @@ neuropsychology practice, please visit the [[contact](/contact/index.qmd#online-
 
 Sincerely,
 
-![](jwt_phd.png){width=10em fig-alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"}
+::: {.bw-signature}
+![](jwt_phd.png){width=10em .sig-ink-dark fig-alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"}
+
+![](jwt_phd-light.png){width=10em .sig-ink-light fig-alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"}
+:::
 
 **Joey W. Trampush, PhD**\
 Chief Neuropsychologist\
 BrainWorkp Neuropsychology, LLC\
 CA License PSY29212
+
+
+

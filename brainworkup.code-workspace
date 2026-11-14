@@ -1,18 +1,18 @@
 {
   "folders": [
     {
-      "path": "."
-    }
+      "path": ".",
+    },
   ],
   "settings": {
     "deno.logFile": false,
-    "githubPullRequests.ignoredPullRequestBranches": [
-      "main"
-    ],
+    "githubPullRequests.ignoredPullRequestBranches": ["main"],
     "quarto.render.renderOnSave": true,
     "quarto.zotero.dataDir": "/Users/joey/Zotero",
     "editor.acceptSuggestionOnEnter": "on",
     "workbench.colorTheme": "FireFly Pro",
-    "workbench.iconTheme": "Monokai Pro Icons"
-  }
+    "workbench.iconTheme": "Monokai Pro Icons",
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.enabled": false,
+  },
 }

@@ -8,6 +8,11 @@ project:
     - "sitemap.xml"
     - "_headers"
     - "manifest.json" # Add PWA manifest
+    - "favicon-192x192.png" # icons named inside manifest.json
+    - "favicon-512x512.png"
+    - "favicon-maskable-512x512.png"
+    - "favicon-32x32.png"
+    - "apple-touch-icon.png"
   post-render:
     - post-render.js
 
@@ -27,7 +32,7 @@ website:
     disorders, autism, executive function, and forensic assessments in Southern
     California."
   image: "logo.webp"
-  favicon: "favicon_black.webp"
+  favicon: "favicon.ico"
   open-graph:
     locale: en_US
     site-name: "Brainworkup Neuropsychology"
@@ -217,7 +222,8 @@ format:
       - _includes/head-scripts.html
       - text: |
           <!-- PWA Manifest -->
-          <link rel="manifest" href="manifest.json">
+          <link rel="manifest" href="/manifest.json">
+          <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
           <meta name="theme-color" content="#26282e">
           <script src="/fix-regex.js" defer></script>
           <script src="/header-enhanced.js" defer></script>

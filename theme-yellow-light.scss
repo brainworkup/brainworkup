@@ -95,6 +95,11 @@ main a:not(.btn):hover {
   border-left: 5px solid $bw-yellow;
 }
 
+// Signature artwork: dark ink on the light ground, light ink on the dark one
+.bw-signature .sig-ink-light {
+  display: none;
+}
+
 // Footer matches the navbar
 .nav-footer {
   a,
