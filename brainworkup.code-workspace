@@ -14,5 +14,8 @@
     "workbench.iconTheme": "Monokai Pro Icons",
     "editor.inlineSuggest.edits.allowCodeShifting": "never",
     "editor.inlineSuggest.enabled": false,
+    "workbench.colorCustomizations": {
+      "statusBar.border": "#4267d7"
+    },
   },
 }

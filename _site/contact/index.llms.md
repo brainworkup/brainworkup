@@ -8,29 +8,23 @@ Take the first step toward understanding your or your child’s learning, attent
 
 [Book Your Free Consultation Now](#calendar) [(213) 495-1155](tel:2134951155)
 
-## How It Works: Our Simple 3-Step Process
+## Evaluation Process
 
 ### 1. Free Consultation
 
 Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.
 
-**Timeline:** Same week availability
-
 ### 2. Assessment
 
 Complete comprehensive testing tailored to your specific concerns (typically 4-8 hours across multiple sessions).
-
-**Timeline:** 1-2 weeks after consultation
 
 ### 3. Results & Action Plan
 
 Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.
 
-**Timeline:** 2-3 weeks after testing
-
-> **IMPORTANT:**
+> **NOTE:**
 >
-> We respond to all inquiries within 24-48 hours during business days.
+> We aim to respond to all inquiries within 24-48 hours on business days.
 
 ## Two Easy Ways to Schedule Your Consultation
 
@@ -50,7 +44,7 @@ Prefer we contact you? Complete this brief form and we’ll reach out to schedul
 
 [Complete Inquiry Form →](https://forms.gle/UNx9qUcihytE63qt5)
 
-**What happens next:** After submitting the form, you’ll receive confirmation within 24-48 hours with available consultation times.
+**What happens next:** We will reply with available consultation times.
 
 ## Contact Information
 
@@ -59,25 +53,15 @@ Prefer we contact you? Complete this brief form and we’ll reach out to schedul
 
 ## Office Locations
 
-We have two office locations for in-person testing visits. Both office are located inside BizHaus.
+We have two office locations, in Marina del Rey and El Segundo, for in-person testing appointments. Both are inside the BizHaus Coworking and Private Office Space.
 
-**Marina del Rey**\
-4136 Del Rey Avenue\
-Suite 661\
-Marina del Rey, CA 90292\
+**Brainworkup Marina del Rey**\
+4223 Glencoe Ave.\
+Suite C215\
+Marina del Rey, CA 90292
 
-## Additional Services
-
-### Telemedicine Options
-
-We offer telemedicine services for the initial consultation and feedback sessions. In-person testing is typically required for the assessment portion.
-
-### Testing at Home
-
-In some cases, we can provide testing services at your home or place of residence for an additional fee. Please inquire during your consultation.
-
-## Insurance & Fees
-
-While we don’t accept direct insurance payments, we provide detailed documentation that many clients successfully submit for out-of-network reimbursement. Assessment costs typically range from \$2,000-\$7,000 depending on complexity and specific needs.
+**Brainworkup El Segundo**\
+1730 E. Holly Ave.\
+El Segundo, CA 90245
 
 Back to top

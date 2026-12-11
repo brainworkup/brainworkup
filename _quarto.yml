@@ -54,8 +54,6 @@ website:
       disorders, autism, executive function, and forensic assessments in
       Southern California."
     image: "preview.png"
-    image-width: 1200
-    image-height: 630
   site-url: "https://brainworkup.org"
   site-path: "/"
   repo-url: https://github.com/brainworkup/brainworkup
@@ -87,8 +85,6 @@ website:
   page-footer:
     left: |
       MIT Licensed | Copyright © 2017-present Joey Trampush | BrainWorkup, LLC
-
-      [![](/logo-150.webp){fig-alt="BrainWorkup" width=75px}](https://brainworkup.org)
     center:
       - text: "About"
         href: joey-trampush/index.qmd
@@ -138,19 +134,19 @@ website:
       - icon: envelope
         text: "**info@brainworkup.org**"
         href: mailto:info@brainworkup.org
-    tools:
-      - icon: github
-        href: https://github.com/brainworkup/brainworkup/
-        aria-label: Github
-      - icon: twitter
-        href: https://twitter.com/brainworkup/
-        aria-label: Twitter
-      - icon: instagram
-        href: https://instagram.com/brainworkup/
-        aria-label: Instagram
-      - icon: linkedin
-        aria-label: LinkedIn
-        href: https://www.linkedin.com/in/joey-trampush-brainworkup/
+    # tools:
+    #   - icon: github
+    #     href: https://github.com/brainworkup/brainworkup/
+    #     aria-label: Github
+    #   - icon: twitter
+    #     href: https://twitter.com/brainworkup/
+    #     aria-label: Twitter
+    #   - icon: instagram
+    #     href: https://instagram.com/brainworkup/
+    #     aria-label: Instagram
+    #   - icon: linkedin
+    #     aria-label: LinkedIn
+    #     href: https://www.linkedin.com/in/joey-trampush-brainworkup/
 
   sidebar:
     - id: about

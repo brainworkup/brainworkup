@@ -27,6 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
     email: "info@brainworkup.org",
     address: {
       "@type": "PostalAddress",
+      streetAddress: "4223 Glencoe Ave Suite C215",
       addressLocality: "Marina Del Rey",
       addressRegion: "CA",
       postalCode: "90292",
@@ -34,8 +35,8 @@ document.addEventListener("DOMContentLoaded", function () {
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 33.9802893,
-      longitude: -118.4517449,
+      latitude: 33.9874454,
+      longitude: -118.4418865,
     },
     areaServed: [
       {

@@ -2,7 +2,7 @@
 title: "Contact Us"
 title-meta: "Contact a Neuropsychologist in Los Angeles | BrainWorkup"
 description: >
-  Schedule your free 30-minute consultation with BrainWorkup Neuropsychology in Los Angeles. Call (213) 495-1155 or submit an online inquiry.
+  Schedule your free 15-minute consultation with brainworkup in Los Angeles. Call (213) 495-1155 or submit an online inquiry.
 keywords:
   - contact neuropsychologist Los Angeles
   - schedule neuropsychological evaluation
@@ -32,8 +32,6 @@ tags:
 ---
 
 ::: {.hero-contact .bw-panel-accent style="padding: 25px; border-radius: 8px; margin-bottom: 30px;"}
-<!-- ## Get Answers: Free 30-Minute Consultation {style="color: #143561ff; margin-top: 0;"} -->
-
 Take the first step toward understanding your or your child's learning, attention, or cognitive challenges. Our no-obligation consultation helps determine if our assessment services are the right fit for your needs.
 
 ::: {style="display: flex; gap: 20px; flex-wrap: wrap; margin: 20px 0;"}
@@ -42,34 +40,28 @@ Take the first step toward understanding your or your child's learning, attentio
 :::
 :::
 
-## How It Works: Our Simple 3-Step Process
+## Evaluation Process
 
 ::: {style="display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 30px;"}
 ::: {style="flex: 1; min-width: 250px; padding: 20px; border-radius: 8px;"}
 ### 1. Free Consultation {style="margin-top: 0;"}
 Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.
-
-**Timeline:** Same week availability
 :::
 
 ::: {style="flex: 1; min-width: 250px; padding: 20px; border-radius: 8px;"}
 ### 2. Assessment {style="margin-top: 0;"}
 Complete comprehensive testing tailored to your specific concerns (typically 4-8 hours across multiple sessions).
-
-**Timeline:** 1-2 weeks after consultation
 :::
 
 ::: {style="flex: 1; min-width: 250px; padding: 20px; border-radius: 8px;"}
 ### 3. Results & Action Plan {style="margin-top: 0;"}
 Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.
-
-**Timeline:** 2-3 weeks after testing
 :::
 :::
 
-::: {.callout-important appearance="simple"}
-## Quick Response Guarantee
-We respond to all inquiries within 24-48 hours during business days.
+::: {.callout-note appearance="simple"}
+## Response Time
+We aim to respond to all inquiries within 24-48 hours on business days.
 :::
 
 ## Two Easy Ways to Schedule Your Consultation
@@ -89,7 +81,7 @@ Prefer we contact you? Complete this brief form and we'll reach out to schedule:
 ::: {.bw-panel style="padding: 20px; border-radius: 8px; margin-bottom: 30px;"}
 <a href="https://forms.gle/UNx9qUcihytE63qt5" class="btn btn-primary btn-lg" style="padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-bottom: 15px;">Complete Inquiry Form →</a>
 
-**What happens next:** After submitting the form, you'll receive confirmation within 24-48 hours with available consultation times.
+**What happens next:** We will reply with available consultation times.
 :::
 
 ## Contact Information
@@ -99,25 +91,17 @@ Prefer we contact you? Complete this brief form and we'll reach out to schedule:
 
 ## Office Locations
 
-We have two office locations for in-person testing visits. Both office are located inside BizHaus.
+We have two office locations, in Marina del Rey and El Segundo, for in-person testing appointments. Both are inside the BizHaus Coworking and Private Office Space.
 
-**Marina del Rey**\
-4136 Del Rey Avenue\
-Suite 661\
-Marina del Rey, CA 90292\
+**Brainworkup Marina del Rey**\
+4223 Glencoe Ave.\
+Suite C215\
+Marina del Rey, CA 90292
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.507752037753!2d-118.44124318478369!3d33.98028588062893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2ba3713c9d4c7%3A0x7e2b1a2e5f23d79c!2s4136%20Del%20Rey%20Ave%2C%20Marina%20Del%20Rey%2C%20CA%2090292%2C%20USA!5e0!3m2!1sen!2s!4v1662032749326!5m2!1sen!2s" width="100%" height="450" style="border:0; border-radius: 8px; margin-top: 15px;" allowfullscreen="" loading="lazy"></iframe>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.1980876594735!2d-118.44188650000001!3d33.9874454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2ba88bfac6f99%3A0x1b35c32b5edd5280!2sBizHaus%20Coworking%20%26%20Private%20Offices!5e0!3m2!1sen!2sus!4v1796988765659!5m2!1sen!2sus" width="100%" height="450" style="border:0; border-radius: 8px; margin-top: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-## Additional Services
+**Brainworkup El Segundo**\
+1730 E. Holly Ave.\
+El Segundo, CA 90245
 
-### Telemedicine Options
-
-We offer telemedicine services for the initial consultation and feedback sessions. In-person testing is typically required for the assessment portion.
-
-### Testing at Home
-
-In some cases, we can provide testing services at your home or place of residence for an additional fee. Please inquire during your consultation.
-
-## Insurance & Fees
-
-While we don't accept direct insurance payments, we provide detailed documentation that many clients successfully submit for out-of-network reimbursement. Assessment costs typically range from $2,000-$7,000 depending on complexity and specific needs.
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.798622628073!2d-118.397678!3d33.9205821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2b14c3de7c045%3A0x21793d351917872!2s1730%20E%20Holly%20Ave%2C%20El%20Segundo%2C%20CA%2090245!5e0!3m2!1sen!2sus!4v1796988713821!5m2!1sen!2sus" width="100%" height="450" style="border:0; border-radius: 8px; margin-top: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
