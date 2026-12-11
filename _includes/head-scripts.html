@@ -32,10 +32,28 @@
         .then(() => {
           botpressLoaded = true;
           removeListeners();
+          sizeLauncherWhenReady(40);
         })
         .catch(() => {
           botpressLoading = false;
         });
+    }
+
+    // The launcher may render inside Botpress's shadow root (div#fab-root), which
+    // page CSS cannot reach, so inject a size rule there once it exists.
+    function sizeLauncherWhenReady(tries) {
+      var host = document.getElementById("fab-root");
+      var root = host && host.shadowRoot;
+      if (root && !root.getElementById("bw-launcher-size")) {
+        var style = document.createElement("style");
+        style.id = "bw-launcher-size";
+        style.textContent =
+          ".bpw-floating-button{width:44px!important;height:44px!important;right:16px!important;bottom:16px!important;}" +
+          ".bpw-floating-button svg{width:20px!important;height:20px!important;}";
+        root.appendChild(style);
+        return;
+      }
+      if (tries > 0) setTimeout(() => sizeLauncherWhenReady(tries - 1), 500);
     }
 
     function onFirstInteraction() {
@@ -124,8 +142,10 @@
   .bpw-floating-button {
     background: var(--bpw-accent) !important;
     color: var(--bpw-accent-contrast) !important;
-    right: 24px !important;
-    bottom: 24px !important;
+    right: 16px !important;
+    bottom: 16px !important;
+    width: 44px !important;
+    height: 44px !important;
     box-shadow: 0 6px 18px rgba(43, 138, 120, 0.18) !important;
   }
 

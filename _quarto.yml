@@ -83,18 +83,7 @@ website:
         section: sec
         text: body
   page-footer:
-    left: |
-      MIT Licensed | Copyright © 2017-present Joey Trampush | BrainWorkup, LLC
-    center:
-      - text: "About"
-        href: joey-trampush/index.qmd
-      - text: "Services"
-        href: services/index.qmd
-      - text: "FAQ"
-        href: faq/index.qmd
-      - text: "Contact"
-        href: contact/index.qmd
-    right:
+    left:
       - icon: github
         href: https://github.com/brainworkup/brainworkup/
         aria-label: Github
@@ -107,6 +96,17 @@ website:
       - icon: linkedin
         aria-label: LinkedIn
         href: https://www.linkedin.com/in/joey-trampush-brainworkup/
+    center:
+      - text: "About"
+        href: joey-trampush/index.qmd
+      - text: "Services"
+        href: services/index.qmd
+      - text: "FAQ"
+        href: faq/index.qmd
+      - text: "Contact"
+        href: contact/index.qmd
+    right: |
+      MIT Licensed | Copyright © 2017-present Joey Trampush | BrainWorkup, LLC
 
   navbar:
     title: "**brainworkup**"
