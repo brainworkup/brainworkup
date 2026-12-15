@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -28,7 +28,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -39,22 +59,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js" defer></script>
 <script src="../site_libs/quarto-search/autocomplete-preset-algolia.umd.js" defer></script>
 <meta name="quarto:offset" content="../">
-<link href="../favicon_black.webp" rel="icon">
+<link href="../favicon.ico" rel="icon">
 <script src="../site_libs/cookie-consent/cookie-consent.js" defer></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c70ae112d27b0643d94f3d9fd17c8844.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-c70ae112d27b0643d94f3d9fd17c8844.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c70ae112d27b0643d94f3d9fd17c8844.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-265c159c8a8bac81d789f92790d5ce0e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-265c159c8a8bac81d789f92790d5ce0e.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js" defer></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e89e02008f3fac5f115b334ff7d1cb81.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-45fb6e9cef932e956da6d24e6bffdb1b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e89e02008f3fac5f115b334ff7d1cb81.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cd55f0cae16228eb84ec94578c45bae6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-421eec5d399fcc0fbc8e89db71c7c3d2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -153,13 +172,13 @@ cookieconsent.run({
 
 <!-- Botpress webchat (lazy-loaded to protect Core Web Vitals) -->
 <script>
-  (function () {
+  (() => {
     var botpressLoaded = false;
     var botpressLoading = false;
     var idleLoadDelayMs = 3500;
 
     function loadScript(src, defer) {
-      return new Promise(function (resolve, reject) {
+      return new Promise((resolve, reject) => {
         var script = document.createElement("script");
         script.src = src;
         if (defer) script.defer = true;
@@ -173,38 +192,33 @@ cookieconsent.run({
       if (botpressLoaded || botpressLoading) return;
       botpressLoading = true;
 
-      loadScript("https://cdn.botpress.cloud/webchat/v3.7/inject.js", true)
-        .then(function () {
-          // Branded webchat config — mirrors bot fd2a9000 (brainworkup agent bot).
-          // Palette: charcoal #34373f and logo yellow #f4e30c.
-          window.botpress.init({
-            botId: "fd2a9000-1fa3-4ef5-a900-9b234087cd44",
-            clientId: "e7d5bd67-5ce9-488a-97bf-f687eb188754",
-            configuration: {
-              botName: "BrainWorkup Assistant",
-              botDescription: "Ask about our services, conditions we evaluate, or how to get in touch.",
-              botAvatar: "https://brainworkup.org/favicon_black.webp",
-              website: { title: "brainworkup.org", link: "https://brainworkup.org" },
-              email: { title: "info@brainworkup.org", link: "mailto:info@brainworkup.org" },
-              phone: { title: "(213) 495-1155", link: "tel:+12134951155" },
-              color: "#34373f",
-              variant: "solid",
-              headerVariant: "solid",
-              themeMode: "light",
-              fontFamily: "inter",
-              radius: 2,
-              feedbackEnabled: false,
-              soundEnabled: false,
-              proactiveMessageEnabled: false,
-              conversationHistory: false
-            }
-          });
+      loadScript("https://cdn.botpress.cloud/webchat/v3.6/inject.js", true)
+        .then(() => loadScript("https://files.bpcontent.cloud/2026/03/30/05/20260330054847-0Z89JJKZ.js", true))
+        .then(() => {
           botpressLoaded = true;
           removeListeners();
+          sizeLauncherWhenReady(40);
         })
-        .catch(function () {
+        .catch(() => {
           botpressLoading = false;
         });
+    }
+
+    // The launcher may render inside Botpress's shadow root (div#fab-root), which
+    // page CSS cannot reach, so inject a size rule there once it exists.
+    function sizeLauncherWhenReady(tries) {
+      var host = document.getElementById("fab-root");
+      var root = host && host.shadowRoot;
+      if (root && !root.getElementById("bw-launcher-size")) {
+        var style = document.createElement("style");
+        style.id = "bw-launcher-size";
+        style.textContent =
+          ".bpw-floating-button{width:44px!important;height:44px!important;right:16px!important;bottom:16px!important;}" +
+          ".bpw-floating-button svg{width:20px!important;height:20px!important;}";
+        root.appendChild(style);
+        return;
+      }
+      if (tries > 0) setTimeout(() => sizeLauncherWhenReady(tries - 1), 500);
     }
 
     function onFirstInteraction() {
@@ -227,7 +241,7 @@ cookieconsent.run({
 
     function scheduleIdleLoad() {
       if ("requestIdleCallback" in window) {
-        requestIdleCallback(function () {
+        requestIdleCallback(() => {
           setTimeout(loadBotpress, idleLoadDelayMs);
         }, { timeout: 8000 });
       } else {
@@ -244,31 +258,31 @@ cookieconsent.run({
     }
   })();
 
-  // Quarto's search shortcut (f, /) checks document.activeElement — but the
-  // Botpress webchat input lives inside a shadow DOM, so activeElement is the
-  // host <div> while typing. Quarto then thinks no input is focused, opens the
-  // Algolia overlay and steals the caret mid-sentence. Trap window.quartoOpenSearch
-  // (assigned later by quarto-search.js) and no-op it while the chat has focus.
-  (function () {
-    function chatHasFocus() {
+  // Quarto opens search on f, /, or s keyup unless document.activeElement is a
+  // form field. The webchat composer lives in a shadow root (div#fab-root), so
+  // activeElement is the host <div> while typing and search steals the caret.
+  // Trap window.quartoOpenSearch (assigned later by quarto-search.js) and skip
+  // it while focus is in a text field inside any shadow root.
+  (() => {
+    function typingInShadowDom() {
       var el = document.activeElement;
-      if (!el) return false;
-      if (el.classList && el.classList.contains("bpChatContainer")) return true;
-      // version-drift fallback: focused shadow host containing the webchat composer
-      if (el.shadowRoot && el.shadowRoot.querySelector(".bpComposerInput, textarea")) return true;
-      return false;
+      if (!el || !el.shadowRoot) return false;
+      while (el.shadowRoot && el.shadowRoot.activeElement) {
+        el = el.shadowRoot.activeElement;
+      }
+      var tag = el.tagName.toLowerCase();
+      return tag === "textarea" || tag === "input" || tag === "select" || el.isContentEditable;
     }
-    var _openSearch = null;
+
+    var openSearch = null;
     Object.defineProperty(window, "quartoOpenSearch", {
       configurable: true,
-      get: function () {
-        return function () {
-          if (chatHasFocus()) return; // typing in webchat — don't steal focus to search
-          if (_openSearch) return _openSearch();
-        };
+      get: () => () => {
+        if (typingInShadowDom()) return;
+        if (openSearch) openSearch();
       },
-      set: function (fn) {
-        _openSearch = fn;
+      set: (fn) => {
+        openSearch = fn;
       }
     });
   })();
@@ -280,11 +294,11 @@ cookieconsent.run({
   .bpw-widget,
   .bpw-app,
   .bpw-window {
-    --bpw-accent: #34373f;
-    /* charcoal brand color */
+    --bpw-accent: #2B8A78;
+    /* primary brand */
     --bpw-accent-contrast: #ffffff;
     --bpw-header-bg: #ffffff;
-    --bpw-header-fg: #33373f;
+    --bpw-header-fg: #2b2b2b;
     --bpw-input-bg: #f7f9f9;
     --bpw-border-radius: 12px;
   }
@@ -293,9 +307,11 @@ cookieconsent.run({
   .bpw-floating-button {
     background: var(--bpw-accent) !important;
     color: var(--bpw-accent-contrast) !important;
-    right: 24px !important;
-    bottom: 24px !important;
-    box-shadow: 0 6px 18px rgba(52, 55, 63, 0.18) !important;
+    right: 16px !important;
+    bottom: 16px !important;
+    width: 44px !important;
+    height: 44px !important;
+    box-shadow: 0 6px 18px rgba(43, 138, 120, 0.18) !important;
   }
 
   /* Header and title */
@@ -381,7 +397,8 @@ cookieconsent.run({
 }
 </script>
 <!-- PWA Manifest -->
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#26282e">
 <script src="../fix-regex.js" defer=""></script>
 <script src="../header-enhanced.js" defer=""></script>
@@ -391,7 +408,9 @@ cookieconsent.run({
 <meta property="og:title" content="Brainworkup Neuropsychology | ADHD &amp; Learning Disorder Specialists">
 <meta property="og:description" content="Expert neuropsychological evaluations for ADHD, dyslexia, learning disorders, autism, executive function, and forensic assessments in Southern California.">
 <meta property="og:image" content="https://brainworkup.org/joey-trampush/jwt-fitted-512.jpg">
-<meta property="og:site_name" content="brainworkup">
+<meta property="og:site_name" content="Brainworkup Neuropsychology">
+<meta property="og:image:height" content="512">
+<meta property="og:image:width" content="768">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="Joey Trampush, PhD">
 <meta name="twitter:title" content="BrainWorkup Neuropsychology | ADHD &amp; Learning Disorder Specialists">
@@ -403,7 +422,7 @@ cookieconsent.run({
 <meta name="twitter:image:alt" content="Joey Trampush, PhD">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -426,6 +445,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -455,13 +475,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -545,16 +571,15 @@ cookieconsent.run({
         changeGiscusTheme();
       }
     };
-    const authorPrefersDark = false;
+    const authorPrefersDark = true;
     const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
     // Dark / light mode switch
     window.quartoToggleColorScheme = () => {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -569,15 +594,14 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title"><strong>brainworkup</strong></span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -598,11 +622,6 @@ cookieconsent.run({
     <a class="nav-link" href="../contact/index.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://docs.brainworkup.org"> <i class="bi bi-book-open" role="img" aria-label="Documentation">
-</i> 
-<span class="menu-text">Docs</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
@@ -617,14 +636,10 @@ cookieconsent.run({
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools tools-wide">
-    <a href="https://github.com/brainworkup/brainworkup/" title="" class="quarto-navigation-tool px-1" aria-label="Github"><i class="bi bi-github"></i></a>
-    <a href="https://twitter.com/brainworkup/" title="" class="quarto-navigation-tool px-1" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
-    <a href="https://instagram.com/brainworkup/" title="" class="quarto-navigation-tool px-1" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-    <a href="https://www.linkedin.com/in/joey-trampush-brainworkup/" title="" class="quarto-navigation-tool px-1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-    <a href="https://brainworkup.org/blog/index.xml" title="" class="quarto-navigation-tool px-1" aria-label="BWU Blog RSS"><i class="bi bi-rss"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
   <div id="quarto-announcement" data-announcement-id="2d62c687b731348f257991249cd33201" class="alert alert-warning hidden"><i class="bi bi-clipboard-check quarto-announcement-icon"></i><div class="quarto-announcement-content">
@@ -671,7 +686,7 @@ Keck School of Medicine of USC</p>
   </a>
 </div>
   </div>
-  <div class="about-contents"><main class="content column-page" id="quarto-document-content">
+  <div class="about-contents"><main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <section id="welcome" class="level2">
 <h2 data-anchor-id="welcome">Welcome <span class="emoji" data-emoji="wave">👋</span></h2>
@@ -723,6 +738,7 @@ Keck School of Medicine of USC</p>
 <section id="curriculum-vitae" class="level4">
 <h4 data-anchor-id="curriculum-vitae">Curriculum Vitae</h4>
 <ul>
+<li><p><a href="https://resume-request-form-cd-55a85ec211.netlify.app/">online</a></p></li>
 <li><p><a href="../joey-trampush/cv.pdf"><i class="fa-solid fa-file-pdf" title="Download CV" aria-label="file-pdf"></i></a></p></li>
 <li><p><a href="https://scholar.google.com/citations?user=uG4qu4IAAAAJ&amp;hl=en">Google Scholar</a></p></li>
 </ul>
@@ -733,7 +749,10 @@ Keck School of Medicine of USC</p>
 <h2 data-anchor-id="contact-me">Contact Me</h2>
 <p>My work offers a unique glimpse into the intersection of neuropsychology and neuroscience, providing valuable insights into the complex interactions of the human mind. If you would like to learn more about my work and our neuropsychology practice, please visit the [<a href="../contact/index.html#online-inquiry">contact</a>] page or send an e-mail to [<a href="mailto:info@brainworkup.org">info@brainworkup.org</a>].</p>
 <p>Sincerely,</p>
-<p><a href="jwt_phd.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="jwt_phd.png" class="img-fluid" style="width:10em" alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"></a></p>
+<div class="bw-signature">
+<p><a href="jwt_phd.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="jwt_phd.png" class="sig-ink-dark img-fluid" style="width:10em" alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"></a></p>
+<p><a href="jwt_phd-light.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="jwt_phd-light.png" class="sig-ink-light img-fluid" style="width:10em" alt="Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology"></a></p>
+</div>
 <p><strong>Joey W. Trampush, PhD</strong><br>
 Chief Neuropsychologist<br>
 BrainWorkp Neuropsychology, LLC<br>
@@ -760,15 +779,50 @@ if (!kPlatformMac) {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
@@ -836,11 +890,34 @@ if (!kPlatformMac) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/brainworkup\.org\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -849,15 +926,81 @@ if (!kPlatformMac) {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-            // target, if specified
-            link.setAttribute("target", "_blank");
-            if (link.getAttribute("rel") === null) {
+            // an explicit target wins over the site-wide setting
+            if (link.getAttribute("target") === null) {
+              link.setAttribute("target", "_blank");
+            }
+            if (link.getAttribute("rel") === null && opensNewContext(link)) {
               link.setAttribute("rel", "noopener");
             }
+          if (!link.classList.contains('no-external-icon')) {
             // default icon
             link.classList.add("external");
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -871,6 +1014,7 @@ if (!kPlatformMac) {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1033,44 +1177,54 @@ if (!kPlatformMac) {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1169,38 +1323,13 @@ if (!kPlatformMac) {
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>MIT Licensed | Copyright © 2017-present Joey Trampush | BrainWorkup, LLC</p>
-<p><a href="https://brainworkup.org"><img src="../logo-150.webp" class="img-fluid" alt="BrainWorkup" width="75"></a></p>
-</div>   
-    <div class="nav-footer-center">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="../joey-trampush/index.html">
-<p>About</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="../services/index.html">
-<p>Services</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="../faq/index.html">
-<p>FAQ</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="../contact/index.html">
-<p>Contact</p>
-</a>
-  </li>  
-</ul>
-    <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
-    <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/brainworkup/brainworkup/">
@@ -1227,7 +1356,34 @@ if (!kPlatformMac) {
     </a>
   </li>  
 </ul>
-    </div>
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../joey-trampush/index.html">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../services/index.html">
+<p>Services</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../faq/index.html">
+<p>FAQ</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../contact/index.html">
+<p>Contact</p>
+</a>
+  </li>  
+</ul>
+    <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
+    <div class="nav-footer-right">
+<p>MIT Licensed | Copyright © 2017-present Joey Trampush | BrainWorkup, LLC</p>
+</div>
   </div>
 </footer>
 <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});

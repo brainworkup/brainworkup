@@ -12,7 +12,7 @@ Answers to common questions about neuropsychological evaluations, ADHD testing, 
 
 ## Overview of the Practice
 
-BrainWorkup Neuropsychology, LLC is a pediatric and adult clinical neuropsychology practice. Our mission is to better educate our community about neurocognitive functioning and the importance of monitoring our own brain health. We are trained in developmental neuropsychology, and as such, have the capacity to evaluate anyone in any stage of life, from children to teens to older adults.
+**brainworkup** is a pediatric and forensic clinical neuropsychology practice. Our mission is to better educate our community about neurocognitive functioning and the importance of monitoring our own brain health. We are trained in developmental neuropsychology, and as such, have the capacity to evaluate anyone in any stage of life, from children to teens to older adults.
 
 Your initial evaluation will serve as a baseline benchmark of neurocognitive functioning. Any follow-up evaluations you undergo here or elsewhere can then be compared to your baseline results in order to track changes in neurocognitive functions over time. Serial evaluations are often of clinical value. Using these quantitative test instruments, we can evaluate the effects of a particular treatment, surgical procedure or passage of time; and monitor recovery, deterioration or stabilization of function. Importantly, we only use evidence-based tests grounded in contemporary neuroscientific research.
 
@@ -22,7 +22,7 @@ Performance on the neurocognitive tests that we use has remarkable predictive va
 
 ## What is a Neuropsychological Evaluation?
 
-Dr. Trampush contributed to this article explaining hat a neuropsychological evaluation is and why it is important:
+Dr. Trampush contributed to this article explaining why neuropsychological evaluations are important.
 
 - [**What Is Neuropsychological Testing?**](https://internalmedicine.usc.edu/blog/what-is-neuropsychological-testing/)
 
@@ -55,8 +55,6 @@ Following the evaluation, we will compile a detailed report integrating our find
 
 Our primary objective is to deliver comprehensive, evidence-based neuropsychological evaluations for children, adolescents, and adults. We excel in identifying and proposing solutions for a multitude of conditions, including but not limited to ADHD, learning disabilities such as dyslexia, autism spectrum disorders and more.
 
-Understanding and monitoring neurocognitive functioning in everyone is critical to improving health outcomes as a society. For these reasons, we want you to become an advocate of your own brain health. Our goal is to have this fundamental medical data be available to anyone of any age, easy to get, affordable to all, and part of your regular health record.
-
 ## Our Professional Services
 
 - **Comprehensive Neuropsychological Evaluations:** We conduct meticulous evaluations to determine cognitive strengths and weaknesses.
@@ -67,12 +65,15 @@ Understanding and monitoring neurocognitive functioning in everyone is critical 
 
 ## Fee Structure
 
-The cost for evaluations varies based on the services required. A standard pediatric neuropsychological evaluation may range from \$3,000-5,000 contingent upon referral questions and various other factors. Adult evaluations are usually, but not always, less time and costs. Pediatric and forensic work requires many additional hours. We encourage you to contact us for for further information tailored to your specific situation.
+| Evaluation type | Typical range   |
+|-----------------|-----------------|
+| Pediatric       | \$3,500–\$5,000 |
+| Forensic        | \$3,500–\$7,000 |
+| Adult ADHD      | \$2,500–\$4,500 |
 
-- **Phone:** (213) 495-1155\
-- **Email:** <info@brainworkup.org>
+Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
 
-The fee for intervention services and whether the intervention is a covered insurance benefit differ by the type of intervention and a patient’s specific insurance plan.
+The fee for intervention services, and whether that intervention is a covered insurance benefit, depends on the type of intervention and your specific insurance plan. For an estimate tailored to your situation, [contact us](../contact/).
 
 > **IMPORTANT:**
 >
@@ -94,6 +95,12 @@ In case your insurance company requires authorization for a neuropsychological e
 
 ### Payments
 
-We accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX. Payment is due at the time of service. We will provide you with a detailed “super bill” that you can submit to your insurance company for reimbursement. We recommend that you contact your insurance company to determine your out-of-network benefits.
+We accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX. Payment is due at the time of service.
+
+## Additional Services
+
+### Telemedicine and In-Person Testing
+
+We offer telemedicine for the initial consultation and feedback sessions, and in-person testing for the assessment itself. Occasionally, we can do the in-person testing at your home for an additional fee. Please inquire during your consultation.
 
 Back to top

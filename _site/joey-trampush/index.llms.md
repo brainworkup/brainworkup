@@ -41,6 +41,8 @@ As a researcher, I operate at the confluence of neuropsychology and genetics, st
 
 #### Curriculum Vitae
 
+- [online](https://resume-request-form-cd-55a85ec211.netlify.app/)
+
 - [](../joey-trampush/cv.pdf)
 
 - [Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
@@ -54,6 +56,8 @@ My work offers a unique glimpse into the intersection of neuropsychology and neu
 Sincerely,
 
 [![Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology](jwt_phd.png)](jwt_phd.png)
+
+[![Dr. Joey Trampush, Ph.D. — neuropsychologist at BrainWorkup Neuropsychology](jwt_phd-light.png)](jwt_phd-light.png)
 
 **Joey W. Trampush, PhD**\
 Chief Neuropsychologist\

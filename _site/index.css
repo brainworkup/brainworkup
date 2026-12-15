@@ -48,3 +48,8 @@
     padding: 8px;
   }
 }
+
+/* Reserve space so footer links clear the fixed Back to top button and Botpress launcher */
+.footer {
+  padding-bottom: 110px !important;
+}

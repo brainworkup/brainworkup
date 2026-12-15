@@ -7,13 +7,13 @@
 
 <!-- Botpress webchat (lazy-loaded to protect Core Web Vitals) -->
 <script>
-  (function () {
+  (() => {
     var botpressLoaded = false;
     var botpressLoading = false;
     var idleLoadDelayMs = 3500;
 
     function loadScript(src, defer) {
-      return new Promise(function (resolve, reject) {
+      return new Promise((resolve, reject) => {
         var script = document.createElement("script");
         script.src = src;
         if (defer) script.defer = true;
@@ -36,10 +36,28 @@
         .then(function () {
           botpressLoaded = true;
           removeListeners();
+          sizeLauncherWhenReady(40);
         })
-        .catch(function () {
+        .catch(() => {
           botpressLoading = false;
         });
+    }
+
+    // The launcher may render inside Botpress's shadow root (div#fab-root), which
+    // page CSS cannot reach, so inject a size rule there once it exists.
+    function sizeLauncherWhenReady(tries) {
+      var host = document.getElementById("fab-root");
+      var root = host && host.shadowRoot;
+      if (root && !root.getElementById("bw-launcher-size")) {
+        var style = document.createElement("style");
+        style.id = "bw-launcher-size";
+        style.textContent =
+          ".bpw-floating-button{width:44px!important;height:44px!important;right:16px!important;bottom:16px!important;}" +
+          ".bpw-floating-button svg{width:20px!important;height:20px!important;}";
+        root.appendChild(style);
+        return;
+      }
+      if (tries > 0) setTimeout(() => sizeLauncherWhenReady(tries - 1), 500);
     }
 
     function onFirstInteraction() {
@@ -62,7 +80,7 @@
 
     function scheduleIdleLoad() {
       if ("requestIdleCallback" in window) {
-        requestIdleCallback(function () {
+        requestIdleCallback(() => {
           setTimeout(loadBotpress, idleLoadDelayMs);
         }, { timeout: 8000 });
       } else {
@@ -79,31 +97,31 @@
     }
   })();
 
-  // Quarto's search shortcut (f, /) checks document.activeElement — but the
-  // Botpress webchat input lives inside a shadow DOM, so activeElement is the
-  // host <div> while typing. Quarto then thinks no input is focused, opens the
-  // Algolia overlay and steals the caret mid-sentence. Trap window.quartoOpenSearch
-  // (assigned later by quarto-search.js) and no-op it while the chat has focus.
-  (function () {
-    function chatHasFocus() {
+  // Quarto opens search on f, /, or s keyup unless document.activeElement is a
+  // form field. The webchat composer lives in a shadow root (div#fab-root), so
+  // activeElement is the host <div> while typing and search steals the caret.
+  // Trap window.quartoOpenSearch (assigned later by quarto-search.js) and skip
+  // it while focus is in a text field inside any shadow root.
+  (() => {
+    function typingInShadowDom() {
       var el = document.activeElement;
-      if (!el) return false;
-      if (el.classList && el.classList.contains("bpChatContainer")) return true;
-      // version-drift fallback: focused shadow host containing the webchat composer
-      if (el.shadowRoot && el.shadowRoot.querySelector(".bpComposerInput, textarea")) return true;
-      return false;
+      if (!el || !el.shadowRoot) return false;
+      while (el.shadowRoot && el.shadowRoot.activeElement) {
+        el = el.shadowRoot.activeElement;
+      }
+      var tag = el.tagName.toLowerCase();
+      return tag === "textarea" || tag === "input" || tag === "select" || el.isContentEditable;
     }
-    var _openSearch = null;
+
+    var openSearch = null;
     Object.defineProperty(window, "quartoOpenSearch", {
       configurable: true,
-      get: function () {
-        return function () {
-          if (chatHasFocus()) return; // typing in webchat — don't steal focus to search
-          if (_openSearch) return _openSearch();
-        };
+      get: () => () => {
+        if (typingInShadowDom()) return;
+        if (openSearch) openSearch();
       },
-      set: function (fn) {
-        _openSearch = fn;
+      set: (fn) => {
+        openSearch = fn;
       }
     });
   })();
@@ -115,11 +133,11 @@
   .bpw-widget,
   .bpw-app,
   .bpw-window {
-    --bpw-accent: #34373f;
-    /* charcoal brand color */
+    --bpw-accent: #2B8A78;
+    /* primary brand */
     --bpw-accent-contrast: #ffffff;
     --bpw-header-bg: #ffffff;
-    --bpw-header-fg: #33373f;
+    --bpw-header-fg: #2b2b2b;
     --bpw-input-bg: #f7f9f9;
     --bpw-border-radius: 12px;
   }
@@ -128,9 +146,11 @@
   .bpw-floating-button {
     background: var(--bpw-accent) !important;
     color: var(--bpw-accent-contrast) !important;
-    right: 24px !important;
-    bottom: 24px !important;
-    box-shadow: 0 6px 18px rgba(52, 55, 63, 0.18) !important;
+    right: 16px !important;
+    bottom: 16px !important;
+    width: 44px !important;
+    height: 44px !important;
+    box-shadow: 0 6px 18px rgba(43, 138, 120, 0.18) !important;
   }
 
   /* Header and title */
