@@ -7,7 +7,7 @@ const year = new Date().getFullYear();
 
 // Compact index of every evaluation topic (services.yml), alphabetical within each group.
 const order = ["pediatric", "adult", "forensic", "conditions"];
-const groupTitle: Record<string, string> = { pediatric: "Children and teens", adult: "Adults", forensic: "Legal", conditions: "Conditions we evaluate" };
+const groupTitle: Record<string, string> = { pediatric: "Children and teens", adult: "Adults", forensic: "Medicolegal", conditions: "Conditions we evaluate" };
 const groups = (await getCollection("services"))
   .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
   .map((g) => ({ id: g.id, title: groupTitle[g.id] ?? g.data.title, links: [...g.data.links].sort((a, b) => a.text.localeCompare(b.text)) }));

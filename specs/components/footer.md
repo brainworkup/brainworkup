@@ -4,7 +4,7 @@
 
 1. **Topics index** on the sunset gradient (`sky` to `sun-pale`; flat
    `night-800` in Sunset): every evaluation topic from `services.yml` in four
-   groups (Children and teens, Adults, Legal, Conditions we evaluate),
+   groups (Children and teens, Adults, Medicolegal, Conditions we evaluate),
    alphabetical within each, 14px. Headings and links in `text` (6.70 and
    8.27 in Sunrise); links underline on hover. Focus ring `focus` (3:1+ on
    both ends).
