@@ -1,9 +1,16 @@
 # Footer
 
-`src/components/site/Footer.astro`, on `band`.
+`src/components/site/Footer.astro`, on every page. Two parts:
 
-- Footer nav from `nav` in `site.ts` ("Dr. Trampush" shows as "About").
-- Small print in `on-band-muted`: copyright from 2017 to the build year, the
-  legal name and the phone in `band-link`.
-- Width capped at `max-w-page`; links and small print wrap on phones.
-- Focus ring uses `focus-on-band` (6.57:1 Sunrise, 7.64:1 Sunset).
+1. **Topics index** on the sunset gradient (`sky` to `sun-pale`; flat
+   `night-800` in Sunset): every evaluation topic from `services.yml` in four
+   groups (Children and teens, Adults, Legal, Conditions we evaluate),
+   alphabetical within each, 14px. Headings and links in `text` (6.70 and
+   8.27 in Sunrise); links underline on hover. Focus ring `focus` (3:1+ on
+   both ends).
+2. **Narrow strip** on `band`: footer nav from `nav` in `site.ts`
+   ("Dr. Trampush" shows as "About"), then copyright and the phone in
+   `band-link`, small print in `on-band-muted`. Focus ring `focus-on-band`.
+
+Replaces the old pink booking band, which read as advertising (Dec 2026):
+the colour stays, the sales pitch is gone.

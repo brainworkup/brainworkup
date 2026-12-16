@@ -50,7 +50,11 @@ const PAIRS = [
   ["text", "note", 4.5, "callout: note"],
   ["text", "tip", 4.5, "callout: tip"],
   ["text", "important", 4.5, "callout: important"],
+  ["text", "sky", 4.5, "footer topics, top of gradient"],
+  ["text", "sun-pale", 4.5, "footer topics, bottom of gradient"],
   ["focus", "bg", 3, "focus ring (non-text)"],
+  ["focus", "sky", 3, "focus ring on footer gradient, top (non-text)"],
+  ["focus", "sun-pale", 3, "focus ring on footer gradient, bottom (non-text)"],
   ["focus-on-band", "band", 3, "focus ring on band (non-text)"],
   ["photo-frame", "bg", 3, "About photo frame (non-text)"],
   [
