@@ -48,6 +48,8 @@ const PAIRS = [
   ["text", "sky", 4.5, "booking strip text, top of gradient"],
   ["focus", "bg", 3, "focus ring (non-text)"],
   ["focus-on-band", "band", 3, "focus ring on band (non-text)"],
+  ["photo-frame", "bg", 3, "About photo frame (non-text)"],
+  ["photo-frame", "surface-warm", 3, "About photo frame on warm ground (non-text)"],
 ];
 
 const lum = (hex) => {

@@ -39,6 +39,7 @@
   --color-on-band-muted: light-dark(var(--mb-ink-200), var(--mb-mist-300));
   --color-band-link: light-dark(var(--mb-sun-100), var(--mb-ember-200));
   --color-focus-on-band: light-dark(var(--mb-sun-400), var(--mb-dusk-200));
+  --color-photo-frame: light-dark(var(--mb-pacific-500), var(--mb-sand-50));
 
   /* audience cards */
   --color-card-child: light-dark(var(--mb-sun-100), var(--mb-night-sun));

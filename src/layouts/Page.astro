@@ -30,7 +30,14 @@ const group = groups.find((g) => g.data.links.some((l) => l.href === path));
         {subtitle && <p class="m-0 text-lede text-text-muted">{subtitle}</p>}
       </div>
       {headerImage && image && (
-        <Image src={image} alt={imageAlt ?? ""} width={240} class="h-auto w-40 rounded-card sm:w-60" loading="eager" />
+        <Image
+          src={image}
+          alt={imageAlt ?? ""}
+          widths={[400, 600, 768]}
+          sizes="(min-width: 640px) 26rem, calc(100vw - 2rem)"
+          class="h-auto w-full max-w-[26rem] shrink-0 rounded-card border-6 border-photo-frame sm:w-[26rem]"
+          loading="eager"
+        />
       )}
     </div>
   </header>

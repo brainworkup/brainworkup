@@ -24,6 +24,7 @@ below its minimum.
 | `text` on `bg` | body text | 9.62 | 13.69 | 4.5 |
 | `text-muted` on `bg` | secondary text | 6.31 | 9.44 | 4.5 |
 | `text` on `surface` | text on raised surface | 9.94 | 12.00 | 4.5 |
+| `text-muted` on `surface` | secondary text on surface | 6.52 | 8.27 | 4.5 |
 | `text-muted` on `surface-warm` | hero lede over warm ground | 5.65 | 8.27 | 4.5 |
 | `eyebrow` on `bg` | hero eyebrow | 5.38 | 7.16 | 4.5 |
 | `link` on `bg` | links | 5.02 | 7.09 | 4.5 |
@@ -36,6 +37,7 @@ below its minimum.
 | `on-band-muted` on `band` | footer small print | 7.69 | 8.27 | 4.5 |
 | `band-link` on `band` | links on band | 8.27 | 8.90 | 4.5 |
 | `on-band` on `band-raised` | service card text | 7.74 | 9.71 | 4.5 |
+| `on-band-muted` on `band-raised` | forensic card detail | 6.19 | 6.69 | 4.5 |
 | `band-link` on `band-raised` | service card link | 6.65 | 7.20 | 4.5 |
 | `text` on `card-child` | audience card: child | 8.27 | 10.04 | 4.5 |
 | `card-child-ink` on `card-child` | audience card label: child | 5.45 | 8.30 | 4.5 |
@@ -52,3 +54,5 @@ below its minimum.
 | `text` on `sky` | booking strip text, top of gradient | 6.70 | 9.71 | 4.5 |
 | `focus` on `bg` | focus ring (non-text) | 5.55 | 8.72 | 3 |
 | `focus-on-band` on `band` | focus ring on band (non-text) | 6.57 | 7.64 | 3 |
+| `photo-frame` on `bg` | About photo frame (non-text) | 5.55 | 15.80 | 3 |
+| `photo-frame` on `surface-warm` | About photo frame on warm ground (non-text) | 4.96 | 13.85 | 3 |
