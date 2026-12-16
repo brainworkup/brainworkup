@@ -10,63 +10,56 @@ jsonLd:
   '@type': FAQPage
   mainEntity:
   - '@type': Question
-    name: What is a Neuropsychological Evaluation?
+    name: What does a neuropsychological evaluation include?
     acceptedAnswer:
       '@type': Answer
-      text: A neuropsychological evaluation is a comprehensive assessment of cognitive and behavioral functioning using a set of standardized tests and procedures. It helps identify strengths and weaknesses in various cognitive domains such as memory, attention, problem-solving, and emotional functioning.
+      text: Our evaluations typically include a neurobehavioral status exam and clinical interview, a review of relevant medical, psychological, and educational records, and neurocognitive and neurobehavioral tests that assess strengths and weaknesses in general cognitive ability, academic skills (reading, writing, spelling, math), verbal and language skills, visual perception and construction, attention and executive function, memory, sensorimotor skills, social cognition, and emotional, behavioral, and personality functioning.
   - '@type': Question
-    name: What does the evaluation process involve?
+    name: How long does an evaluation take?
     acceptedAnswer:
       '@type': Answer
-      text: Our evaluations include a neurobehavioral status exam, clinical interview, review of relevant records, and administration of neurocognitive and neurobehavioral tests. These assess various areas including general cognitive ability, academic skills, attention, memory, and emotional/behavioral functioning.
-  - '@type': Question
-    name: What is the cost of a neuropsychological evaluation?
-    acceptedAnswer:
-      '@type': Answer
-      text: The cost varies based on services required. A standard pediatric neuropsychological evaluation typically ranges from $2,000-7,000, depending on the referral questions and other factors. Adult evaluations are generally less time-consuming and costly. We recommend contacting us for specific pricing information.
-  - '@type': Question
-    name: What conditions can be identified through neuropsychological testing?
-    acceptedAnswer:
-      '@type': Answer
-      text: We can identify and propose solutions for various conditions including ADHD, learning disabilities like dyslexia, autism spectrum disorders, memory disorders, and other cognitive or behavioral concerns.
+      text: Evaluations typically require 4 to 8 hours across multiple sessions.
   - '@type': Question
     name: What happens after the evaluation?
     acceptedAnswer:
       '@type': Answer
-      text: After the evaluation, we compile a detailed report of our findings. This report is provided to you and, with your permission, to relevant institutions. We also conduct a feedback session to discuss the results and provide treatment recommendations.
+      text: We compile a detailed report integrating our findings. The report is provided to you, your school, and any relevant organizations for academic accommodations, and a feedback session is held to discuss the results and treatment recommendations.
   - '@type': Question
-    name: Why is neurocognitive testing important?
+    name: What conditions do you evaluate?
     acceptedAnswer:
       '@type': Answer
-      text: Neurocognitive performance is a strong predictor of various health and life outcomes. It can identify cognitive strengths and weaknesses, help track changes over time, and provide objective information for improving cognitive and emotional well-being. It's also valuable for monitoring the effects of treatments or the progression of conditions.
-  - '@type': Question
-    name: Do you accept insurance?
-    acceptedAnswer:
-      '@type': Answer
-      text: We do not accept insurance at this time. However, we provide a detailed superbill that you can submit to your insurance company for out-of-network reimbursement. We recommend contacting your insurance to determine your out-of-network benefits for neuropsychological testing.
-  - '@type': Question
-    name: How long does a neuropsychological evaluation take?
-    acceptedAnswer:
-      '@type': Answer
-      text: Evaluations typically require 4 to 8 hours of testing spread across multiple sessions. The exact time depends on the referral questions and the complexity of the case. After testing is complete, we compile a detailed report and schedule a feedback session to discuss results and recommendations.
-  - '@type': Question
-    name: Can you provide documentation for testing accommodations on the SAT, MCAT, or LSAT?
-    acceptedAnswer:
-      '@type': Answer
-      text: Yes. We provide comprehensive neuropsychological evaluation reports that meet the strict documentation requirements for standardized test accommodations including the SAT, ACT, GRE, LSAT, MCAT, GMAT, bar exam, and other professional licensing exams. Our reports include detailed cognitive and academic testing results along with specific accommodation recommendations.
+      text: We provide comprehensive, evidence-based neuropsychological evaluations for children, adolescents, and adults, identifying and proposing solutions for conditions including ADHD, learning disabilities such as dyslexia, and autism spectrum disorders.
   - '@type': Question
     name: What ages do you evaluate?
     acceptedAnswer:
       '@type': Answer
-      text: We evaluate individuals across the lifespan, from preschool-age children (as young as age 2) through older adults. Our practice specializes in pediatric neuropsychology, adult neuropsychology, and forensic neuropsychology.
+      text: We are trained in developmental neuropsychology and can evaluate anyone in any stage of life, from children to teens to older adults.
   - '@type': Question
-    name: How do I schedule an appointment?
+    name: Why is neurocognitive testing useful?
     acceptedAnswer:
       '@type': Answer
-      text: You can schedule a consultation by calling (213) 495-1155 or by submitting an online inquiry through our contact page at brainworkup.org/contact. We offer a free initial consultation to discuss your concerns and determine if a neuropsychological evaluation is appropriate.
+      text: Performance on the neurocognitive tests we use predicts a wide range of social, health, and behavioral outcomes. An initial evaluation serves as a baseline, so later evaluations can track changes over time, evaluate the effects of a treatment, surgical procedure, or passage of time, and monitor recovery, deterioration, or stabilization of function.
+  - '@type': Question
+    name: What does an evaluation cost?
+    acceptedAnswer:
+      '@type': Answer
+      text: Typical ranges are $3,500 to $5,000 for a pediatric evaluation, $3,500 to $7,000 for a forensic evaluation, and $2,500 to $4,500 for an adult ADHD evaluation. Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
+  - '@type': Question
+    name: Do you accept insurance?
+    acceptedAnswer:
+      '@type': Answer
+      text: We do not accept insurance at this time. We provide a detailed superbill that you can submit to your insurance company for reimbursement, and we recommend contacting your insurance company to determine your out-of-network benefits.
+  - '@type': Question
+    name: How can I pay?
+    acceptedAnswer:
+      '@type': Answer
+      text: We accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX. Payment is due at the time of service.
+  - '@type': Question
+    name: Are sessions in person or by telemedicine?
+    acceptedAnswer:
+      '@type': Answer
+      text: We offer telemedicine for the initial consultation and feedback sessions, and in-person testing for the assessment itself. Occasionally, in-person testing can be done at your home for an additional fee.
 ---
-
-![The brainworkup logo on the FAQ page.](./logo-transparent-384.webp)
 
 <aside class="callout important">
 
