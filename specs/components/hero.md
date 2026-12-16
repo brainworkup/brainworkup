@@ -14,5 +14,4 @@
 - Layout: two flex columns that wrap below about 850px; text first.
 - One `h1` per page. Practice facts (phone, ages, disclaimer) come from
   `src/config/site.ts`, never typed in place.
-- Open item: the homepage headline was drafted by Claude and needs Joey's
-  sign-off.
+- Homepage headline: "Careful evaluations. Clear answers." (set by Joey, Dec 2026).

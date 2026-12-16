@@ -3,33 +3,30 @@ import Base from "@/layouts/Base.astro";
 import Hero from "@/components/home/Hero.astro";
 import AudienceCard from "@/components/home/AudienceCard.astro";
 import BookingStrip from "@/components/home/BookingStrip.astro";
+import BandCard from "@/components/ui/BandCard.astro";
 import jsonLd from "@/data/jsonld-home.json";
 
 const services = [
   {
     title: "ADHD assessment",
-    rule: "border-sun",
     href: "/adhd/",
     link: "About ADHD testing",
     points: ["Comprehensive testing beyond basic questionnaires", "Measures attention patterns and executive functioning", "Clear diagnosis and practical recommendations", "Ages 5 through adult"],
   },
   {
     title: "Autism evaluation",
-    rule: "border-apricot",
     href: "/autism/",
     link: "About autism evaluations",
-    points: ["Evidence-based diagnostic protocols", "Social communication and sensory processing", "Experience with subtle and complex presentations", "Documentation for school and Regional Center services"],
+    points: ["Evidence-based diagnostic protocols", "Social communication and sensory processing", "Experience with subtle and complex presentations"],
   },
   {
     title: "Learning disability testing",
-    rule: "border-sage",
     href: "/dyslexia/",
     link: "About learning disability testing",
     points: ["Dyslexia, dyscalculia and processing disorders", "Detailed analysis of academic and cognitive skills", "Recommendations for IEP and 504 plans"],
   },
   {
     title: "Testing accommodations",
-    rule: "border-blush",
     href: "/testing-accommodations/",
     link: "About accommodation evaluations",
     points: ["Documentation for SAT, ACT, LSAT, MCAT and GRE", "Reports that meet strict testing agency requirements", "College disability services documentation"],
@@ -74,13 +71,11 @@ const approach = [
       </div>
       <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16.25rem),1fr))] gap-4.5">
         {services.map((s) => (
-          <div class:list={["flex flex-col gap-3 rounded-card border-t-8 bg-band-raised p-6.5", s.rule]}>
-            <h3 class="m-0 text-[1.4375rem]">{s.title}</h3>
-            <ul class="m-0 list-disc pl-5 text-base">
+          <BandCard href={s.href} title={s.title} link={s.link}>
+            <ul class="m-0 list-disc pl-5">
               {s.points.map((p) => <li class="my-1">{p}</li>)}
             </ul>
-            <a href={s.href} class="mt-auto font-bold text-band-link hover:text-on-band">{s.link}</a>
-          </div>
+          </BandCard>
         ))}
       </div>
     </div>

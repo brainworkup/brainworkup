@@ -4,6 +4,7 @@
 import { getCollection } from "astro:content";
 import Base from "@/layouts/Base.astro";
 import Button from "@/components/ui/Button.astro";
+import BandCard from "@/components/ui/BandCard.astro";
 import AudienceCard from "@/components/home/AudienceCard.astro";
 import BookingStrip from "@/components/home/BookingStrip.astro";
 import AudienceSection from "@/components/services/AudienceSection.astro";
@@ -181,11 +182,7 @@ const groups = (await getCollection("services"))
       </div>
       <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16.25rem),1fr))] gap-4.5">
         {legal.map((c) => (
-          <a href={c.href} class="group flex flex-col gap-3 rounded-card bg-band-raised p-6 text-on-band no-underline hover:text-on-band">
-            <span class="font-serif text-2xl font-semibold">{c.title}</span>
-            <span class="text-on-band-muted">{c.text}</span>
-            <span class="mt-auto font-bold text-band-link group-hover:underline">{c.link}</span>
-          </a>
+          <BandCard href={c.href} title={c.title} link={c.link}>{c.text}</BandCard>
         ))}
       </div>
       <div class="flex flex-wrap gap-10">
