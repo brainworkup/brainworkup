@@ -1,3 +1,5 @@
+> **Outdated:** these notes describe the old Quarto site. The site is now Astro + Tailwind; follow `CLAUDE.md` and `specs/README.md`.
+
 # GitHub Copilot Instructions for BrainWorkup Repository
 
 ## Project Overview

@@ -19,13 +19,15 @@ Here are some ideas to get you started:
 
 Static repository for brainworkup.org/.io/.com
 
-## Published via Netlify using Quarto
+## Built with Astro + Tailwind, deployed on Netlify
+
+See `CLAUDE.md` for commands and structure, and `specs/` for the design tokens.
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/104efd43-d6ca-45be-b3cc-806c026e306c/deploy-status)](https://app.netlify.com/sites/brainworkup/deploys)
 
 ## Welcome
 
 <div style="text-align:center">
-    <img src="logo.webp" alt="bwu favicon" fig-align="center" width="70%"/>
+    <img src="public/logo.webp" alt="bwu favicon" fig-align="center" width="70%"/>
 </div>
 
