@@ -10,8 +10,9 @@
    `focus-on-band`.
 2. **Header** on `bg` with a `border` rule: wordmark (`Wordmark.astro`, the
    placeholder striped sunset, plus "brainworkup / Neuropsychology"), then the
-   four main links from `nav` in `site.ts` as coral `Button` pills (the
-   current page in the darker shade, `aria-current="page"`), then the theme
+   four main links from `nav` in `site.ts` as coral `Button` pills, all
+   160 x 44px and the same colour (the current page underlined,
+   `aria-current="page"`), then the theme
    toggle. No separate call-to-action button.
 
 The nav

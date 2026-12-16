@@ -20,7 +20,7 @@ const path = Astro.url.pathname;
   </a>
   <nav aria-label="Main" class="flex flex-wrap items-center gap-x-3 gap-y-3">
     {nav.map((item) => (
-      <Button href={item.href} current={path.startsWith(item.href)}>{item.label}</Button>
+      <Button href={item.href} current={path.startsWith(item.href)} class="w-40">{item.label}</Button>
     ))}
     <ThemeToggle />
   </nav>

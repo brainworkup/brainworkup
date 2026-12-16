@@ -1,6 +1,6 @@
 ---
 // Pill link-button: coral, bold, apricot offset shadow. Used for the four main
-// navbar links; the current page shows in the darker hover shade.
+// navbar links; same size and colour, the current page gets an underline.
 // Spec: specs/components/button.md
 interface Props {
   href: string;
@@ -13,7 +13,7 @@ const { href, current = false, class: extra } = Astro.props;
   href={href}
   aria-current={current ? "page" : undefined}
   class:list={[
-    "inline-flex min-h-11 items-center justify-center rounded-pill bg-accent px-5 py-2.5 font-bold text-on-accent no-underline shadow-[0_6px_0_-2px_var(--color-accent-shadow)] transition-colors hover:bg-accent-hover hover:text-on-accent aria-[current=page]:bg-accent-hover",
+    "inline-flex min-h-11 items-center justify-center rounded-pill bg-accent px-5 py-2.5 font-bold text-on-accent no-underline shadow-[0_6px_0_-2px_var(--color-accent-shadow)] transition-colors hover:bg-accent-hover hover:text-on-accent aria-[current=page]:underline aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-4",
     extra,
   ]}
 ><slot /></a>
