@@ -13,7 +13,7 @@ specs; sizes are the site's own (17px base).
 
 1. **Layer 1, primitives** (`src/styles/tokens.css`, **generated** by
    `scripts/palette.mjs`). One 50–950 scale per Malibu hue (sand, ink, coral,
-   apricot, sun, sage, teal, pacific, red, night) on a shared OKLCH lightness
+   apricot, sun, sage, teal, pacific, green, night) on a shared OKLCH lightness
    curve, Dabbit-style, so the same step means the same lightness in every
    hue. The colours the site uses are **anchors** in the script and come out
    exactly; the other steps are generated around them. Named

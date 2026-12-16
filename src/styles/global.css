@@ -27,9 +27,13 @@
   --color-accent: light-dark(var(--mb-coral-600), var(--mb-coral-400));
   --color-accent-hover: light-dark(var(--mb-coral-800), var(--mb-apricot-300));
   --color-on-accent: light-dark(var(--mb-sand-50), var(--mb-night-950));
-  --color-accent-shadow: light-dark(var(--mb-apricot-400), var(--mb-red-500));
   --color-link: light-dark(var(--mb-coral-600), var(--mb-coral-400));
   --color-link-hover: light-dark(var(--mb-coral-800), var(--mb-apricot-300));
+  /* navbar pills: peach with ink, light green offset shadow, same in both themes */
+  --color-nav: light-dark(var(--mb-apricot-200), var(--mb-apricot-200));
+  --color-nav-hover: light-dark(var(--mb-apricot-300), var(--mb-apricot-300));
+  --color-on-nav: light-dark(var(--mb-ink-900), var(--mb-ink-900));
+  --color-nav-shadow: light-dark(var(--mb-green-300), var(--mb-green-300));
   --color-focus: light-dark(var(--mb-pacific-700), var(--mb-pacific-300));
 
   /* band: navbar top strip, services section, footer */
@@ -59,7 +63,6 @@
   --color-sun-pale: light-dark(var(--mb-sun-100), var(--mb-night-800));
   --color-apricot: light-dark(var(--mb-apricot-400), var(--mb-apricot-300));
   --color-coral: light-dark(var(--mb-coral-500), var(--mb-coral-400));
-  --color-blush: light-dark(var(--mb-coral-300), var(--mb-red-500));
   --color-sage: light-dark(var(--mb-sage-500), var(--mb-sage-300));
   --color-teal: light-dark(var(--mb-teal-600), var(--mb-teal-400));
   --color-pacific: light-dark(var(--mb-pacific-700), var(--mb-pacific-500));

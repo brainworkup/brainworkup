@@ -13,6 +13,7 @@ subtle site (Dec 2026), so every other call to action is a plain text link.
 | `class` | optional extra classes |
 
 In the navbar all four are one size: 160px wide (`w-40`), 44px tall.
-Ground `accent` (hover `accent-hover`), bold label `on-accent`,
-4px offset shadow in `accent-shadow`, min-height 44px. Label contrast: 5.19 /
-7.60 (Sunrise, normal / current), 7.09 / 10.15 (Sunset).
+Ground `nav` (peach `apricot-200` `#ffd8b3`; hover `nav-hover`, `apricot-300`),
+bold label `on-nav` (`ink-900`), 4px offset shadow in `nav-shadow` (light green
+`green-300` `#aadfaa`). The same in both themes (Joey's pick, Dec 2026).
+Label contrast measured in `color.md`.

@@ -15,12 +15,12 @@ const SCALES = {
   sand: { note: "warm paper; Sunrise grounds, Sunset ink", anchors: { 50: "#fffaf3", 100: "#fdf6ec", 200: "#f2e9e1", 300: "#ecdccb" } },
   ink: { note: "Sunrise text (darkened from Malibu slate #526479 for 4.5:1)", anchors: { 200: "#d9dfe6", 700: "#4a5d72", 800: "#3a5068", 900: "#2f4256" } },
   coral: { note: "brand accent; 600 is the deep coral of buttons and links", anchors: { 300: "#f3c6bd", 400: "#e79680", 500: "#da5d3c", 600: "#b9432a", 700: "#9e3a24", 800: "#8f3320" } },
-  apricot: { note: "warm tints and the button shadow", anchors: { 100: "#fbe7d6", 300: "#efc3a1", 400: "#e7a26e" } },
+  apricot: { note: "warm tints; 200 is the peach of the navbar pills", anchors: { 100: "#fbe7d6", 200: "#ffd8b3", 300: "#efc3a1", 400: "#e7a26e" } },
   sun: { note: "sunset stripes, child card", anchors: { 100: "#f9e4b8", 200: "#f0d48a", 300: "#f4c95d" } },
   sage: { note: "adult card, tip callout", anchors: { 200: "#d6e7e0", 300: "#a7c8bd", 500: "#78aa9a" } },
   teal: { note: "eyebrows, sea", anchors: { 400: "#83b4b5", 600: "#418b8d", 700: "#2f6f72", 800: "#265c5e" } },
   pacific: { note: "focus ring, legal card, note callout", anchors: { 100: "#e3e8f2", 300: "#b4bcdb", 400: "#9fb3d6", 500: "#8b95bb", 700: "#3c63a6" } },
-  red: { note: "Malibu red; Sunset button shadow", anchors: { 500: "#db7b75" } },
+  green: { note: "light green: the navbar pill shadow", anchors: { 300: "#aadfaa" } },
   night: { note: "Sunset grounds", anchors: { 300: "#c9c1d6", 700: "#4a4566", 800: "#393552", 900: "#2a273f", 950: "#1f1d32" } },
 };
 

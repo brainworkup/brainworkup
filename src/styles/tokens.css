@@ -47,10 +47,10 @@
   --mb-coral-900: #602012;
   --mb-coral-950: #411209;
 
-  /* apricot: warm tints and the button shadow */
+  /* apricot: warm tints; 200 is the peach of the navbar pills */
   --mb-apricot-50: #fff5ed;
   --mb-apricot-100: #fbe7d6; /* anchor */
-  --mb-apricot-200: #f6d7be;
+  --mb-apricot-200: #ffd8b3; /* anchor */
   --mb-apricot-300: #efc3a1; /* anchor */
   --mb-apricot-400: #e7a26e; /* anchor */
   --mb-apricot-500: #bd8861;
@@ -112,18 +112,18 @@
   --mb-pacific-900: #21375e;
   --mb-pacific-950: #14243e;
 
-  /* red: Malibu red; Sunset button shadow */
-  --mb-red-50: #fff4f3;
-  --mb-red-100: #ffe9e6;
-  --mb-red-200: #fed2ce;
-  --mb-red-300: #fbb7b1;
-  --mb-red-400: #ea9791;
-  --mb-red-500: #db7b75; /* anchor */
-  --mb-red-600: #aa645f;
-  --mb-red-700: #87534f;
-  --mb-red-800: #664240;
-  --mb-red-900: #463231;
-  --mb-red-950: #2c2120;
+  /* green: light green: the navbar pill shadow */
+  --mb-green-50: #e6ffe6;
+  --mb-green-100: #d2fcd1;
+  --mb-green-200: #bdedbd;
+  --mb-green-300: #aadfaa; /* anchor */
+  --mb-green-400: #95be95;
+  --mb-green-500: #819e81;
+  --mb-green-600: #6d806d;
+  --mb-green-700: #5c665c;
+  --mb-green-800: #494f49;
+  --mb-green-900: #343a34;
+  --mb-green-950: #202620;
 
   /* night: Sunset grounds */
   --mb-night-50: #f8f5ff;

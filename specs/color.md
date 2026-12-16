@@ -14,6 +14,7 @@ table lists the anchors the main roles sit on.
 | `accent` / `link` | `coral-600` `#b9432a` | `coral-400` `#e79680` | Malibu coral `coral-500` `#da5d3c` fails as text, so it is decorative only |
 | `on-accent` | `sand-50` `#fffaf3` | `night-950` `#1f1d32` | dark label on the light Sunset coral |
 | `band` | `ink-900` `#2f4256` | `night-900` `#2a273f` | top strip, forensic band, footer strip |
+| `nav` / `on-nav` | `apricot-200` `#ffd8b3` / `ink-900` | same | navbar pills; shadow `nav-shadow` = `green-300` `#aadfaa` |
 | `focus` | `pacific-700` `#3c63a6` | `pacific-300` `#b4bcdb` | `focus-on-band` uses `sun-300` on the ink band |
 | card / callout grounds | `*-100` / `*-200` tints | 14% of the hue over `night-950` | computed with `color-mix` in Sunset |
 | decorative | `sun-300`, `apricot-400`, `coral-500`, `sage-500`, `teal-600`, `pacific-700`, `coral-300` | Sunset steps of the same hues | stripes, rules, illustration; never text |
@@ -34,8 +35,7 @@ below its minimum.
 | `link` on `bg` | links | 5.02 | 7.09 | 4.5 |
 | `link-hover` on `bg` | links, hover | 7.35 | 10.15 | 4.5 |
 | `link` on `surface` | links on surface | 5.19 | 6.21 | 4.5 |
-| `on-accent` on `accent` | primary button label | 5.19 | 7.09 | 4.5 |
-| `on-accent` on `accent-hover` | primary button, hover | 7.60 | 10.15 | 4.5 |
+| `on-accent` on `accent` | cookie banner Accept button | 5.19 | 7.09 | 4.5 |
 | `text` on `surface` | secondary button label | 9.94 | 12.00 | 4.5 |
 | `on-band` on `band` | band and footer text | 9.62 | 12.00 | 4.5 |
 | `on-band-muted` on `band` | footer small print | 7.69 | 8.27 | 4.5 |
@@ -56,6 +56,8 @@ below its minimum.
 | `text` on `important` | callout: important | 8.60 | 10.65 | 4.5 |
 | `text` on `sky` | footer topics, top of gradient | 6.70 | 9.71 | 4.5 |
 | `text` on `sun-pale` | footer topics, bottom of gradient | 8.27 | 9.71 | 4.5 |
+| `on-nav` on `nav` | navbar pill label | 7.73 | 7.73 | 4.5 |
+| `on-nav` on `nav-hover` | navbar pill label, hover | 6.39 | 6.39 | 4.5 |
 | `focus` on `bg` | focus ring (non-text) | 5.55 | 8.72 | 3 |
 | `focus` on `sky` | focus ring on footer gradient, top (non-text) | 3.86 | 6.18 | 3 |
 | `focus` on `sun-pale` | focus ring on footer gradient, bottom (non-text) | 4.77 | 6.18 | 3 |
