@@ -36,6 +36,7 @@ const approach = [
   { title: "Measured", text: "Advanced statistical analysis and pattern detection", bg: "bg-surface-warm" },
   { title: "Shown", text: "Custom visualizations of each cognitive profile", bg: "bg-card-adult" },
   { title: "Explained", text: "Practical recommendations you can act on", bg: "bg-card-child" },
+  { title: "Discussed", text: "A feedback session to discuss the results and treatment recommendations", bg: "bg-card-legal" },
 ];
 ---
 <Base
@@ -88,7 +89,7 @@ const approach = [
           We transform complex assessment data into clear, actionable insights. Custom visualizations make each cognitive profile easy to follow, and technical findings are translated into practical recommendations for home, school and work.
         </p>
       </div>
-      <div class="grid min-w-0 flex-[1_1_24rem] grid-cols-[repeat(auto-fit,minmax(min(100%,10.5rem),1fr))] gap-3.5">
+      <div class="grid min-w-0 flex-[1_1_24rem] grid-cols-2 gap-3.5">
         {approach.map((a) => (
           <div class:list={["flex flex-col gap-1.5 rounded-tile p-5.5", a.bg]}>
             <span class="font-heading text-[1.3125rem] font-semibold">{a.title}</span>

@@ -61,6 +61,7 @@ const PAIRS = [
   ["text", "card-adult", 4.5, "audience card: adult"],
   ["text-muted", "card-adult", 4.5, "approach tile: Shown"],
   ["text-muted", "card-child", 4.5, "approach tile: Explained"],
+  ["text-muted", "card-legal", 4.5, "approach tile: Discussed"],
   ["card-adult-ink", "card-adult", 4.5, "audience card label: adult"],
   ["text", "card-legal", 4.5, "audience card: legal"],
   ["card-legal-ink", "card-legal", 4.5, "audience card label: legal"],
