@@ -5,6 +5,7 @@ subtitle: Chief Neuropsychologist, Assistant Professor of Psychiatry, Department
 description: Joey W. Trampush, Ph.D., is a pediatric neuropsychologist and the founder and chief neuropsychologist at BrainWorkup Neuropsychology, LLC.
 image: ./jwt-fitted-512.jpg
 imageAlt: Joey Trampush, PhD
+headerImage: true
 jsonLd:
   '@context': https://schema.org
   '@type': ProfilePage

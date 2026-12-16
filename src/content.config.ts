@@ -18,6 +18,8 @@ const pages = defineCollection({
       keywords: z.array(z.string()).optional(),
       image: image().optional(),
       imageAlt: z.string().optional(),
+      // Show `image` in the page header (pages whose body does not already show it).
+      headerImage: z.boolean().optional(),
       // Hand-written schema.org data carried over from the Quarto canonical-*.html files.
       jsonLd: z.union([z.record(z.string(), z.unknown()), z.array(z.record(z.string(), z.unknown()))]).optional(),
     }),
