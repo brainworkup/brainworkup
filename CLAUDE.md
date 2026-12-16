@@ -69,7 +69,8 @@ layers and to `scripts/contrast.mjs`.
 
 ## Gotchas
 
-- `.agents/`, `_adk_botpress/` and `_blog/` (unpublished) are not part of the
-  build. Stray scratch files and `cf-2fa-verify_backup_codes.txt` must never be
+- `.agents/` and `_adk_botpress/` are not part of the build. The old
+  unpublished Quarto blog lives outside the repo, in
+  `~/brainworkup-blog-archive/` on Joey's Mac. Stray scratch files and `cf-2fa-verify_backup_codes.txt` must never be
   committed or published.
 - `.gitignore` ignores `dist/`, `.astro/` and `_site/`; do not commit build output.
