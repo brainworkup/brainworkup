@@ -1,0 +1,63 @@
+/* ============================================================
+   LAYER 1 — PRIMITIVES (Malibu, by Michael Andreuzza)
+   The ONLY file in the site allowed to contain raw colour codes.
+   Never referenced by pages or components; only global.css @theme
+   (Layer 2) reads these. Sunrise = light theme, Sunset = dark.
+   ============================================================ */
+:root {
+  /* -- Sunrise: grounds -- */
+  --mb-sand-50: #fffaf3; /* raised paper */
+  --mb-sand-100: #fdf6ec; /* page ground */
+  --mb-sand-200: #ecdccb; /* rules */
+
+  /* -- Sunrise: ink (darkened from Malibu slate #526479 for 4.5:1) -- */
+  --mb-ink-900: #2f4256;
+  --mb-ink-800: #3a5068;
+  --mb-ink-700: #4a5d72;
+  --mb-ink-200: #d9dfe6;
+
+  /* -- Sunrise: hues -- */
+  --mb-coral-800: #8f3320;
+  --mb-coral-700: #9e3a24;
+  --mb-coral-600: #b9432a; /* deep coral: buttons, links */
+  --mb-coral-500: #da5d3c; /* Malibu coral, decorative only */
+  --mb-apricot-400: #e7a26e;
+  --mb-apricot-100: #fbe7d6;
+  --mb-sun-400: #f4c95d;
+  --mb-sun-100: #f9e4b8;
+  --mb-blush-200: #f3c6bd;
+  --mb-sage-400: #78aa9a;
+  --mb-sage-100: #d6e7e0;
+  --mb-teal-500: #418b8d;
+  --mb-teal-700: #2f6f72;
+  --mb-teal-800: #265c5e;
+  --mb-pacific-500: #3c63a6;
+  --mb-pacific-300: #9fb3d6;
+  --mb-pacific-100: #e3e8f2;
+
+  /* -- Sunset: grounds -- */
+  --mb-night-950: #1f1d32; /* page ground */
+  --mb-night-900: #2a273f; /* surface */
+  --mb-night-800: #393552; /* raised */
+  --mb-night-700: #4a4566; /* rules */
+
+  /* -- Sunset: ink -- */
+  --mb-mist-100: #f2e9e1;
+  --mb-mist-300: #c9c1d6;
+
+  /* -- Sunset: hues -- */
+  --mb-ember-300: #e79680; /* coral */
+  --mb-ember-200: #efc3a1; /* apricot */
+  --mb-rose-300: #db7b75;
+  --mb-dune-300: #f0d48a; /* sun, lifted for the dark ground */
+  --mb-seafoam-200: #a7c8bd; /* sage */
+  --mb-lagoon-300: #83b4b5; /* teal */
+  --mb-dusk-300: #8b95bb; /* blue */
+  --mb-dusk-200: #b4bcdb;
+
+  /* -- Sunset: tinted card grounds (hue ~14% over night-950) -- */
+  --mb-night-sun: #3a3440;
+  --mb-night-sage: #2c3440;
+  --mb-night-dusk: #2d2e4a;
+  --mb-night-ember: #3b2c3a;
+}
