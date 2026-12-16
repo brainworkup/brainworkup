@@ -1,9 +1,10 @@
 ---
-// Botpress webchat, lazy-loaded on first interaction or when idle,
-// ported from the Quarto site's _includes/head-scripts.html.
+// Botpress webchat, lazy-loaded on first interaction or when idle.
+// The site initialises it (instead of Botpress's hosted config script) so the
+// launcher and chat accent use the Malibu --color-accent of the current theme.
 import { site } from "@/config/site";
 ---
-<script is:inline define:vars={{ inject: site.botpressScript, config: site.botpressConfig }}>
+<script is:inline define:vars={{ bp: site.botpress }}>
   (() => {
     let state = "idle";
     const add = (src) => new Promise((ok, fail) => {
@@ -11,22 +12,33 @@ import { site } from "@/config/site";
       s.src = src; s.defer = true; s.onload = ok; s.onerror = fail;
       document.head.appendChild(s);
     });
-    const events = ["scroll", "pointerdown", "keydown", "touchstart"];
-    const sizeLauncher = (tries) => {
-      // The launcher renders in a shadow root page CSS cannot reach.
-      const root = document.getElementById("fab-root")?.shadowRoot;
-      if (root && !root.getElementById("bw-launcher-size")) {
-        const st = document.createElement("style");
-        st.id = "bw-launcher-size";
-        st.textContent = ".bpw-floating-button{width:44px!important;height:44px!important;right:16px!important;bottom:16px!important}";
-        root.appendChild(st);
-      } else if (tries > 0) setTimeout(() => sizeLauncher(tries - 1), 500);
+    // Resolve the accent role (a light-dark() pair) to the hex Botpress expects.
+    const accent = () => {
+      const probe = document.createElement("span");
+      probe.style.color = "var(--color-accent)";
+      document.body.appendChild(probe);
+      const [r, g, b] = getComputedStyle(probe).color.match(/\d+/g).map(Number);
+      probe.remove();
+      return "#" + [r, g, b].map((n) => n.toString(16).padStart(2, "0")).join("");
     };
+    const mode = () =>
+      document.documentElement.dataset.theme ??
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const events = ["scroll", "pointerdown", "keydown", "touchstart"];
     const load = () => {
       if (state !== "idle") return;
       state = "loading";
       events.forEach((e) => removeEventListener(e, load));
-      add(inject).then(() => add(config)).then(() => { state = "done"; sizeLauncher(40); }).catch(() => { state = "idle"; });
+      add(bp.inject)
+        .then(() => {
+          window.botpress.init({
+            botId: bp.botId,
+            clientId: bp.clientId,
+            configuration: { ...bp.configuration, color: accent(), themeMode: mode() },
+          });
+          state = "done";
+        })
+        .catch(() => { state = "idle"; });
     };
     events.forEach((e) => addEventListener(e, load, { passive: true, once: true }));
     const idle = () => ("requestIdleCallback" in window ? requestIdleCallback(() => setTimeout(load, 3500), { timeout: 8000 }) : setTimeout(load, 11500));
