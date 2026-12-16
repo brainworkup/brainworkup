@@ -9,7 +9,7 @@ const { heading = "Ready to talk it through?" } = Astro.props;
   <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-6">
     <div class="flex min-w-0 flex-[1_1_26rem] flex-col gap-2.5">
       <h2 id="booking-heading" class="m-0 text-h2">{heading}</h2>
-      <p class="m-0">Based in Marina del Rey, serving Greater Los Angeles and all of Southern California.</p>
+      <p class="m-0"><slot>Based in Marina del Rey, serving Greater Los Angeles and all of Southern California.</slot></p>
     </div>
     <div class="flex flex-wrap gap-3">
       <Button href={site.scheduleHref}>Schedule a consultation</Button>

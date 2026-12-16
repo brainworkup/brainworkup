@@ -1,12 +1,62 @@
 ---
+// Services, rebuilt from the "Services" mockup. Every fee, process and payment
+// sentence is taken from current site copy (mostly the FAQ); see PR #50.
 import { getCollection } from "astro:content";
 import Base from "@/layouts/Base.astro";
+import Button from "@/components/ui/Button.astro";
+import AudienceCard from "@/components/home/AudienceCard.astro";
 import BookingStrip from "@/components/home/BookingStrip.astro";
+import AudienceSection from "@/components/services/AudienceSection.astro";
+import { site } from "@/config/site";
 import jsonLd from "@/data/jsonld-services.json";
 
+const feePdf = "/forensic-neuropsychology/jwt_forensic_neuropsychology_fee_schedule_2023-2024.pdf";
+const feeNote = "Costs depend on complexity, referral questions, and factors such as extensive record review.";
+
+const glance = [
+  ["Free consultation", "A 15-minute Zoom call with Dr. Trampush"],
+  ["4 to 8 hours of testing", "Spread across several sessions"],
+  ["Report and feedback", "A written report, then a session to go over it"],
+  ["Ages 5 through adult", "Serving all of Southern California"],
+];
+
+const children = [
+  { href: "/adhd/", topic: "ADHD", reason: "Trouble paying attention, sitting still or finishing work" },
+  { href: "/adhd-in-girls/", topic: "ADHD in girls", reason: "A daughter whose attention problems may have been missed" },
+  { href: "/dyslexia/", topic: "Dyslexia and learning differences", reason: "Reading, spelling or math is much harder than expected" },
+  { href: "/autism/", topic: "Autism", reason: "Differences in social connection, communication or sensory needs" },
+  { href: "/executive-function/", topic: "Executive function", reason: "Trouble planning, getting organized or managing emotions" },
+  { href: "/testing-accommodations/", topic: "Testing accommodations", reason: "Needs extra time or other accommodations at school or on the SAT or ACT" },
+  { href: "/concussion/", topic: "Concussion", reason: "A head injury or sports concussion" },
+  { href: "/pediatric-neuropsychology/", topic: "Giftedness, OCD and more", reason: "Very bright but struggling, or perfectionism and OCD" },
+];
+const adults = [
+  { href: "/adult-onset-adhd/", topic: "Adult-onset ADHD", reason: "Focus problems you have had for years, or ADHD that may have been missed" },
+  { href: "/emerging-adulthood/", topic: "Emerging adulthood", reason: "New struggles in college or an early career" },
+  { href: "/testing-accommodations/", topic: "Testing accommodations", reason: "Documentation for the LSAT, MCAT or GRE, or for workplace accommodations" },
+  { href: "/adult-neuropsychology/", topic: "Memory and cognitive assessment", reason: "Changes in memory, attention or thinking" },
+  { href: "/concussion/", topic: "Concussion", reason: "After a concussion or sports injury" },
+  { href: "/adult-neuropsychology/", topic: "Baseline testing", reason: "A baseline of how you think today, to compare against later" },
+];
+
+const steps = [
+  ["Free consultation", "A 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs."],
+  ["Assessment", "Comprehensive testing tailored to your specific concerns, typically 4 to 8 hours across multiple sessions."],
+  ["Results and action plan", "Detailed findings, a diagnosis if applicable, and actionable recommendations for home, school or work, explained in a feedback session."],
+];
+
+const legal = [
+  { href: "/independent-medical-exam/", title: "Independent medical exams", text: "Neurocognitive and personality examinations in the medicolegal context, for private law firms and federal agencies.", link: "About IMEs" },
+  { href: "/mental-health-diversion/", title: "Mental health diversion", text: "Neuropsychological evaluations for pretrial diversion under California SB 215.", link: "About diversion evaluations" },
+  { href: "/forensic-neuropsychology/", title: "Competency and expert testimony", text: "Competency evaluations, criminal responsibility assessments and expert witness testimony.", link: "About forensic services" },
+];
+
+// A to Z index: every link from the current Services page (services.yml), sorted within each group.
+const groupTitle: Record<string, string> = { pediatric: "Children and teens", adult: "Adults", forensic: "Legal", conditions: "Conditions we evaluate" };
 const order = ["pediatric", "adult", "forensic", "conditions"];
-const groups = (await getCollection("services")).sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
-const rule = { pediatric: "border-sun", adult: "border-sage", forensic: "border-pacific", conditions: "border-apricot" } as Record<string, string>;
+const groups = (await getCollection("services"))
+  .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
+  .map((g) => ({ id: g.id, title: groupTitle[g.id] ?? g.data.title, links: [...g.data.links].sort((a, b) => a.text.localeCompare(b.text)) }));
 ---
 <Base
   title="Neuropsychological Services in Los Angeles | BrainWorkup"
@@ -14,21 +64,167 @@ const rule = { pediatric: "border-sun", adult: "border-sage", forensic: "border-
   jsonLd={jsonLd}
 >
   <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
-    <div class="mx-auto flex max-w-page flex-col gap-4">
-      <h1 class="m-0 text-display tracking-tight">Clinical neuropsychological services</h1>
-      <p class="m-0 max-w-reading text-lede text-text-muted">Neurocognitive and psychodiagnostic services are provided for pediatric populations, forensic and medicolegal cases, as well as for adults.</p>
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <div class="flex max-w-reading flex-col gap-5">
+        <p class="m-0 font-bold text-eyebrow">Services</p>
+        <h1 class="m-0 text-display tracking-tight">Find the right evaluation, for your child, yourself or your client</h1>
+        <p class="m-0 text-lede text-text-muted">
+          Dr. Joey Trampush provides neuropsychological evaluations for children, teens and adults, and for attorneys and courts. Choose the group that fits, or book a free 15-minute consultation and we will help you decide.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <Button href={site.scheduleHref}>Book a free consultation</Button>
+          <Button href={site.phoneHref} variant="secondary">Call {site.phone}</Button>
+        </div>
+        <p class="m-0 text-[0.9375rem] text-text-muted">{site.disclaimer}</p>
+      </div>
+      <nav aria-label="Jump to an audience" class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,18.75rem),1fr))] gap-5">
+        <AudienceCard href="#children" tone="child" title="Children and teens" label="For parents">Evaluations for your child or teen.</AudienceCard>
+        <AudienceCard href="#adults" tone="adult" title="Adults" label="For yourself">Evaluations for adults, including adult ADHD.</AudienceCard>
+        <AudienceCard href="#legal" tone="legal" title="Legal matters" label="For attorneys and courts">Forensic and medicolegal evaluations.</AudienceCard>
+      </nav>
+      <dl aria-label="At a glance" class="m-0 grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-3">
+        {glance.map(([term, detail]) => (
+          <div class="flex flex-col gap-1 rounded-tile bg-surface p-5">
+            <dt class="font-serif text-xl font-semibold">{term}</dt>
+            <dd class="m-0 text-text-muted">{detail}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   </header>
-  <div class="mx-auto grid max-w-page grid-cols-[repeat(auto-fit,minmax(min(100%,17rem),1fr))] gap-5 px-gutter py-section">
-    {groups.map((g) => (
-      <section aria-labelledby={g.id} class:list={["flex flex-col gap-3 rounded-card border-t-8 bg-surface p-7", rule[g.id]]}>
-        <h2 id={g.id} class="m-0 text-2xl">{g.data.title}</h2>
-        <p class="m-0 text-text-muted">{g.data.subtitle}</p>
-        <ul class="m-0 flex list-none flex-col gap-2 p-0 font-semibold">
-          {g.data.links.map((l) => <li><a href={l.href}>{l.text}</a></li>)}
-        </ul>
-      </section>
-    ))}
-  </div>
-  <BookingStrip />
+
+  <AudienceSection
+    id="children"
+    ground="bg"
+    eyebrow="For parents"
+    title="Evaluations for children and teens"
+    intro="If you are worried about how your child learns, pays attention, gets along with others or copes, an evaluation shows what is going on and what will help at home and at school."
+    reasonsHeading="Common reasons families reach out"
+    reasons={children}
+    byAge={[
+      { href: "/preschool/", label: "Preschool and young children" },
+      { href: "/school-age/", label: "School-age children and tweens" },
+      { href: "/adolescent/", label: "Teens and high schoolers" },
+    ]}
+    receive={[
+      "A written report on your child's strengths and challenges",
+      "A feedback session to go over the results with you",
+      "Practical recommendations for home and school",
+      "Recommendations for IEP and 504 plans and accommodations",
+    ]}
+    fee="Typical fee: $3,500 to $5,000."
+    more={{ href: "/pediatric-neuropsychology/", label: "More about pediatric evaluations" }}
+  />
+
+  <AudienceSection
+    id="adults"
+    ground="surface"
+    eyebrow="For adults"
+    title="Evaluations for yourself"
+    intro="For adults who want clear answers about attention, learning, memory or thinking, and documentation for school, testing agencies and work."
+    reasonsHeading="Common reasons adults reach out"
+    reasons={adults}
+    receive={[
+      "A written report with a diagnosis, if one applies",
+      "A feedback session to go over the results",
+      "Recommendations for school, work and daily life",
+      "Documentation for testing agencies and workplace accommodations",
+    ]}
+    fee="Typical fee for an adult ADHD evaluation: $2,500 to $4,500."
+    more={{ href: "/adult-neuropsychology/", label: "More about adult evaluations" }}
+  />
+
+  <section id="how" aria-labelledby="how-h" class="scroll-mt-6 px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <h2 id="how-h" class="m-0 text-h2">How an evaluation works</h2>
+      <ol class="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-5 p-0">
+        {steps.map(([title, text], i) => (
+          <li class="flex flex-col gap-2 rounded-card bg-surface p-6">
+            <span aria-hidden="true" class="flex size-10 items-center justify-center rounded-pill bg-accent font-bold text-on-accent">{i + 1}</span>
+            <h3 class="m-0 text-2xl">{title}</h3>
+            <p class="m-0">{text}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="flex flex-wrap gap-10">
+        <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
+          <h3 class="m-0 text-2xl">Where and how</h3>
+          <p class="m-0">
+            Consultation and feedback sessions are by telehealth. Testing is in person at our two offices, both inside BizHaus Coworking and Private Office Space. Occasionally, testing can be done at your home for an additional fee; please ask during your consultation.
+          </p>
+          <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-3">
+            {site.offices.map((o) => (
+              <p class="m-0 rounded-tile bg-surface p-4"><strong>{o.name}</strong><br />{o.street}<br />{o.city}</p>
+            ))}
+          </div>
+        </div>
+        <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
+          <h3 class="m-0 text-2xl">Fees and insurance</h3>
+          <p class="m-0">{feeNote} Other types of evaluation are considered case by case.</p>
+          <p class="m-0">
+            We do not accept insurance at this time. We provide a detailed superbill that you can submit to your insurance company for out-of-network reimbursement. Payment is due at the time of service; we accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX.
+          </p>
+          <a href="/faq/" class="font-bold">Read the FAQ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legal" aria-labelledby="legal-h" class="scroll-mt-6 bg-band px-gutter py-section text-on-band [&_:focus-visible]:outline-focus-on-band">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <div class="flex max-w-reading flex-col gap-3">
+        <p class="m-0 font-bold text-band-link">For attorneys and courts</p>
+        <h2 id="legal-h" class="m-0 text-h2">Forensic and medicolegal evaluations</h2>
+        <p class="m-0 text-lede text-on-band-muted">
+          Dr. Trampush conducts neurocognitive and personality examinations for private law firms and federal agencies, and serves as an expert witness. Medical-legal reports are grounded in evidence-based testing and objective analysis.
+        </p>
+      </div>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16.25rem),1fr))] gap-4.5">
+        {legal.map((c) => (
+          <a href={c.href} class="group flex flex-col gap-3 rounded-card bg-band-raised p-6 text-on-band no-underline hover:text-on-band">
+            <span class="font-serif text-2xl font-semibold">{c.title}</span>
+            <span class="text-on-band-muted">{c.text}</span>
+            <span class="mt-auto font-bold text-band-link group-hover:underline">{c.link}</span>
+          </a>
+        ))}
+      </div>
+      <div class="flex flex-wrap gap-10">
+        <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-3">
+          <h3 class="m-0 text-2xl">How a case begins</h3>
+          <ol class="m-0 list-decimal pl-5">
+            <li class="my-1">A consultation to discuss the referral question and the records involved</li>
+            <li class="my-1">Record review, interview and evidence-based testing</li>
+            <li class="my-1">A medical-legal report, followed by testimony if the case requires it</li>
+          </ol>
+        </div>
+        <div class="flex min-w-0 flex-[1_1_20rem] flex-col items-start gap-3">
+          <p class="m-0 font-bold">Typical forensic evaluation: $3,500 to $7,000.</p>
+          <p class="m-0 text-on-band-muted">{feeNote}</p>
+          <a href={feePdf} class="font-bold text-band-link hover:text-on-band">Forensic fee schedule (PDF)</a>
+          <a href={site.phoneHref} class="font-bold text-band-link hover:text-on-band">Discuss a case: {site.phone}</a>
+          <a href="/joey-trampush/" class="text-band-link hover:text-on-band">Dr. Trampush's background</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="all-h" class="px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <h2 id="all-h" class="m-0 text-h2">All evaluation topics</h2>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-8">
+        {groups.map((g) => (
+          <div class="flex flex-col gap-3">
+            <h3 class="m-0 text-xl">{g.title}</h3>
+            <ul class="m-0 flex list-none flex-col gap-2 p-0">
+              {g.links.map((l) => <li><a href={l.href}>{l.text}</a></li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <BookingStrip heading="Not sure which evaluation you need?">
+    Book a free 15-minute consultation and we will help you decide. We aim to respond to all inquiries within 24 to 48 hours on business days.
+  </BookingStrip>
 </Base>
