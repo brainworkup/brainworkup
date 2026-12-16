@@ -9,11 +9,7 @@
   "orientation": "portrait-primary",
   "scope": "/",
   "lang": "en-US",
-  "categories": [
-    "health",
-    "medical",
-    "psychology"
-  ],
+  "categories": ["health", "medical", "psychology"],
   "icons": [
     {
       "src": "favicon-192x192.png",

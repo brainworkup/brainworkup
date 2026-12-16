@@ -5,12 +5,18 @@
 import { readFileSync } from "node:fs";
 
 const primitives = Object.fromEntries(
-  [...readFileSync("src/styles/tokens.css", "utf8").matchAll(/(--mb-[\w-]+):\s*(#[0-9a-f]{6})/gi)].map((m) => [m[1], m[2]]),
+  [
+    ...readFileSync("src/styles/tokens.css", "utf8").matchAll(
+      /(--mb-[\w-]+):\s*(#[0-9a-f]{6})/gi,
+    ),
+  ].map((m) => [m[1], m[2]]),
 );
 const roles = Object.fromEntries(
-  [...readFileSync("src/styles/global.css", "utf8").matchAll(/--color-([\w-]+):\s*light-dark\(var\((--mb-[\w-]+)\),\s*var\((--mb-[\w-]+)\)\)/g)].map(
-    (m) => [m[1], { light: primitives[m[2]], dark: primitives[m[3]] }],
-  ),
+  [
+    ...readFileSync("src/styles/global.css", "utf8").matchAll(
+      /--color-([\w-]+):\s*light-dark\(var\((--mb-[\w-]+)\),\s*var\((--mb-[\w-]+)\)\)/g,
+    ),
+  ].map((m) => [m[1], { light: primitives[m[2]], dark: primitives[m[3]] }]),
 );
 
 // [foreground role, background role, minimum ratio, where it is used]
@@ -49,7 +55,12 @@ const PAIRS = [
   ["focus", "bg", 3, "focus ring (non-text)"],
   ["focus-on-band", "band", 3, "focus ring on band (non-text)"],
   ["photo-frame", "bg", 3, "About photo frame (non-text)"],
-  ["photo-frame", "surface-warm", 3, "About photo frame on warm ground (non-text)"],
+  [
+    "photo-frame",
+    "surface-warm",
+    3,
+    "About photo frame on warm ground (non-text)",
+  ],
 ];
 
 const lum = (hex) => {
@@ -79,7 +90,9 @@ const rows = PAIRS.map(([fg, bg, min, use]) => {
 });
 
 if (process.argv.includes("--md") || failed) {
-  console.log("| Pair | Used for | Sunrise (light) | Sunset (dark) | Min |\n| --- | --- | --- | --- | --- |");
+  console.log(
+    "| Pair | Used for | Sunrise (light) | Sunset (dark) | Min |\n| --- | --- | --- | --- | --- |",
+  );
   console.log(rows.join("\n"));
 }
 if (failed) {

@@ -11,7 +11,10 @@ const RULES = [
   [/#[0-9a-fA-F]{3,8}\b/, "raw hex colour"],
   [/\b(rgba?|hsla?|oklch|oklab|lab|lch|hwb)\(/, "raw colour function"],
   [/var\(--mb-/, "Layer 1 primitive used outside src/styles"],
-  [/\b(bg|text|border|fill|stroke|from|to|via|ring|outline|decoration|shadow)-((slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3}|white|black)\b/, "Tailwind palette colour"],
+  [
+    /\b(bg|text|border|fill|stroke|from|to|via|ring|outline|decoration|shadow)-((slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3}|white|black)\b/,
+    "Tailwind palette colour",
+  ],
 ];
 
 const walk = (dir) =>
@@ -34,16 +37,23 @@ for (const root of ROOTS) {
       .forEach((line, i) => {
         if (line.includes("token-ok:")) return;
         // Fragment links like href="#top" are not colours.
-        const scrubbed = line.replace(/(href|id|for|aria-[a-z]+)="#?[^"]*"/g, "").replace(/\]\(#[^)]*\)/g, "");
+        const scrubbed = line
+          .replace(/(href|id|for|aria-[a-z]+)="#?[^"]*"/g, "")
+          .replace(/\]\(#[^)]*\)/g, "");
         for (const [re, why] of RULES) {
-          if (re.test(scrubbed)) problems.push(`${relative(".", file)}:${i + 1}  ${why}: ${line.trim().slice(0, 100)}`);
+          if (re.test(scrubbed))
+            problems.push(
+              `${relative(".", file)}:${i + 1}  ${why}: ${line.trim().slice(0, 100)}`,
+            );
         }
       });
   }
 }
 
 if (problems.length) {
-  console.error(`token-audit: ${problems.length} problem(s). Use a role from src/styles/global.css @theme.\n`);
+  console.error(
+    `token-audit: ${problems.length} problem(s). Use a role from src/styles/global.css @theme.\n`,
+  );
   console.error(problems.join("\n"));
   process.exit(1);
 }

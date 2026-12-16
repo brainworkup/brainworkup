@@ -30,4 +30,3 @@ See `CLAUDE.md` for commands and structure, and `specs/` for the design tokens.
 <div style="text-align:center">
     <img src="public/logo.webp" alt="bwu favicon" fig-align="center" width="70%"/>
 </div>
-
