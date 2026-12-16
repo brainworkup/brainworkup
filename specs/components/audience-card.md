@@ -7,7 +7,7 @@ evaluation for?", each a whole-card link.
 | --- | --- |
 | `href` | section landing page |
 | `tone` | `child`, `adult`, `legal` |
-| `title` | Lora 26px heading text |
+| `title` | Outfit 26px heading text |
 | `label` | section name shown at the foot |
 | slot | one-sentence description |
 

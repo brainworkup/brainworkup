@@ -85,7 +85,7 @@ const groups = (await getCollection("services"))
       <dl aria-label="At a glance" class="m-0 grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-3">
         {glance.map(([term, detail]) => (
           <div class="flex flex-col gap-1 rounded-tile bg-surface p-5">
-            <dt class="font-serif text-xl font-semibold">{term}</dt>
+            <dt class="font-heading text-xl font-semibold">{term}</dt>
             <dd class="m-0 text-text-muted">{detail}</dd>
           </div>
         ))}

@@ -12,10 +12,10 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.fontsource(),
-      name: "Lora",
-      cssVariable: "--font-lora",
+      name: "Outfit",
+      cssVariable: "--font-outfit",
       weights: [500, 600, 700],
-      styles: ["normal", "italic"],
+      styles: ["normal"],
       subsets: ["latin"],
     },
     {

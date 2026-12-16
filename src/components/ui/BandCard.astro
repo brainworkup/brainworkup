@@ -1,11 +1,11 @@
 ---
 // Whole-card link on the dark band, same structure as AudienceCard:
-// serif title, muted detail (slot), action label at the foot.
+// heading title, muted detail (slot), action label at the foot.
 interface Props { href: string; title: string; link: string }
 const { href, title, link } = Astro.props;
 ---
 <a href={href} class="group flex flex-col gap-3 rounded-card bg-band-raised p-6 text-on-band no-underline hover:text-on-band">
-  <span class="font-serif text-2xl font-semibold">{title}</span>
+  <span class="font-heading text-2xl font-semibold">{title}</span>
   <div class="text-on-band-muted"><slot /></div>
   <span class="mt-auto font-bold text-band-link group-hover:underline">{link}</span>
 </a>

@@ -68,7 +68,7 @@
 
   /* type: site sizes, 17px base (not Luria's dense 13px) */
   --font-sans: var(--font-karla), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-lora), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
   --text-base: 1.0625rem;
   --text-base--line-height: 1.6;
   --text-lede: 1.1875rem;
@@ -113,7 +113,7 @@
   h2,
   h3,
   h4 {
-    @apply font-serif font-semibold text-balance;
+    @apply font-heading font-semibold text-balance;
   }
   a {
     @apply text-link underline-offset-3 hover:text-link-hover;

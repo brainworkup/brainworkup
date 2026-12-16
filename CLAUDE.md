@@ -15,7 +15,7 @@ that source is in git history before the `astro-malibu` branch.)
 - **Astro 7**, static output to `dist/`, `trailingSlash: "always"` (every URL
   ends in `/`, matching the old Quarto URLs).
 - **Tailwind 4** through `@tailwindcss/vite`; no `tailwind.config`.
-- Fonts through the Astro Fonts API (Lora headings, Karla body), self-hosted.
+- Fonts through the Astro Fonts API (Outfit headings, Karla body), self-hosted.
 - `@astrojs/sitemap` makes `sitemap-index.xml`.
 - **Netlify builds the site** (`netlify.toml`: `npm run build`, publish `dist`).
   Static only; no server runtime.
