@@ -2,7 +2,6 @@
 // Shell for Markdown content pages: title block, prose body, section nav.
 import { getCollection } from "astro:content";
 import type { ImageMetadata } from "astro";
-import { Image } from "astro:assets";
 import Base from "./Base.astro";
 import BookingStrip from "@/components/home/BookingStrip.astro";
 
@@ -11,11 +10,10 @@ interface Props {
   metaTitle: string;
   description: string;
   subtitle?: string;
-  image?: ImageMetadata;
-  imageAlt?: string;
+  image?: ImageMetadata; // social card only; the body places the image itself
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { title, metaTitle, description, subtitle, image, imageAlt, jsonLd } = Astro.props;
+const { title, metaTitle, description, subtitle, image, jsonLd } = Astro.props;
 const path = Astro.url.pathname;
 const groups = await getCollection("services");
 const group = groups.find((g) => g.data.links.some((l) => l.href === path));
@@ -28,9 +26,6 @@ const group = groups.find((g) => g.data.links.some((l) => l.href === path));
         <h1 class="m-0 text-display tracking-tight">{title}</h1>
         {subtitle && <p class="m-0 text-lede text-text-muted">{subtitle}</p>}
       </div>
-      {image && (
-        <Image src={image} alt={imageAlt ?? ""} width={240} class="h-auto w-40 rounded-card sm:w-60" loading="eager" />
-      )}
     </div>
   </header>
   <div class="mx-auto flex max-w-page flex-wrap items-start gap-12 px-gutter py-section">
