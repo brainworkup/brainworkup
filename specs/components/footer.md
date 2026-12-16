@@ -9,8 +9,8 @@
    8.27 in Sunrise); links underline on hover. Focus ring `focus` (3:1+ on
    both ends).
 2. **Narrow strip** on `band`: footer nav from `nav` in `site.ts`
-   ("Dr. Trampush" shows as "About"), then copyright and the phone in
-   `band-link`, small print in `on-band-muted`. Focus ring `focus-on-band`.
+   ("Dr. Trampush" shows as "About"), then "© 2017–<build year> BrainWorkup"
+   in `on-band-muted` (no phone; Dec 2026). Focus ring `focus-on-band`.
 
 Replaces the old pink booking band, which read as advertising (Dec 2026):
 the colour stays, the sales pitch is gone.

@@ -2,7 +2,7 @@
 // Two parts: topics index on the sunset gradient, then a narrow band strip.
 // Spec: specs/components/footer.md
 import { getCollection } from "astro:content";
-import { nav, site } from "@/config/site";
+import { nav } from "@/config/site";
 const year = new Date().getFullYear();
 
 // Compact index of every evaluation topic (services.yml), alphabetical within each group.
@@ -30,10 +30,7 @@ const groups = (await getCollection("services"))
       <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
         {nav.map((item) => <a href={item.href} class="text-on-band hover:text-band-link">{item.label === "Dr. Trampush" ? "About" : item.label}</a>)}
       </nav>
-      <p class="m-0 text-on-band-muted">
-        Copyright 2017 to {year}, {site.legalName}.{" "}
-        <a href={site.phoneHref} class="text-band-link">{site.phone}</a>
-      </p>
+      <p class="m-0 text-on-band-muted">&copy; 2017&ndash;{year} BrainWorkup</p>
     </div>
   </div>
 </footer>
