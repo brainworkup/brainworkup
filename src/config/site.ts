@@ -11,7 +11,6 @@ export const site = {
   emailHref: "mailto:info@brainworkup.org",
   bookingUrl: "https://app.usemotion.com/meet/joey.trampush/consult",
   inquiryFormUrl: "https://forms.gle/UNx9qUcihytE63qt5",
-  scheduleHref: "/contact/#online-inquiry",
   serviceArea: "Serving all of Southern California",
   ages: "ages 5 through adult",
   disclaimer:

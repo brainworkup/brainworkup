@@ -1,16 +1,19 @@
 ---
-// Pill link-button. The site uses exactly one: "Schedule an evaluation" in the
-// navbar (Joey: keep sales calls to action subtle). Spec: specs/components/button.md
+// Pill link-button: coral, bold, apricot offset shadow. Used for the four main
+// navbar links; the current page shows in the darker hover shade.
+// Spec: specs/components/button.md
 interface Props {
   href: string;
+  current?: boolean;
   class?: string;
 }
-const { href, class: extra } = Astro.props;
+const { href, current = false, class: extra } = Astro.props;
 ---
 <a
   href={href}
+  aria-current={current ? "page" : undefined}
   class:list={[
-    "inline-flex min-h-11 items-center justify-center rounded-pill bg-accent px-5 py-2.5 font-bold text-on-accent no-underline shadow-[0_6px_0_-2px_var(--color-accent-shadow)] transition-colors hover:bg-accent-hover hover:text-on-accent",
+    "inline-flex min-h-11 items-center justify-center rounded-pill bg-accent px-5 py-2.5 font-bold text-on-accent no-underline shadow-[0_6px_0_-2px_var(--color-accent-shadow)] transition-colors hover:bg-accent-hover hover:text-on-accent aria-[current=page]:bg-accent-hover",
     extra,
   ]}
 ><slot /></a>
