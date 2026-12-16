@@ -4,14 +4,14 @@ titleMeta: Teen & Adolescent Neuropsychological Testing | BrainWorkup
 subtitle: Recognizing and Treating Older Teens and Adolescents
 description: Neuropsychological testing for teens and adolescents in Los Angeles, addressing ADHD, learning disorders, anxiety, and the unique cognitive challenges of adolescence.
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Adolescent Neuropsychological Testing in Los Angeles
   url: https://brainworkup.org/adolescent/
   description: Neuropsychological testing for teens and adolescents in Los Angeles, addressing ADHD, learning disorders, anxiety, and the unique cognitive challenges of adolescence.
   specialty: Adolescent Neuropsychology
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

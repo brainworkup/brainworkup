@@ -7,10 +7,10 @@ image: ./jwt-fitted-512.jpg
 imageAlt: Joey Trampush, PhD
 headerImage: true
 jsonLd:
-  '@context': https://schema.org
-  '@type': ProfilePage
+  "@context": https://schema.org
+  "@type": ProfilePage
   mainEntity:
-    '@type': Person
+    "@type": Person
     name: Joey W. Trampush
     givenName: Joey
     familyName: Trampush
@@ -21,31 +21,31 @@ jsonLd:
     url: https://brainworkup.org/joey-trampush/
     image: https://brainworkup.org/joey-trampush/jwt-fitted-512.jpg
     worksFor:
-    - '@type': MedicalBusiness
-      name: BrainWorkup Neuropsychology, LLC
-      url: https://brainworkup.org/
-    - '@type': CollegeOrUniversity
-      name: Keck School of Medicine of USC
-      department:
-        '@type': Organization
-        name: Department of Psychiatry and the Behavioral Sciences
+      - "@type": MedicalBusiness
+        name: BrainWorkup Neuropsychology, LLC
+        url: https://brainworkup.org/
+      - "@type": CollegeOrUniversity
+        name: Keck School of Medicine of USC
+        department:
+          "@type": Organization
+          name: Department of Psychiatry and the Behavioral Sciences
     alumniOf:
-      '@type': CollegeOrUniversity
+      "@type": CollegeOrUniversity
       name: University of Southern California
     knowsAbout:
-    - ADHD evaluation
-    - Neuropsychological testing
-    - Pediatric neuropsychology
-    - Forensic neuropsychology
-    - Learning disability assessment
-    - Autism spectrum evaluation
-    - Executive function testing
+      - ADHD evaluation
+      - Neuropsychological testing
+      - Pediatric neuropsychology
+      - Forensic neuropsychology
+      - Learning disability assessment
+      - Autism spectrum evaluation
+      - Executive function testing
     sameAs:
-    - https://www.linkedin.com/in/joey-trampush-brainworkup/
-    - https://twitter.com/brainworkup
+      - https://www.linkedin.com/in/joey-trampush-brainworkup/
+      - https://twitter.com/brainworkup
 ---
 
-## Welcome 
+## Welcome
 
 I am the founder and chief neuropsychologist at BrainWorkUp Neuropsychology,
 LLC, and an Assistant Professor at the [Keck School of Medicine of USC's

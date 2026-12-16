@@ -4,33 +4,31 @@ titleMeta: ADHD & Disability Testing Accommodations | BrainWorkup LA
 subtitle: Testing and school accommodations for students with disabilities
 description: Academic and standardized testing accommodations (e.g., MCAT, LSAT, SAT) for students with ADHD, learning disorders, emotional disorders, and disabilities.
 keywords:
-- testing accommodations evaluation
-- MCAT accommodations
-- LSAT accommodations
-- SAT accommodations
-- GRE accommodations
-- disability testing documentation
-- 504 plan evaluation
-- ADA accommodations neuropsychology
-- bar exam accommodations
-image: ./test-taker.webp
-imageAlt: Testing accommodations for ADHD and learning disabilities — BrainWorkup Neuropsychology Los Angeles.
+  - testing accommodations evaluation
+  - MCAT accommodations
+  - LSAT accommodations
+  - SAT accommodations
+  - GRE accommodations
+  - disability testing documentation
+  - 504 plan evaluation
+  - ADA accommodations neuropsychology
+  - bar exam accommodations
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Testing Accommodations Evaluation in Los Angeles
   url: https://brainworkup.org/testing-accommodations/
   description: Academic and standardized testing accommodations evaluations for ADHD, learning disorders, and disabilities, including SAT, ACT, LSAT, MCAT, GRE, and professional licensing exams.
   about:
-    '@type': MedicalTest
+    "@type": MedicalTest
     name: Neuropsychological Evaluation for Testing Accommodations
     usedToDiagnose:
-    - ADHD
-    - Dyslexia
-    - Learning Disability
-    - Anxiety Disorder
+      - ADHD
+      - Dyslexia
+      - Learning Disability
+      - Anxiety Disorder
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

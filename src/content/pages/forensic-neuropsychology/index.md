@@ -3,24 +3,22 @@ title: General Forensic Services
 titleMeta: Forensic Neuropsychology & IME in Los Angeles | BrainWorkup
 description: Forensic neuropsychological evaluations, independent medical exams (IME), and expert witness services in Los Angeles by Dr. Joey Trampush, Ph.D.
 keywords:
-- forensic neuropsychology Los Angeles
-- independent medical exam
-- IME neuropsychology
-- expert witness neuropsychologist
-- medicolegal evaluation
-- traumatic brain injury assessment
-- forensic cognitive testing
-image: ./forensic-384.webp
-imageAlt: BrainWorkup Neuropsychology — forensic neuropsychology and IME services in Los Angeles.
+  - forensic neuropsychology Los Angeles
+  - independent medical exam
+  - IME neuropsychology
+  - expert witness neuropsychologist
+  - medicolegal evaluation
+  - traumatic brain injury assessment
+  - forensic cognitive testing
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Forensic Neuropsychology & IME in Los Angeles
   url: https://brainworkup.org/forensic-neuropsychology/
   description: Forensic neuropsychological evaluations, independent medical exams (IME), and expert witness services in Los Angeles by Dr. Joey Trampush, Ph.D.
   specialty: Forensic Neuropsychology
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

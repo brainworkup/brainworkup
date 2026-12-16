@@ -6,59 +6,59 @@ description: Answers to common questions about neuropsychological evaluations, A
 image: ./logo-transparent-384.webp
 imageAlt: BrainWorkup Neuropsychology — frequently asked questions about neuropsychological evaluations.
 jsonLd:
-  '@context': https://schema.org
-  '@type': FAQPage
+  "@context": https://schema.org
+  "@type": FAQPage
   mainEntity:
-  - '@type': Question
-    name: What does a neuropsychological evaluation include?
-    acceptedAnswer:
-      '@type': Answer
-      text: Our evaluations typically include a neurobehavioral status exam and clinical interview, a review of relevant medical, psychological, and educational records, and neurocognitive and neurobehavioral tests that assess strengths and weaknesses in general cognitive ability, academic skills (reading, writing, spelling, math), verbal and language skills, visual perception and construction, attention and executive function, memory, sensorimotor skills, social cognition, and emotional, behavioral, and personality functioning.
-  - '@type': Question
-    name: How long does an evaluation take?
-    acceptedAnswer:
-      '@type': Answer
-      text: Evaluations typically require 4 to 8 hours across multiple sessions.
-  - '@type': Question
-    name: What happens after the evaluation?
-    acceptedAnswer:
-      '@type': Answer
-      text: We compile a detailed report integrating our findings. The report is provided to you, your school, and any relevant organizations for academic accommodations, and a feedback session is held to discuss the results and treatment recommendations.
-  - '@type': Question
-    name: What conditions do you evaluate?
-    acceptedAnswer:
-      '@type': Answer
-      text: We provide comprehensive, evidence-based neuropsychological evaluations for children, adolescents, and adults, identifying and proposing solutions for conditions including ADHD, learning disabilities such as dyslexia, and autism spectrum disorders.
-  - '@type': Question
-    name: What ages do you evaluate?
-    acceptedAnswer:
-      '@type': Answer
-      text: We are trained in developmental neuropsychology and can evaluate anyone in any stage of life, from children to teens to older adults.
-  - '@type': Question
-    name: Why is neurocognitive testing useful?
-    acceptedAnswer:
-      '@type': Answer
-      text: Performance on the neurocognitive tests we use predicts a wide range of social, health, and behavioral outcomes. An initial evaluation serves as a baseline, so later evaluations can track changes over time, evaluate the effects of a treatment, surgical procedure, or passage of time, and monitor recovery, deterioration, or stabilization of function.
-  - '@type': Question
-    name: What does an evaluation cost?
-    acceptedAnswer:
-      '@type': Answer
-      text: Typical ranges are $3,500 to $5,000 for a pediatric evaluation, $3,500 to $7,000 for a forensic evaluation, and $2,500 to $4,500 for an adult ADHD evaluation. Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
-  - '@type': Question
-    name: Do you accept insurance?
-    acceptedAnswer:
-      '@type': Answer
-      text: We do not accept insurance at this time. We provide a detailed superbill that you can submit to your insurance company for reimbursement, and we recommend contacting your insurance company to determine your out-of-network benefits.
-  - '@type': Question
-    name: How can I pay?
-    acceptedAnswer:
-      '@type': Answer
-      text: We accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX. Payment is due at the time of service.
-  - '@type': Question
-    name: Are sessions in person or by telemedicine?
-    acceptedAnswer:
-      '@type': Answer
-      text: We offer telemedicine for the initial consultation and feedback sessions, and in-person testing for the assessment itself. Occasionally, in-person testing can be done at your home for an additional fee.
+    - "@type": Question
+      name: What does a neuropsychological evaluation include?
+      acceptedAnswer:
+        "@type": Answer
+        text: Our evaluations typically include a neurobehavioral status exam and clinical interview, a review of relevant medical, psychological, and educational records, and neurocognitive and neurobehavioral tests that assess strengths and weaknesses in general cognitive ability, academic skills (reading, writing, spelling, math), verbal and language skills, visual perception and construction, attention and executive function, memory, sensorimotor skills, social cognition, and emotional, behavioral, and personality functioning.
+    - "@type": Question
+      name: How long does an evaluation take?
+      acceptedAnswer:
+        "@type": Answer
+        text: Evaluations typically require 4 to 8 hours across multiple sessions.
+    - "@type": Question
+      name: What happens after the evaluation?
+      acceptedAnswer:
+        "@type": Answer
+        text: We compile a detailed report integrating our findings. The report is provided to you, your school, and any relevant organizations for academic accommodations, and a feedback session is held to discuss the results and treatment recommendations.
+    - "@type": Question
+      name: What conditions do you evaluate?
+      acceptedAnswer:
+        "@type": Answer
+        text: We provide comprehensive, evidence-based neuropsychological evaluations for children, adolescents, and adults, identifying and proposing solutions for conditions including ADHD, learning disabilities such as dyslexia, and autism spectrum disorders.
+    - "@type": Question
+      name: What ages do you evaluate?
+      acceptedAnswer:
+        "@type": Answer
+        text: We are trained in developmental neuropsychology and can evaluate anyone in any stage of life, from children to teens to older adults.
+    - "@type": Question
+      name: Why is neurocognitive testing useful?
+      acceptedAnswer:
+        "@type": Answer
+        text: Performance on the neurocognitive tests we use predicts a wide range of social, health, and behavioral outcomes. An initial evaluation serves as a baseline, so later evaluations can track changes over time, evaluate the effects of a treatment, surgical procedure, or passage of time, and monitor recovery, deterioration, or stabilization of function.
+    - "@type": Question
+      name: What does an evaluation cost?
+      acceptedAnswer:
+        "@type": Answer
+        text: Typical ranges are $3,500 to $5,000 for a pediatric evaluation, $3,500 to $7,000 for a forensic evaluation, and $2,500 to $4,500 for an adult ADHD evaluation. Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
+    - "@type": Question
+      name: Do you accept insurance?
+      acceptedAnswer:
+        "@type": Answer
+        text: We do not accept insurance at this time. We provide a detailed superbill that you can submit to your insurance company for reimbursement, and we recommend contacting your insurance company to determine your out-of-network benefits.
+    - "@type": Question
+      name: How can I pay?
+      acceptedAnswer:
+        "@type": Answer
+        text: We accept cash, checks, Venmo, Zelle, MasterCard, Visa and AMEX. Payment is due at the time of service.
+    - "@type": Question
+      name: Are sessions in person or by telemedicine?
+      acceptedAnswer:
+        "@type": Answer
+        text: We offer telemedicine for the initial consultation and feedback sessions, and in-person testing for the assessment itself. Occasionally, in-person testing can be done at your home for an additional fee.
 ---
 
 <aside class="callout important">
@@ -89,7 +89,7 @@ evaluations are important.
 - A neurobehavioral status exam and clinical interview to gather background information on psychological, medical, educational, and social aspects, alongside current cognitive and psychological functioning.
 - Review of relevant medical, psychological, and educational records for a comprehensive understanding of your psychological and academic history.
 - Administration of neurocognitive and neurobehavioral tests to assess strengths
-and weaknesses, including:
+  and weaknesses, including:
 
   - General Cognitive Ability
   - Academic Skills (reading, writing, spelling, math)
@@ -127,10 +127,10 @@ disorders and more.
 ## Fee Structure
 
 | Evaluation type | Typical range |
-|---|---|
-| Pediatric | $3,500–$5,000 |
-| Forensic | $3,500–$7,000 |
-| Adult ADHD | $2,500–$4,500 |
+| --------------- | ------------- |
+| Pediatric       | $3,500–$5,000 |
+| Forensic        | $3,500–$7,000 |
+| Adult ADHD      | $2,500–$4,500 |
 
 Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
 

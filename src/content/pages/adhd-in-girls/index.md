@@ -4,28 +4,26 @@ titleMeta: ADHD in Girls & Women | BrainWorkup Neuropsychology LA
 subtitle: Recognizing and Treating ADHD in Girls and Women
 description: ADHD evaluations for girls and women in Los Angeles, designed to identify overlooked symptoms and provide clear, personalized next steps.
 keywords:
-- ADHD in girls
-- female ADHD
-- ADHD symptoms in girls
-- ADHD in women
-- undiagnosed ADHD
-- ADHD testing for girls
-- ADHD evaluation
-- female ADHD diagnosis
-- attention deficit hyperactivity disorder in females
-image: ./optimized-adhd-girls-image.webp
-imageAlt: ADHD evaluation for girls and women — BrainWorkup Neuropsychology Los Angeles.
+  - ADHD in girls
+  - female ADHD
+  - ADHD symptoms in girls
+  - ADHD in women
+  - undiagnosed ADHD
+  - ADHD testing for girls
+  - ADHD evaluation
+  - female ADHD diagnosis
+  - attention deficit hyperactivity disorder in females
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: ADHD in Girls & Women — Evaluation in Los Angeles
   url: https://brainworkup.org/adhd-in-girls/
   description: ADHD evaluations for girls and women in Los Angeles, designed to identify overlooked symptoms and provide clear, personalized next steps.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: ADHD in Girls and Women
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---
@@ -51,6 +49,7 @@ Girls with ADHD frequently go undiagnosed because:
 ADHD can manifest differently in girls and young women. Common signs include:
 
 ### Inattention Signs
+
 - Difficulty sustaining attention in tasks or activities
 - Appearing to not listen when spoken to directly
 - Struggling with organization and time management
@@ -58,6 +57,7 @@ ADHD can manifest differently in girls and young women. Common signs include:
 - Being easily distracted by external stimuli or thoughts
 
 ### Social and Emotional Signs
+
 - Excessive talking or interrupting in conversations
 - Difficulty maintaining friendships
 - Heightened emotional sensitivity
@@ -65,6 +65,7 @@ ADHD can manifest differently in girls and young women. Common signs include:
 - Anxiety or mood fluctuations
 
 ### Academic Signs
+
 - Inconsistent academic performance
 - Procrastination and difficulty completing assignments
 - Careless mistakes in schoolwork
@@ -95,6 +96,7 @@ Early identification and appropriate intervention for girls with ADHD can:
 ## Contact Us for an ADHD Evaluation
 
 We welcome inquiries if:
+
 - You're concerned your daughter may have ADHD
 - You're a young woman who suspects you may have undiagnosed ADHD
 - You're a college student who has gone under the radar for ADHD
@@ -105,9 +107,11 @@ We welcome inquiries if:
 ## Recommended Resources
 
 ### Books
+
 - [Straight Talk about ADHD in Girls](https://www.guilford.com/books/Straight-Talk-about-ADHD-in-Girls/Stephen-Hinshaw/9781462547517) by Dr. Stephen Hinshaw
 - [Understanding Girls with ADHD](https://www.amazon.com/Understanding-Girls-ADHD-Updated-Revised/dp/0971460973/) by Kathleen Nadeau, Ellen Littman, and Patricia Quinn
 
 ### Organizations
+
 - [CHADD (Children and Adults with ADHD)](https://chadd.org/)
 - [ADDA (Attention Deficit Disorder Association)](https://add.org/)

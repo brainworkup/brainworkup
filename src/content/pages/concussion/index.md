@@ -3,25 +3,25 @@ title: Sports-Related Concussion
 titleMeta: Sports Concussion Neuropsychological Evaluation | BrainWorkup
 description: Sports concussion neuropsychological evaluation in Los Angeles with baseline testing, post-concussion assessment, and return-to-play/return-to-learn guidance.
 keywords:
-- concussion testing Los Angeles
-- sports concussion evaluation
-- baseline concussion testing
-- post-concussion assessment
-- return to play evaluation
-- traumatic brain injury testing
-- youth athlete concussion
+  - concussion testing Los Angeles
+  - sports concussion evaluation
+  - baseline concussion testing
+  - post-concussion assessment
+  - return to play evaluation
+  - traumatic brain injury testing
+  - youth athlete concussion
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Sports Concussion Neuropsychological Evaluation in Los Angeles
   url: https://brainworkup.org/concussion/
   description: Sports concussion neuropsychological evaluation in Los Angeles with baseline testing, post-concussion assessment, and return-to-play/return-to-learn guidance.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Concussion
     alternateName: Mild Traumatic Brain Injury
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

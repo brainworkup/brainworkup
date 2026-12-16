@@ -4,27 +4,25 @@ titleMeta: Dyslexia Testing & Evaluation in Los Angeles | BrainWorkup
 subtitle: Dyslexia is a common learning disorder that affects how easily and efficiently you can learn to read.
 description: Dyslexia testing and learning disability evaluations in Los Angeles for children and adults, including recommendations for school and workplace accommodations.
 keywords:
-- dyslexia testing Los Angeles
-- learning disability evaluation
-- dyslexia diagnosis
-- reading disorder testing
-- dyscalculia assessment
-- dysgraphia evaluation
-- IEP evaluation
-- 504 plan documentation
-image: ./dyslexia.webp
-imageAlt: Dyslexia testing and learning disability evaluation — BrainWorkup Neuropsychology Los Angeles.
+  - dyslexia testing Los Angeles
+  - learning disability evaluation
+  - dyslexia diagnosis
+  - reading disorder testing
+  - dyscalculia assessment
+  - dysgraphia evaluation
+  - IEP evaluation
+  - 504 plan documentation
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Dyslexia Testing & Evaluation in Los Angeles
   url: https://brainworkup.org/dyslexia/
   description: Dyslexia testing and learning disability evaluations in Los Angeles for children and adults, including recommendations for school and workplace accommodations.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Dyslexia
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---
@@ -41,7 +39,7 @@ Working closely with you, your family, and your teachers, we provide practical f
 
 ## Dyslexia Definition
 
-> *Dyslexia* means an individual has a neurobiologically based cognitive processing problem that affects how easily and efficiently they can learn to read. Dyslexia is a common condition: some experts believe 5-10% of people have it; others say as many as 17% of people show signs of reading challenges. Dyslexia is formally classified as a specific learning disability in reading. People with dyslexia have trouble reading at a good pace and without mistakes. They may also have a hard time with reading comprehension, spelling, and writing. Importantly, these challenges are not a problem with intelligence.
+> _Dyslexia_ means an individual has a neurobiologically based cognitive processing problem that affects how easily and efficiently they can learn to read. Dyslexia is a common condition: some experts believe 5-10% of people have it; others say as many as 17% of people show signs of reading challenges. Dyslexia is formally classified as a specific learning disability in reading. People with dyslexia have trouble reading at a good pace and without mistakes. They may also have a hard time with reading comprehension, spelling, and writing. Importantly, these challenges are not a problem with intelligence.
 
 Approximately 24% of individuals diagnosed with dyslexia are able to achieve reading skills commensurate with nondyslexic peers. A concept in the research literature is one of "compensated dyslexia"[@vanviersenHighReadingSkills2016], which is used to describe these individuals because they use strengths in other areas to compensate for deficits in reading. Dyslexia is underidentified in this population because the dyslexia can be masked by strengths in vocabulary and intelligence, making it especially difficult to identify in high-achieving individuals.
 

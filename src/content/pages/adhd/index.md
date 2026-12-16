@@ -4,28 +4,26 @@ titleMeta: ADHD Testing & Evaluation in Los Angeles | BrainWorkup
 subtitle: Evaluating ADHD across the lifespan
 description: Comprehensive ADHD testing in Los Angeles for children, teens, and adults, with clear diagnosis and personalized recommendations.
 keywords:
-- ADHD testing Los Angeles
-- ADHD evaluation
-- ADHD diagnosis
-- attention deficit hyperactivity disorder
-- ADHD testing for children
-- adult ADHD assessment
-- neuropsychological testing ADHD
-- ADHD specialist Los Angeles
-image: ./adhd-black.webp
-imageAlt: ADHD testing and evaluation — BrainWorkup Neuropsychology Los Angeles.
+  - ADHD testing Los Angeles
+  - ADHD evaluation
+  - ADHD diagnosis
+  - attention deficit hyperactivity disorder
+  - ADHD testing for children
+  - adult ADHD assessment
+  - neuropsychological testing ADHD
+  - ADHD specialist Los Angeles
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: ADHD Testing & Evaluation in Los Angeles
   url: https://brainworkup.org/adhd/
   description: Comprehensive ADHD testing in Los Angeles for children, teens, and adults, with clear diagnosis and personalized recommendations.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Attention Deficit Hyperactivity Disorder
     alternateName: ADHD
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

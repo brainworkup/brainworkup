@@ -3,24 +3,24 @@ title: Independent Medical Exams
 titleMeta: Independent Medical Exams (IME) | BrainWorkup Neuropsychology
 description: Expert forensic, medicolegal, and IME evaluations for neurodevelopmental, psychiatric, and traumatic brain injury in Los Angeles.
 keywords:
-- independent medical exam Los Angeles
-- IME neuropsychology
-- forensic evaluation
-- expert witness neuropsychologist
-- traumatic brain injury assessment
-- medicolegal neuropsychological evaluation
+  - independent medical exam Los Angeles
+  - IME neuropsychology
+  - forensic evaluation
+  - expert witness neuropsychologist
+  - traumatic brain injury assessment
+  - medicolegal neuropsychological evaluation
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Independent Medical Exams (IME) in Los Angeles
   url: https://brainworkup.org/independent-medical-exam/
   description: Expert forensic, medicolegal, and IME evaluations for neurodevelopmental, psychiatric, and traumatic brain injury in Los Angeles.
   about:
-    '@type': MedicalTest
+    "@type": MedicalTest
     name: Independent Medical Examination
     description: Comprehensive forensic neuropsychological evaluation for medicolegal purposes
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

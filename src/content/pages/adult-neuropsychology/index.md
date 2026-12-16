@@ -4,23 +4,21 @@ titleMeta: Adult Neuropsychological Assessment in Los Angeles | BrainWorkup
 subtitle: Neurocognitive Testing in Adults
 description: Adult neuropsychological evaluation in Los Angeles for ADHD, memory concerns, learning disorders, and cognitive changes across adulthood.
 keywords:
-- adult neuropsychological evaluation Los Angeles
-- adult ADHD testing
-- memory assessment
-- cognitive evaluation adults
-- neuropsychologist Los Angeles
-- adult learning disability testing
-image: ./adults.webp
-imageAlt: Adult neuropsychology services — BrainWorkup Neuropsychology Los Angeles.
+  - adult neuropsychological evaluation Los Angeles
+  - adult ADHD testing
+  - memory assessment
+  - cognitive evaluation adults
+  - neuropsychologist Los Angeles
+  - adult learning disability testing
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Adult Neuropsychological Assessment in Los Angeles
   url: https://brainworkup.org/adult-neuropsychology/
   description: Adult neuropsychological evaluation in Los Angeles for ADHD, memory concerns, learning disorders, and cognitive changes across adulthood.
   specialty: Adult Neuropsychology
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

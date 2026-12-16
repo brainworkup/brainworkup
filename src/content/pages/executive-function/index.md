@@ -1,31 +1,29 @@
 ---
 title: Executive Functioning
 titleMeta: Executive Function Testing Los Angeles | BrainWorkup
-subtitle: 'Diving Deep into Executive Function: The Core of Neurocognitive Health'
+subtitle: "Diving Deep into Executive Function: The Core of Neurocognitive Health"
 description: Executive function evaluation in Los Angeles for ADHD, autism, anxiety, and brain injury with clear findings and personalized recommendations.
 keywords:
-- executive function testing Los Angeles
-- executive function evaluation
-- cognitive flexibility assessment
-- working memory testing
-- ADHD executive function
-- prefrontal cortex assessment
-image: ./executive-optimized.webp
-imageAlt: Executive function testing in Los Angeles — BrainWorkup Neuropsychology.
+  - executive function testing Los Angeles
+  - executive function evaluation
+  - cognitive flexibility assessment
+  - working memory testing
+  - ADHD executive function
+  - prefrontal cortex assessment
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Executive Function Testing in Los Angeles
   url: https://brainworkup.org/executive-function/
   description: Executive function evaluation in Los Angeles for ADHD, autism, anxiety, and brain injury with clear findings and personalized recommendations.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Executive Function Disorder
     associatedAnatomy:
-      '@type': AnatomicalStructure
+      "@type": AnatomicalStructure
       name: Prefrontal Cortex
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

@@ -4,26 +4,26 @@ titleMeta: Autism Spectrum Evaluation Los Angeles | BrainWorkup
 subtitle: Evaluating social difficulties, behavioral patterns, and sensory processing differences characteristic of autism spectrum disorders
 description: Comprehensive autism evaluations in Los Angeles assessing social communication, behavioral patterns, and sensory processing across childhood through adulthood.
 keywords:
-- autism evaluation Los Angeles
-- autism spectrum disorder testing
-- ASD assessment
-- autism diagnosis
-- social communication evaluation
-- sensory processing assessment
-- autism testing children
-- autism testing adults
+  - autism evaluation Los Angeles
+  - autism spectrum disorder testing
+  - ASD assessment
+  - autism diagnosis
+  - social communication evaluation
+  - sensory processing assessment
+  - autism testing children
+  - autism testing adults
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Autism Spectrum Evaluation in Los Angeles
   url: https://brainworkup.org/autism/
   description: Comprehensive autism evaluations in Los Angeles assessing social communication, behavioral patterns, and sensory processing across childhood through adulthood.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Autism Spectrum Disorder
     alternateName: ASD
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

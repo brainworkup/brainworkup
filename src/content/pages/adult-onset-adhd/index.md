@@ -4,27 +4,25 @@ titleMeta: Adult-Onset ADHD Evaluation Los Angeles | BrainWorkup
 subtitle: Understanding the controversy
 description: Adult-onset ADHD evaluation in Los Angeles focused on late-diagnosed ADHD in adults and differential assessment from childhood-onset ADHD.
 keywords:
-- adult-onset ADHD
-- late-onset ADHD
-- adult ADHD diagnosis
-- ADHD evaluation adults
-- late-diagnosed ADHD
-- adult attention deficit disorder
-- ADHD testing Los Angeles
-image: ./adult-adhd.webp
-imageAlt: BrainWorkup Neuropsychology — adult-onset ADHD evaluation in Los Angeles.
+  - adult-onset ADHD
+  - late-onset ADHD
+  - adult ADHD diagnosis
+  - ADHD evaluation adults
+  - late-diagnosed ADHD
+  - adult attention deficit disorder
+  - ADHD testing Los Angeles
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Adult-Onset ADHD Evaluation in Los Angeles
   url: https://brainworkup.org/adult-onset-adhd/
   description: Adult-onset ADHD evaluation in Los Angeles focused on late-diagnosed ADHD in adults and differential assessment from childhood-onset ADHD.
   about:
-    '@type': MedicalCondition
+    "@type": MedicalCondition
     name: Adult-Onset Attention Deficit Hyperactivity Disorder
     alternateName: Late-Onset ADHD
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

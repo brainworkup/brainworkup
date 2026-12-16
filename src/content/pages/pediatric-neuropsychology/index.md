@@ -2,17 +2,15 @@
 title: Neurodevelopmental Services
 titleMeta: Pediatric Neuropsychology in Los Angeles | BrainWorkup
 description: Pediatric neuropsychological evaluations in Los Angeles for ADHD, autism, dyslexia, and other neurodevelopmental concerns in children and adolescents.
-image: ./kids-384.webp
-imageAlt: BrainWorkup Neuropsychology — pediatric neuropsychology services for children and adolescents in Los Angeles.
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Pediatric Neuropsychology in Los Angeles
   url: https://brainworkup.org/pediatric-neuropsychology/
   description: Pediatric neuropsychological evaluations in Los Angeles for ADHD, autism, dyslexia, and a broad range of neurodevelopmental conditions in children and adolescents.
   specialty: Pediatric Neuropsychology
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---

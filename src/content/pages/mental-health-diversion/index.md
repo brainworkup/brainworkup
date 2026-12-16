@@ -3,25 +3,25 @@ title: Mental Health Diversion
 titleMeta: Mental Health Diversion Evaluation Los Angeles | BrainWorkup
 description: Expert mental health diversion evaluations in Los Angeles under California SB 215. Dr. Joey Trampush provides neuropsychological assessments for pretrial diversion programs.
 keywords:
-- mental health diversion
-- SB 215
-- pretrial diversion
-- mental health evaluation
-- forensic neuropsychology
-- Los Angeles
-- California mental health diversion program
+  - mental health diversion
+  - SB 215
+  - pretrial diversion
+  - mental health evaluation
+  - forensic neuropsychology
+  - Los Angeles
+  - California mental health diversion program
 jsonLd:
-  '@context': https://schema.org
-  '@type': MedicalWebPage
+  "@context": https://schema.org
+  "@type": MedicalWebPage
   name: Mental Health Diversion Evaluation in Los Angeles
   url: https://brainworkup.org/mental-health-diversion/
   description: Mental health diversion neuropsychological evaluations in Los Angeles under California Senate Bill 215, providing expert assessment for pretrial diversion programs.
   about:
-    '@type': MedicalTest
+    "@type": MedicalTest
     name: Mental Health Diversion Evaluation
     description: Neuropsychological evaluation for pretrial mental health diversion under California SB 215
   provider:
-    '@type': MedicalBusiness
+    "@type": MedicalBusiness
     name: BrainWorkup Neuropsychology, LLC
     url: https://brainworkup.org/
 ---
