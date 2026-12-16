@@ -2,8 +2,11 @@
 
 `src/components/site/Navbar.astro`. Two rows:
 
-1. **Top strip** on `band`: "New patients: call (213) 495-1155 or schedule
-   online" and the email, links in `band-link`. Focus ring switches to
+1. **Top strip** on `band`: the social links (GitHub, Twitter, Instagram,
+   LinkedIn; `SocialLinks.astro`, Bootstrap Icons, URLs from `site.social`),
+   icon-only in `on-band` with hover `band-link`, 40px tap targets, each with
+   an `aria-label` and opening in a new tab. Replaced the old "New patients:
+   call... or schedule online" line and email (Dec 2026). Focus ring
    `focus-on-band`.
 2. **Header** on `bg` with a `border` rule: wordmark (`Wordmark.astro`, the
    placeholder striped sunset, plus "brainworkup / Neuropsychology"), then the
