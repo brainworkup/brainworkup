@@ -24,6 +24,22 @@ import { site } from "@/config/site";
     const mode = () =>
       document.documentElement.dataset.theme ??
       (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    // Botpress derives a shade scale from `color` and uses its darker steps for
+    // the launcher and pressed states (a maroon on light). Pin the steps it uses
+    // to the site's accent roles instead; they follow the theme live.
+    const css = ".bpReset,:host{--bpPrimary-500:var(--color-accent)!important;--bpPrimary-600:var(--color-accent)!important;--bpPrimary-700:var(--color-accent-hover)!important}";
+    const addStyle = (root) => {
+      if (!root || root.querySelector?.("#bw-accent")) return;
+      const st = document.createElement("style");
+      st.id = "bw-accent";
+      st.textContent = css;
+      (root.head ?? root).appendChild(st);
+    };
+    const styleLauncher = (tries) => {
+      const root = document.getElementById("fab-root")?.shadowRoot;
+      if (root) addStyle(root);
+      else if (tries > 0) setTimeout(() => styleLauncher(tries - 1), 500);
+    };
     const events = ["scroll", "pointerdown", "keydown", "touchstart"];
     const load = () => {
       if (state !== "idle") return;
@@ -34,8 +50,15 @@ import { site } from "@/config/site";
           window.botpress.init({
             botId: bp.botId,
             clientId: bp.clientId,
-            configuration: { ...bp.configuration, color: accent(), themeMode: mode() },
+            configuration: {
+              ...bp.configuration,
+              color: accent(),
+              themeMode: mode(),
+              botAvatar: location.origin + "/favicon-192x192.png",
+            },
           });
+          addStyle(document);
+          styleLauncher(40);
           state = "done";
         })
         .catch(() => { state = "idle"; });

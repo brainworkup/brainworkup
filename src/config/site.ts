@@ -44,8 +44,6 @@ export const site = {
     configuration: {
       version: "v2",
       botName: "BrainWorkup Assistant",
-      botAvatar:
-        "https://files.bpcontent.cloud/2026/10/12/18/20261012180513-B6FB8QMX.webp",
       botDescription: "How can I help you?",
       website: {
         title: "https://brainworkup.org",
