@@ -1,0 +1,51 @@
+# Service groups shown on /services/ and in each page's section nav.
+- id: pediatric
+  title: Pediatric Neuropsychology
+  subtitle: Child and adolescent neurocognitive assessment
+  links:
+  - text: Neurodevelopmental Services
+    href: /pediatric-neuropsychology/
+  - text: Preschoolers
+    href: /preschool/
+  - text: School-Age Children
+    href: /school-age/
+  - text: Adolescents
+    href: /adolescent/
+- id: adult
+  title: Adult Neuropsychology
+  subtitle: Neuropsychology of emerging adulthood including adult-onset ADHD
+  links:
+  - text: General Adult Services
+    href: /adult-neuropsychology/
+  - text: Emerging Adulthood
+    href: /emerging-adulthood/
+  - text: Adult-Onset ADHD
+    href: /adult-onset-adhd/
+- id: forensic
+  title: Forensic Neuropsychology
+  subtitle: Neurocognitive examination for forensic and medicolegal cases
+  links:
+  - text: General Forensic Services
+    href: /forensic-neuropsychology/
+  - text: Independent Medical Exams
+    href: /independent-medical-exam/
+  - text: Mental Health Diversion
+    href: /mental-health-diversion/
+- id: conditions
+  title: Conditions Treated
+  subtitle: Our areas of expertise are highlighted here
+  links:
+  - text: ADHD
+    href: /adhd/
+  - text: ADHD in Girls
+    href: /adhd-in-girls/
+  - text: Test Accommodations
+    href: /testing-accommodations/
+  - text: Dyslexia
+    href: /dyslexia/
+  - text: Executive Dysfunction
+    href: /executive-function/
+  - text: Autism
+    href: /autism/
+  - text: Sports-Related Concussions
+    href: /concussion/

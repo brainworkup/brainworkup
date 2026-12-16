@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from "astro:content";
+import Page from "@/layouts/Page.astro";
+import { site } from "@/config/site";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages");
+  return pages.map((page) => ({ params: { slug: page.id }, props: { page } }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+const d = page.data;
+const url = new URL(`/${page.id}/`, Astro.site).href;
+const jsonLd = d.jsonLd ?? {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  name: d.title,
+  url,
+  description: d.description,
+  provider: { "@type": "MedicalBusiness", name: site.legalName, url: site.url },
+};
+---
+<Page
+  title={d.title}
+  metaTitle={d.titleMeta ?? `${d.title} | BrainWorkup Neuropsychology`}
+  description={d.description}
+  subtitle={d.subtitle}
+  image={d.image}
+  imageAlt={d.imageAlt}
+  jsonLd={jsonLd}
+>
+  <Content />
+</Page>

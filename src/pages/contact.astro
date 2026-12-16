@@ -1,0 +1,78 @@
+---
+import Base from "@/layouts/Base.astro";
+import Button from "@/components/ui/Button.astro";
+import { site } from "@/config/site";
+import jsonLd from "@/data/jsonld-contact.json";
+
+const steps = [
+  ["1. Free consultation", "Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs."],
+  ["2. Assessment", "Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions)."],
+  ["3. Results and action plan", "Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work."],
+];
+---
+<Base
+  title="Contact a Neuropsychologist in Los Angeles | BrainWorkup"
+  description={`Schedule your free 15-minute consultation with BrainWorkup in Los Angeles. Call ${site.phone} or submit an online inquiry.`}
+  jsonLd={jsonLd}
+>
+  <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-5">
+      <p class="m-0 font-bold text-eyebrow">{site.serviceArea}, {site.ages}</p>
+      <h1 class="m-0 text-display tracking-tight">Contact us</h1>
+      <p class="m-0 max-w-reading text-lede text-text-muted">
+        Take the first step toward understanding your or your child's learning, attention, or cognitive challenges. Our no-obligation consultation helps determine if our assessment services are the right fit for your needs.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <Button href="#online-inquiry">Book your free consultation</Button>
+        <Button href={site.phoneHref} variant="secondary">{site.phone}</Button>
+      </div>
+      <p class="m-0 text-[0.9375rem] text-text-muted">{site.disclaimer}</p>
+    </div>
+  </header>
+
+  <div class="mx-auto flex max-w-page flex-col gap-14 px-gutter py-section">
+    <section aria-labelledby="process" class="flex flex-col gap-6">
+      <h2 id="process" class="m-0 text-h2">Evaluation process</h2>
+      <ol class="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-5 p-0">
+        {steps.map(([title, text]) => (
+          <li class="flex flex-col gap-2 rounded-card bg-surface p-6">
+            <h3 class="m-0 text-2xl">{title}</h3>
+            <p class="m-0">{text}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="m-0 rounded-tile bg-note p-5"><strong>Response time:</strong> We aim to respond to all inquiries within 24 to 48 hours on business days.</p>
+    </section>
+
+    <section aria-labelledby="online-inquiry" class="flex flex-col gap-6">
+      <h2 id="online-inquiry" class="m-0 scroll-mt-6 text-h2">Two easy ways to schedule your consultation</h2>
+      <div id="calendar" class="flex flex-col gap-3">
+        <h3 class="m-0 text-2xl">Option 1: Book online</h3>
+        <p class="m-0">Select a convenient time for your free 15-minute consultation with Dr. Trampush.</p>
+        <iframe src={site.bookingUrl} title="Book a consultation with Dr. Trampush (Motion)" class="h-[600px] w-full rounded-card border border-border bg-surface" loading="lazy"></iframe>
+      </div>
+      <div class="flex flex-col gap-3 rounded-card bg-surface p-6">
+        <h3 class="m-0 text-2xl">Option 2: Quick inquiry form</h3>
+        <p class="m-0">Prefer we contact you? Complete this brief form and we will reply with available consultation times.</p>
+        <div><Button href={site.inquiryFormUrl}>Complete the inquiry form</Button></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="offices" class="flex flex-col gap-6">
+      <h2 id="offices" class="m-0 text-h2">Contact information and offices</h2>
+      <p class="m-0">
+        <strong>Phone:</strong> <a href={site.phoneHref}>{site.phone}</a><br />
+        <strong>Email:</strong> <a href={site.emailHref}>{site.email}</a>
+      </p>
+      <p class="m-0 max-w-reading">We have two office locations, in Marina del Rey and El Segundo, for in-person testing appointments. Both are inside the BizHaus Coworking and Private Office Space.</p>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,22rem),1fr))] gap-6">
+        {site.offices.map((o) => (
+          <div class="flex flex-col gap-3">
+            <p class="m-0"><strong>BrainWorkup {o.name}</strong><br />{o.street}<br />{o.city}</p>
+            <iframe src={o.mapEmbed} title={`Map of the ${o.name} office`} class="h-[22rem] w-full rounded-card border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>

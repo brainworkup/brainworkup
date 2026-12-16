@@ -1,0 +1,34 @@
+---
+import { getCollection } from "astro:content";
+import Base from "@/layouts/Base.astro";
+import BookingStrip from "@/components/home/BookingStrip.astro";
+import jsonLd from "@/data/jsonld-services.json";
+
+const order = ["pediatric", "adult", "forensic", "conditions"];
+const groups = (await getCollection("services")).sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+const rule = { pediatric: "border-sun", adult: "border-sage", forensic: "border-pacific", conditions: "border-apricot" } as Record<string, string>;
+---
+<Base
+  title="Neuropsychological Services in Los Angeles | BrainWorkup"
+  description="Neurocognitive examination and psychodiagnostic clarification services are provided for pediatric populations, forensic and medicolegal cases, and adults."
+  jsonLd={jsonLd}
+>
+  <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-4">
+      <h1 class="m-0 text-display tracking-tight">Clinical neuropsychological services</h1>
+      <p class="m-0 max-w-reading text-lede text-text-muted">Neurocognitive and psychodiagnostic services are provided for pediatric populations, forensic and medicolegal cases, as well as for adults.</p>
+    </div>
+  </header>
+  <div class="mx-auto grid max-w-page grid-cols-[repeat(auto-fit,minmax(min(100%,17rem),1fr))] gap-5 px-gutter py-section">
+    {groups.map((g) => (
+      <section aria-labelledby={g.id} class:list={["flex flex-col gap-3 rounded-card border-t-8 bg-surface p-7", rule[g.id]]}>
+        <h2 id={g.id} class="m-0 text-2xl">{g.data.title}</h2>
+        <p class="m-0 text-text-muted">{g.data.subtitle}</p>
+        <ul class="m-0 flex list-none flex-col gap-2 p-0 font-semibold">
+          {g.data.links.map((l) => <li><a href={l.href}>{l.text}</a></li>)}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <BookingStrip />
+</Base>

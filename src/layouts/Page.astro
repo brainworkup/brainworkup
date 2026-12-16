@@ -1,0 +1,54 @@
+---
+// Shell for Markdown content pages: title block, prose body, section nav.
+import { getCollection } from "astro:content";
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+import Base from "./Base.astro";
+import BookingStrip from "@/components/home/BookingStrip.astro";
+
+interface Props {
+  title: string;
+  metaTitle: string;
+  description: string;
+  subtitle?: string;
+  image?: ImageMetadata;
+  imageAlt?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+const { title, metaTitle, description, subtitle, image, imageAlt, jsonLd } = Astro.props;
+const path = Astro.url.pathname;
+const groups = await getCollection("services");
+const group = groups.find((g) => g.data.links.some((l) => l.href === path));
+---
+<Base title={metaTitle} description={description} image={image?.src} jsonLd={jsonLd}>
+  <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-8">
+      <div class="flex max-w-reading min-w-0 flex-[1_1_28rem] flex-col gap-4">
+        {group && <p class="m-0 font-bold text-eyebrow">{group.data.title}</p>}
+        <h1 class="m-0 text-display tracking-tight">{title}</h1>
+        {subtitle && <p class="m-0 text-lede text-text-muted">{subtitle}</p>}
+      </div>
+      {image && (
+        <Image src={image} alt={imageAlt ?? ""} width={240} class="h-auto w-40 rounded-card sm:w-60" loading="eager" />
+      )}
+    </div>
+  </header>
+  <div class="mx-auto flex max-w-page flex-wrap items-start gap-12 px-gutter py-section">
+    <article class="prose min-w-0 flex-[1_1_32rem]">
+      <slot />
+    </article>
+    {group && (
+      <nav aria-labelledby="section-nav" class="flex-[0_1_16rem] rounded-card bg-surface p-6 lg:sticky lg:top-6">
+        <h2 id="section-nav" class="m-0 mb-3 text-xl">{group.data.title}</h2>
+        <ul class="m-0 flex list-none flex-col gap-2 p-0">
+          {group.data.links.map((l) => (
+            <li>
+              <a href={l.href} aria-current={l.href === path ? "page" : undefined} class="aria-[current=page]:font-bold aria-[current=page]:text-text">{l.text}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </div>
+  <BookingStrip />
+</Base>
