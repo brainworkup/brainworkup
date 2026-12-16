@@ -1,0 +1,32 @@
+---
+// Spec: specs/components/navbar.md
+import { nav, site } from "@/config/site";
+import Wordmark from "@/components/home/Wordmark.astro";
+import Button from "@/components/ui/Button.astro";
+import ThemeToggle from "./ThemeToggle.astro";
+const path = Astro.url.pathname;
+---
+<div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 bg-band px-gutter py-2 text-[0.9375rem] text-on-band [&_:focus-visible]:outline-focus-on-band">
+  <span>New patients: call <a href={site.phoneHref} class="font-bold text-band-link no-underline hover:text-on-band">{site.phone}</a> or <a href={site.scheduleHref} class="font-bold text-band-link hover:text-on-band">schedule online</a></span>
+  <a href={site.emailHref} class="text-on-band no-underline hover:text-band-link">{site.email}</a>
+</div>
+<header class="flex flex-wrap items-center justify-between gap-4 border-b border-border px-gutter py-4">
+  <a href="/" class="flex items-center gap-3 text-text no-underline hover:text-text" aria-label={`${site.name}, home`}>
+    <Wordmark />
+    <span class="flex flex-col leading-tight">
+      <span class="font-serif text-[1.625rem] font-bold tracking-tight">brainworkup</span>
+      <span class="text-sm text-text-muted">Neuropsychology</span>
+    </span>
+  </a>
+  <nav aria-label="Main" class="flex flex-wrap items-center gap-x-6 gap-y-2 font-semibold">
+    {nav.map((item) => (
+      <a
+        href={item.href}
+        aria-current={path.startsWith(item.href) ? "page" : undefined}
+        class="text-text no-underline decoration-2 underline-offset-6 hover:text-link aria-[current=page]:underline"
+      >{item.label}</a>
+    ))}
+    <Button href={site.scheduleHref} size="sm">Schedule an evaluation</Button>
+    <ThemeToggle />
+  </nav>
+</header>

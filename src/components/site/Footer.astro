@@ -1,0 +1,16 @@
+---
+// Spec: specs/components/footer.md
+import { nav, site } from "@/config/site";
+const year = new Date().getFullYear();
+---
+<footer class="bg-band px-gutter py-9 text-[0.9375rem] text-on-band [&_:focus-visible]:outline-focus-on-band">
+  <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-x-8 gap-y-4">
+    <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
+      {nav.map((item) => <a href={item.href} class="text-on-band hover:text-band-link">{item.label === "Dr. Trampush" ? "About" : item.label}</a>)}
+    </nav>
+    <p class="text-on-band-muted">
+      Copyright 2017 to {year}, {site.legalName}. Diagnostic assessment only; not a therapy provider.
+      <a href={site.phoneHref} class="text-band-link">{site.phone}</a>
+    </p>
+  </div>
+</footer>

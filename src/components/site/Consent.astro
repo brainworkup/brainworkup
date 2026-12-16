@@ -1,0 +1,39 @@
+---
+// Analytics loads only after the visitor accepts, as on the Quarto site.
+import { site } from "@/config/site";
+---
+<div data-consent hidden class="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-page flex-wrap items-center gap-4 rounded-card border border-border bg-surface p-5 text-text shadow-lg sm:inset-x-auto sm:left-4 sm:max-w-md">
+  <p class="m-0 flex-1 basis-64">We use Google Analytics cookies to see which pages are useful. No health information is collected.</p>
+  <div class="flex gap-3">
+    <button type="button" data-consent-choice="yes" class="min-h-11 rounded-pill bg-accent px-5 font-bold text-on-accent hover:bg-accent-hover">Accept</button>
+    <button type="button" data-consent-choice="no" class="min-h-11 rounded-pill border-2 border-text px-5 font-bold text-text">Decline</button>
+  </div>
+</div>
+<script is:inline define:vars={{ gaId: site.googleAnalyticsId }}>
+  (() => {
+    const KEY = "analytics-consent";
+    const box = document.querySelector("[data-consent]");
+    const load = () => {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + gaId;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", gaId, { anonymize_ip: true });
+    };
+    let choice = null;
+    try { choice = localStorage.getItem(KEY); } catch {}
+    if (choice === "yes") return load();
+    if (choice === "no" || !box) return;
+    box.hidden = false;
+    box.addEventListener("click", (e) => {
+      const v = e.target.closest("[data-consent-choice]")?.dataset.consentChoice;
+      if (!v) return;
+      try { localStorage.setItem(KEY, v); } catch {}
+      box.hidden = true;
+      if (v === "yes") load();
+    });
+  })();
+</script>
