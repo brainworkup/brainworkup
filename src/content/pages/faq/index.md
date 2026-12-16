@@ -1,5 +1,6 @@
 ---
 title: Frequently Asked Questions
+bookingStrip: false
 titleMeta: Neuropsychological Evaluation FAQ | BrainWorkup Los Angeles
 subtitle: Common questions about our neuropsychological evaluation services
 description: Answers to common questions about neuropsychological evaluations, ADHD testing, dyslexia assessments, and what to expect at BrainWorkup Neuropsychology in Los Angeles.

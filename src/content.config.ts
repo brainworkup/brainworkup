@@ -20,6 +20,8 @@ const pages = defineCollection({
       imageAlt: z.string().optional(),
       // Show `image` in the page header (pages whose body does not already show it).
       headerImage: z.boolean().optional(),
+      // false hides the "Ready to talk it through?" band at the bottom (FAQ).
+      bookingStrip: z.boolean().optional(),
       // Hand-written schema.org data carried over from the Quarto canonical-*.html files.
       jsonLd: z
         .union([

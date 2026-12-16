@@ -6,7 +6,7 @@
 - Ground: vertical gradient `bg` to `surface-warm`.
 - Order: eyebrow (`eyebrow`, bold, "Serving all of Southern California, ages 5
   through adult"), `h1` in Outfit at `text-display` (36 to 56px), lede in
-  `text-lede` / `text-muted`, primary + secondary buttons. The diagnostic-only
+  `text-lede` / `text-muted`. No buttons (the navbar holds the one call to action). The diagnostic-only
   line is not repeated here; it appears once, on the FAQ by the fees.
 - Art: `SunsetArt.astro`, an inline SVG drawn only with decorative roles
   (`fill-sun`, `fill-coral`...), so it changes with the theme. It carries

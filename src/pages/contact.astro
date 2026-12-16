@@ -1,6 +1,5 @@
 ---
 import Base from "@/layouts/Base.astro";
-import Button from "@/components/ui/Button.astro";
 import { site } from "@/config/site";
 import jsonLd from "@/data/jsonld-contact.json";
 
@@ -22,10 +21,6 @@ const steps = [
       <p class="m-0 max-w-reading text-lede text-text-muted">
         Take the first step toward understanding your or your child's learning, attention, or cognitive challenges. Our no-obligation consultation helps determine if our assessment services are the right fit for your needs.
       </p>
-      <div class="flex flex-wrap gap-3">
-        <Button href="#online-inquiry">Book your free consultation</Button>
-        <Button href={site.phoneHref} variant="secondary">{site.phone}</Button>
-      </div>
     </div>
   </header>
 
@@ -53,7 +48,7 @@ const steps = [
       <div class="flex flex-col gap-3 rounded-card bg-surface p-6">
         <h3 class="m-0 text-2xl">Option 2: Quick inquiry form</h3>
         <p class="m-0">Prefer we contact you? Complete this brief form and we will reply with available consultation times.</p>
-        <div><Button href={site.inquiryFormUrl}>Complete the inquiry form</Button></div>
+        <a href={site.inquiryFormUrl} class="font-bold">Complete the inquiry form</a>
       </div>
     </section>
 

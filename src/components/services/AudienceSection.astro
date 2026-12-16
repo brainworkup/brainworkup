@@ -1,8 +1,6 @@
 ---
 // One audience on the Services page (children and teens, adults):
-// reasons people reach out, each linking to its page, then what they receive and the fee.
-import Button from "@/components/ui/Button.astro";
-import { site } from "@/config/site";
+// reasons people reach out, each linking to its page, then what they receive.
 
 interface Link { href: string; label: string }
 interface Props {
@@ -14,11 +12,10 @@ interface Props {
   reasons: { href: string; topic: string; reason: string }[];
   byAge?: Link[];
   receive: string[];
-  fee: string;
   more: Link;
   ground: "bg" | "surface";
 }
-const { id, eyebrow, title, intro, reasonsHeading, reasons, byAge, receive, fee, more, ground } = Astro.props;
+const { id, eyebrow, title, intro, reasonsHeading, reasons, byAge, receive, more, ground } = Astro.props;
 // Cards sit on the opposite ground so they read as cards in both cases.
 const card = ground === "bg" ? "bg-surface" : "bg-bg";
 ---
@@ -56,11 +53,7 @@ const card = ground === "bg" ? "bg-surface" : "bg-bg";
         <ul class="m-0 list-disc pl-5">
           {receive.map((item) => <li class="my-1">{item}</li>)}
         </ul>
-        <p class="m-0 font-bold">{fee}</p>
-        <div class="flex flex-col items-start gap-3">
-          <Button href={site.scheduleHref} size="sm">Book a free consultation</Button>
-          <a href={more.href} class="font-bold">{more.label}</a>
-        </div>
+        <a href={more.href} class="font-bold">{more.label}</a>
       </div>
     </div>
   </div>

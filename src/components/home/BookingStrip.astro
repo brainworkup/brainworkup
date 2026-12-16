@@ -1,7 +1,6 @@
 ---
 // Spec: specs/components/booking-strip.md
 import { site } from "@/config/site";
-import Button from "@/components/ui/Button.astro";
 interface Props { heading?: string }
 const { heading = "Ready to talk it through?" } = Astro.props;
 ---
@@ -11,9 +10,10 @@ const { heading = "Ready to talk it through?" } = Astro.props;
       <h2 id="booking-heading" class="m-0 text-h2">{heading}</h2>
       <p class="m-0"><slot>Based in Marina del Rey, serving Greater Los Angeles and all of Southern California.</slot></p>
     </div>
-    <div class="flex flex-wrap gap-3">
-      <Button href={site.scheduleHref}>Schedule a consultation</Button>
-      <Button href={site.phoneHref} variant="band">{site.phone}</Button>
-    </div>
+    <p class="m-0 font-bold">
+      <a href={site.phoneHref} class="text-text underline decoration-2 underline-offset-4 hover:text-text hover:decoration-4">{site.phone}</a>
+      <span aria-hidden="true" class="mx-2">·</span>
+      <a href="/contact/" class="text-text underline decoration-2 underline-offset-4 hover:text-text hover:decoration-4">Contact us</a>
+    </p>
   </div>
 </section>
