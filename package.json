@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "token-audit": "node scripts/token-audit.mjs",
-    "build": "node scripts/token-audit.mjs && node scripts/contrast.mjs && astro build",
+    "palette": "node scripts/palette.mjs",
+    "build": "node scripts/palette.mjs --check && node scripts/token-audit.mjs && node scripts/contrast.mjs && astro build",
     "preview": "astro preview"
   },
   "dependencies": {

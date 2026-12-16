@@ -11,9 +11,15 @@ specs; sizes are the site's own (17px base).
 
 ## Token layers
 
-1. **Layer 1, primitives** (`src/styles/tokens.css`). Raw hex values named
-   `--mb-<hue>-<step>`. This is the only file in the site allowed to hold a
-   colour code. Nothing but Layer 2 reads it.
+1. **Layer 1, primitives** (`src/styles/tokens.css`, **generated** by
+   `scripts/palette.mjs`). One 50–950 scale per Malibu hue (sand, ink, coral,
+   apricot, sun, sage, teal, pacific, red, night) on a shared OKLCH lightness
+   curve, Dabbit-style, so the same step means the same lightness in every
+   hue. The colours the site uses are **anchors** in the script and come out
+   exactly; the other steps are generated around them. Named
+   `--mb-<hue>-<step>`. This is the only file allowed to hold a colour code,
+   and only Layer 2 reads it. To change a colour, edit the anchors and run
+   `npm run palette`; the build fails if `tokens.css` is out of date.
 2. **Layer 2, roles** (`@theme` in `src/styles/global.css`). Names that say
    what a colour is for: `--color-bg`, `--color-surface`, `--color-text`,
    `--color-text-muted`, `--color-accent`, `--color-link`, `--color-band`,
@@ -27,7 +33,8 @@ specs; sizes are the site's own (17px base).
    Markdown in `src/content`). Use role utilities only. Never a hex code,
    `rgb()`, a Tailwind palette class (`blue-600`), or a `--mb-*` primitive.
 
-Adding a colour: add the primitive(s) to Layer 1 for **both** themes, add a
+Adding a colour: pick a step from the scales (or add an anchor in
+`scripts/palette.mjs` and run `npm run palette`) for **both** themes, add a
 role to Layer 2, add its text/ground pairs to `scripts/contrast.mjs`, then
 regenerate the table in `color.md`.
 
@@ -41,6 +48,7 @@ The toggle (`ThemeToggle.astro`) sets `data-theme="light|dark"`, which pins
 ## Enforcement (both run in `npm run build`)
 
 ```sh
+node scripts/palette.mjs --check   # fails if tokens.css drifts from the anchors
 npm run token-audit         # fails on raw colours, palette classes or --mb-* outside src/styles
 node scripts/contrast.mjs   # fails if any listed pair drops below 4.5:1 (3:1 non-text)
 node scripts/contrast.mjs --md   # prints the table for color.md
