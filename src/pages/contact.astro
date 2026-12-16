@@ -3,11 +3,6 @@ import Base from "@/layouts/Base.astro";
 import { site } from "@/config/site";
 import jsonLd from "@/data/jsonld-contact.json";
 
-const steps = [
-  ["1. Free consultation", "Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs."],
-  ["2. Assessment", "Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions)."],
-  ["3. Results and action plan", "Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work."],
-];
 ---
 <Base
   title="Contact a Neuropsychologist in Los Angeles | BrainWorkup"
@@ -25,19 +20,6 @@ const steps = [
   </header>
 
   <div class="mx-auto flex max-w-page flex-col gap-14 px-gutter py-section">
-    <section aria-labelledby="process" class="flex flex-col gap-6">
-      <h2 id="process" class="m-0 text-h2">Evaluation process</h2>
-      <ol class="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-5 p-0">
-        {steps.map(([title, text]) => (
-          <li class="flex flex-col gap-2 rounded-card bg-surface p-6">
-            <h3 class="m-0 text-2xl">{title}</h3>
-            <p class="m-0">{text}</p>
-          </li>
-        ))}
-      </ol>
-      <p class="m-0 rounded-tile bg-note p-5"><strong>Response time:</strong> We aim to respond to all inquiries within 24 to 48 hours on business days.</p>
-    </section>
-
     <section aria-labelledby="online-inquiry" class="flex flex-col gap-6">
       <h2 id="online-inquiry" class="m-0 scroll-mt-6 text-h2">Two easy ways to schedule your consultation</h2>
       <div id="calendar" class="flex flex-col gap-3">

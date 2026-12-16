@@ -118,6 +118,29 @@ disorders and more.
 
 - **Follow-up and Assistance:** Persistent support and follow-up services, tailored to the individual needs of each patient.
 
+## Evaluation Process
+
+<ol class="grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-4 p-0">
+  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
+    <h3 class="m-0 text-xl">1. Free consultation</h3>
+    <p class="m-0">Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.</p>
+  </li>
+  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
+    <h3 class="m-0 text-xl">2. Assessment</h3>
+    <p class="m-0">Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions).</p>
+  </li>
+  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
+    <h3 class="m-0 text-xl">3. Results and action plan</h3>
+    <p class="m-0">Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.</p>
+  </li>
+</ol>
+
+<aside class="callout note">
+
+**Response time:** We aim to respond to all inquiries within 24 to 48 hours on business days.
+
+</aside>
+
 ## Fee Structure
 
 We are a diagnostic assessment center only — not a therapy provider.
