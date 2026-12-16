@@ -25,8 +25,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![Adult neuropsychological assessment services — BrainWorkup Neuropsychology Los Angeles.](./adults-384.png)
-
 ## Purpose of Neuropsychological Testing
 
 Neuropsychological evaluations play a vital role in understanding how neurological or psychological conditions affect behavior, cognitive abilities, and daily functioning. These assessments are critical across various adult age groups, from young adults to seniors, each facing unique challenges.

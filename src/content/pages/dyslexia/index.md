@@ -29,8 +29,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for dyslexia.](./dyslexia.webp)
-
 ## Addressing Dyslexia and Learning Disorders
 
 Our services also encompass the assessment and support of children with dyslexia and related learning disorders. We conduct detailed evaluations to identify specific learning profiles and provide recommendations for educational accommodations and interventions. Our ultimate aim is to help children overcome their learning challenges and excel academically.

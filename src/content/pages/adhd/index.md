@@ -30,8 +30,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for ADHD.](./adhd-black.webp)
-
 ## Overview
 
 **Attention-Deficit/Hyperactivity Disorder (ADHD)** is a lifelong disorder characterized by symptoms of inattention (not being able to keep focus), hyperactivity (excess movement that is not fitting to the setting) and impulsivity (hasty acts that occur in the moment without thought). Many ADHD symptoms, such as high activity levels, difficulty remaining still for long periods of time, and limited attention span are common from time to time in everyone. The difference in individuals with ADHD is that their inattention, poor impulse control, and hyperactivity are substantially greater than expected for their age and cause distress and/or problems functioning at home, at school, at work, and/or with friends.

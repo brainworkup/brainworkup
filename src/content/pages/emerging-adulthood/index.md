@@ -24,8 +24,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![Standup to the stigma of mental illness.](./mentalhealth1.jpeg)
-
 ## Brain Maturational Changes
 
 Young adults in their early 20s are in a period of “emerging adulthood” and face unique life challenges.  Research has shown that emerging adulthood is a period of feeling “in-between” for most young adults.  Emerging adulthood is the time when we start to clear past the struggles of adolescence, start to feel responsible for ourselves, find our personal identity, and do so while we are still closely tied to our parents and family.  Importantly, many major psychiatric disorders such as schizophrenia, bipolar disorder and major depression surface during young adulthood, especially during the transition to college.  If you are struggling with these issues, we can provide state-of-the-art evaluation of your neurocognitive functioning and provide recommendations for follow-up care if necessary.

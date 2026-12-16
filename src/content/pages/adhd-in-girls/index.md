@@ -30,8 +30,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![Illustration representing ADHD in girls and young women - BrainWorkup Neuropsychology.](./optimized-adhd-girls-image.webp)
-
 ## Specialized ADHD Assessment for Girls and Women
 
 ADHD in girls and women has been overlooked for decades. Because most early ADHD research focused on hyperactive boys, the diagnostic criteria—and the clinical instincts built around them—were never designed to catch how ADHD typically shows up in females. The result: countless girls, teens, young women, and adult women have gone undiagnosed, often for years, while quietly struggling with attention, organization, and emotional regulation behind a mask of high effort and self-doubt.

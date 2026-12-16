@@ -25,8 +25,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for forensic neuropsychological services.](./forensic-384.webp)
-
 ## Introduction
 
 Forensic neuropsychological evaluations are critical in legal settings, blending

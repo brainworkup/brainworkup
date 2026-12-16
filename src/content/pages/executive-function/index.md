@@ -30,8 +30,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for executive function.](./executive-optimized.webp)
-
 ## Our Brain's Inner Connection to the Outside World
 
 Executive functioning is an often overlooked yet integral aspect of our

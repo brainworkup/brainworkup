@@ -35,8 +35,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo of a brain for testing and academic accommodations.](./test-taker.webp)
-
 ## Need for Services
 
 Many children, teenagers, and adults struggle with a range of mental and

@@ -17,8 +17,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for pediatric neuropsychological services.](./kids-384.webp)
-
 ## Deep-Dive Into Child and Adolescent Neurocognitive Evaluation
 
 Below we describe the comprehensive pediatric neuropsychological services that our clinic offers. With a specialization in ADHD in general and in girls in particular, autism, dyslexia, OCD and perfectionism, and a broad variety of other common (and rare) neurodevelopmental evaluations, we cater to a wide range of needs. We will walk you through our child-centered, evidence-based approach that focuses on detailed assessments and personalized care, and our commitment to working in collaboration with families and educators to support each child's unique developmental journey.

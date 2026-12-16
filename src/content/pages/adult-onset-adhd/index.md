@@ -29,8 +29,6 @@ jsonLd:
     url: https://brainworkup.org/
 ---
 
-![A brainworkup logo for adult ADHD.](./adult-adhd.webp)
-
 ## Introduction
 
 Attention-deficit/hyperactivity disorder (ADHD), traditionally considered a childhood disorder, has been increasingly recognized in adults. Recent studies, including those by the Multimodal Treatment of ADHD (MTA) group, have sparked a debate on the validity of "Late Onset ADHD" or "Adult Onset ADHD." This page aims to explore the evidence for and against this concept and to understand how it differs from ADHD diagnosed in childhood.
