@@ -9,7 +9,7 @@ const year = new Date().getFullYear();
       {nav.map((item) => <a href={item.href} class="text-on-band hover:text-band-link">{item.label === "Dr. Trampush" ? "About" : item.label}</a>)}
     </nav>
     <p class="text-on-band-muted">
-      Copyright 2017 to {year}, {site.legalName}. Diagnostic assessment only; not a therapy provider.{" "}
+      Copyright 2017 to {year}, {site.legalName}.{" "}
       <a href={site.phoneHref} class="text-band-link">{site.phone}</a>
     </p>
   </div>

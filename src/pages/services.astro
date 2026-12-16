@@ -76,7 +76,6 @@ const groups = (await getCollection("services"))
           <Button href={site.scheduleHref}>Book a free consultation</Button>
           <Button href={site.phoneHref} variant="secondary">Call {site.phone}</Button>
         </div>
-        <p class="m-0 text-[0.9375rem] text-text-muted">{site.disclaimer}</p>
       </div>
       <nav aria-label="Jump to an audience" class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,18.75rem),1fr))] gap-5">
         <AudienceCard href="#children" tone="child" title="Children and teens" label="For parents">Evaluations for your child or teen.</AudienceCard>

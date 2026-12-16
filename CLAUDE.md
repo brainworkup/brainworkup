@@ -56,9 +56,10 @@ layers and to `scripts/contrast.mjs`.
 
 ## Content rules
 
-- Must stay on the site: phone (213) 495-1155; "diagnostic assessment center
-  only, not a therapy provider"; ages 5 through adult; serving all of
-  Southern California.
+- Must stay on the site: phone (213) 495-1155; ages 5 through adult; serving
+  all of Southern California; and, once only, "diagnostic assessment center
+  only, not a therapy provider" (on the FAQ, by the fees; Joey asked for it
+  in one place, Dec 2026).
 - No emoji, no exclamation marks, no PHI or patient information anywhere.
 - Every page has a unique title and description (schema requires
   `description`); JSON-LD lives in the page frontmatter `jsonLd`.

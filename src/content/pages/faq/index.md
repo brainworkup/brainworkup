@@ -61,12 +61,6 @@ jsonLd:
         text: We offer telemedicine for the initial consultation and feedback sessions, and in-person testing for the assessment itself. Occasionally, in-person testing can be done at your home for an additional fee.
 ---
 
-<aside class="callout important">
-
-**We are a diagnostic assessment center only — not a therapy provider.** Evaluations typically require 4–8 hours across multiple sessions.
-
-</aside>
-
 ## Overview of the Practice
 
 **brainworkup** is a pediatric and forensic clinical neuropsychology practice. Our mission is to better educate our community about neurocognitive functioning and the importance of monitoring our own brain health. We are trained in developmental neuropsychology, and as such, have the capacity to evaluate anyone in any stage of life, from children to teens to older adults.
@@ -126,13 +120,15 @@ disorders and more.
 
 ## Fee Structure
 
+We are a diagnostic assessment center only — not a therapy provider.
+
 | Evaluation type | Typical range |
 | --------------- | ------------- |
 | Pediatric       | $3,500–$5,000 |
 | Forensic        | $3,500–$7,000 |
 | Adult ADHD      | $2,500–$4,500 |
 
-Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
+Evaluations typically require 4–8 hours across multiple sessions. Costs depend on complexity, referral questions, and factors such as extensive record review, which adds cost. Other types of evaluation are considered case by case.
 
 The fee for intervention services, and whether that intervention is a covered insurance benefit, depends on the type of intervention and your specific insurance plan. For an estimate tailored to your situation, [contact us](/contact/).
 
