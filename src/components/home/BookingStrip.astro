@@ -1,0 +1,19 @@
+---
+// Spec: specs/components/booking-strip.md
+import { site } from "@/config/site";
+import Button from "@/components/ui/Button.astro";
+interface Props { heading?: string }
+const { heading = "Ready to talk it through?" } = Astro.props;
+---
+<section aria-labelledby="booking-heading" class="bg-linear-to-b from-sky to-sun-pale px-gutter py-section">
+  <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-6">
+    <div class="flex min-w-0 flex-[1_1_26rem] flex-col gap-2.5">
+      <h2 id="booking-heading" class="m-0 text-h2">{heading}</h2>
+      <p class="m-0">Based in Marina del Rey, serving Greater Los Angeles and all of Southern California.</p>
+    </div>
+    <div class="flex flex-wrap gap-3">
+      <Button href={site.scheduleHref}>Schedule a consultation</Button>
+      <Button href={site.phoneHref} variant="band">{site.phone}</Button>
+    </div>
+  </div>
+</section>

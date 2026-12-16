@@ -20,7 +20,7 @@ node_modules/
 local/
 _local/
 # img/
-data/
+/data/
 /_local/**
 docs/faq/insurance.md
 docs/pediatric-neuropsychology/nvld.qmd

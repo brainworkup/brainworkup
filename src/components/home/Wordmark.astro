@@ -1,0 +1,17 @@
+---
+// Placeholder striped 80s sunset mark; swap for the final logo when ready.
+interface Props { size?: number }
+const { size = 46 } = Astro.props;
+const id = `sun-${size}`;
+---
+<svg width={size} height={size} viewBox="0 0 46 46" aria-hidden="true" class="shrink-0">
+  <defs><clipPath id={id}><circle cx="23" cy="23" r="21" /></clipPath></defs>
+  <g clip-path={`url(#${id})`}>
+    <rect width="46" height="46" class="fill-sun" />
+    <rect y="16" width="46" height="30" class="fill-apricot" />
+    <rect y="27" width="46" height="19" class="fill-coral" />
+    <rect y="22" width="46" height="2.5" class="fill-bg" />
+    <rect y="30" width="46" height="3" class="fill-bg" />
+    <rect y="37" width="46" height="9" class="fill-teal" />
+  </g>
+</svg>
