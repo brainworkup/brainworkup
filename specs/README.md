@@ -7,7 +7,7 @@ specs; sizes are the site's own (17px base).
 | Path          | Contents                                                                           |
 | ------------- | ---------------------------------------------------------------------------------- |
 | `color.md`    | Every colour role, both themes, with measured contrast                             |
-| `components/` | One spec per component: button, hero, audience card, booking strip, navbar, footer |
+| `components/` | One spec per component: button, hero, audience card, navbar, footer |
 
 ## Token layers
 

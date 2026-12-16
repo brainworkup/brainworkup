@@ -11,7 +11,7 @@ const groups = (await getCollection("services"))
   .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
   .map((g) => ({ id: g.id, title: groupTitle[g.id] ?? g.data.title, links: [...g.data.links].sort((a, b) => a.text.localeCompare(b.text)) }));
 ---
-<footer class="bg-band px-gutter py-9 text-[0.9375rem] text-on-band [&_:focus-visible]:outline-focus-on-band">
+<footer class="border-t border-band-raised bg-band px-gutter py-9 text-[0.9375rem] text-on-band [&_:focus-visible]:outline-focus-on-band">
   <div class="mx-auto flex max-w-page flex-col gap-8">
     <nav aria-label="Evaluation topics" class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,11rem),1fr))] gap-x-8 gap-y-6 text-sm">
       {groups.map((g) => (
