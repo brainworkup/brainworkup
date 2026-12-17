@@ -1,10 +1,10 @@
-# Read by both Netlify and Cloudflare Pages. No "!" force flag: Cloudflare
+# Read by Cloudflare Pages. No "!" force flag: Cloudflare
 # does not use it, and no file exists at these paths anyway.
 /services/forensic-neuropsychology/independent-medical-exam/index.html /independent-medical-exam/ 301
 /services/conditions-treated/adhd/index.html /adhd/ 301
 /services/conditions-treated/testing-accommodations/index.html /testing-accommodations/ 301
 /sitemap.xml /sitemap-index.xml 301
-# Legacy paths, mirrored from netlify.toml so Cloudflare serves them too.
+# Legacy paths.
 /docs/projects/* /:splat 301
 /docs/faq/* /faq/ 301
 /docs/pediatric-neuropsychology/* /pediatric-neuropsychology/ 301

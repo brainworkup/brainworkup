@@ -1,5 +1,4 @@
-# Security headers for Cloudflare Pages, which ignores netlify.toml.
-# Keep in sync with the /* block in netlify.toml (Netlify reads both).
+# Security headers for Cloudflare Pages.
 # Cache-Control is left out of /*: Cloudflare joins every matching rule's
 # value with commas, so a /* rule would collide with the /_astro/* one.
 /*
