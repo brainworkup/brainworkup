@@ -8,7 +8,6 @@
     "deno.logFile": false,
     "githubPullRequests.ignoredPullRequestBranches": ["main"],
     "editor.acceptSuggestionOnEnter": "on",
-    "workbench.colorTheme": "FireFly Pro",
     "workbench.iconTheme": "Monokai Pro Icons",
     "editor.inlineSuggest.edits.allowCodeShifting": "never",
     "editor.inlineSuggest.enabled": false,
