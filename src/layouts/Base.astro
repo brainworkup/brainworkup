@@ -1,0 +1,47 @@
+---
+import "@/styles/global.css";
+import { Font } from "astro:assets";
+import Seo from "@/components/site/Seo.astro";
+import Navbar from "@/components/site/Navbar.astro";
+import Footer from "@/components/site/Footer.astro";
+import Consent from "@/components/site/Consent.astro";
+import Botpress from "@/components/site/Botpress.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+}
+const props = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+    </script>
+    <Font cssVariable="--font-outfit" preload />
+    <Font cssVariable="--font-karla" preload />
+    <Seo {...props} />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#2f4256" media="(prefers-color-scheme: light)" /><!-- token-ok: meta needs a literal; equals --mb-ink-900 -->
+    <meta name="theme-color" content="#2a273f" media="(prefers-color-scheme: dark)" /><!-- token-ok: meta needs a literal; equals --mb-night-900 -->
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-pill focus:bg-surface focus:px-4 focus:py-2">Skip to content</a>
+    <Navbar />
+    <main id="main" class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+    <Consent />
+    <Botpress />
+  </body>
+</html>

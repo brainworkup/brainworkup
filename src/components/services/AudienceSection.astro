@@ -1,0 +1,60 @@
+---
+// One audience on the Services page (children and teens, adults):
+// reasons people reach out, each linking to its page, then what they receive.
+
+interface Link { href: string; label: string }
+interface Props {
+  id: string;
+  eyebrow: string;
+  title: string;
+  intro: string;
+  reasonsHeading: string;
+  reasons: { href: string; topic: string; reason: string }[];
+  byAge?: Link[];
+  receive: string[];
+  more: Link;
+  ground: "bg" | "surface";
+}
+const { id, eyebrow, title, intro, reasonsHeading, reasons, byAge, receive, more, ground } = Astro.props;
+// Cards sit on the opposite ground so they read as cards in both cases.
+const card = ground === "bg" ? "bg-surface" : "bg-bg";
+---
+<section id={id} aria-labelledby={`${id}-h`} class:list={["scroll-mt-6 px-gutter py-section", ground === "bg" ? "bg-bg" : "bg-surface"]}>
+  <div class="mx-auto flex max-w-page flex-col gap-8">
+    <div class="flex max-w-reading flex-col gap-3">
+      <p class="m-0 font-bold text-eyebrow">{eyebrow}</p>
+      <h2 id={`${id}-h`} class="m-0 text-h2">{title}</h2>
+      <p class="m-0 text-lede text-text-muted">{intro}</p>
+    </div>
+
+    <div class="flex flex-wrap items-start gap-10">
+      <div class="flex min-w-0 flex-[2_1_32rem] flex-col gap-4">
+        <h3 class="m-0 text-2xl">{reasonsHeading}</h3>
+        <ul class="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,15rem),1fr))] gap-3 p-0">
+          {reasons.map((r) => (
+            <li class="flex">
+              <a href={r.href} class:list={["group flex w-full flex-col gap-1 rounded-tile p-4 no-underline", card]}>
+                <span class="text-text-muted">{r.reason}</span>
+                <span class="font-bold text-link group-hover:underline">{r.topic}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        {byAge && (
+          <p class="m-0 flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span class="font-bold">By age:</span>
+            {byAge.map((a) => <a href={a.href}>{a.label}</a>)}
+          </p>
+        )}
+      </div>
+
+      <div class:list={["flex min-w-0 flex-[1_1_18rem] flex-col gap-4 rounded-card p-6", card]}>
+        <h3 class="m-0 text-2xl">What you receive</h3>
+        <ul class="m-0 list-disc pl-5">
+          {receive.map((item) => <li class="my-1">{item}</li>)}
+        </ul>
+        <a href={more.href} class="font-bold">{more.label}</a>
+      </div>
+    </div>
+  </div>
+</section>

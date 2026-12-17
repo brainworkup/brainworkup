@@ -1,0 +1,27 @@
+---
+// Spec: specs/components/navbar.md
+import { nav, site } from "@/config/site";
+import Wordmark from "@/components/home/Wordmark.astro";
+import Button from "@/components/ui/Button.astro";
+import ThemeToggle from "./ThemeToggle.astro";
+import SocialLinks from "./SocialLinks.astro";
+const path = Astro.url.pathname;
+---
+<div class="flex items-center bg-band px-gutter py-0.5 [&_:focus-visible]:outline-focus-on-band">
+  <SocialLinks />
+</div>
+<header class="flex flex-wrap items-center justify-between gap-4 border-b border-border px-gutter py-4">
+  <a href="/" class="flex items-center gap-3 text-text no-underline hover:text-text" aria-label={`${site.name}, home`}>
+    <Wordmark />
+    <span class="flex flex-col leading-tight">
+      <span class="font-heading text-[1.625rem] font-bold tracking-tight">brainworkup</span>
+      <span class="text-sm text-text-muted">Neuropsychology</span>
+    </span>
+  </a>
+  <nav aria-label="Main" class="flex flex-wrap items-center gap-x-3 gap-y-3">
+    {nav.map((item) => (
+      <Button href={item.href} current={path.startsWith(item.href)} class="w-40">{item.label}</Button>
+    ))}
+    <ThemeToggle />
+  </nav>
+</header>

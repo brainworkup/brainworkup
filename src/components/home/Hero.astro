@@ -1,0 +1,17 @@
+---
+// Spec: specs/components/hero.md
+import { site } from "@/config/site";
+import SunsetArt from "./SunsetArt.astro";
+---
+<section class="flex flex-wrap items-center gap-10 bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+  <div class="flex max-w-[37.5rem] min-w-0 flex-[1_1_26rem] flex-col gap-5">
+    <p class="m-0 font-bold text-eyebrow">{site.serviceArea}, {site.ages}</p>
+    <h1 class="m-0 text-display tracking-tight">Careful evaluations. Clear answers.</h1>
+    <p class="m-0 max-w-[34em] text-lede text-text-muted">
+      Led by Dr. Joey Trampush, USC Keck School of Medicine faculty member, we provide expert neuropsychological evaluations for ADHD, autism, learning disabilities and cognitive concerns, with detailed reports that help you advocate for needed services and accommodations.
+    </p>
+  </div>
+  <div class="mx-auto max-w-[38.75rem] min-w-0 flex-[1_1_25rem]">
+    <SunsetArt />
+  </div>
+</section>

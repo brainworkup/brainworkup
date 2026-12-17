@@ -1,0 +1,31 @@
+---
+// Two-state toggle over the system setting. With no stored choice the page
+// follows prefers-color-scheme via light-dark(); a click pins the opposite.
+---
+<button
+  type="button"
+  data-theme-toggle
+  class="inline-flex size-11 items-center justify-center rounded-pill border-2 border-border text-text hover:border-text"
+  aria-label="Switch colour theme"
+>
+  <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.5" />
+    <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" />
+  </svg>
+</button>
+<script>
+  const current = () =>
+    document.documentElement.dataset.theme ??
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const label = (btn: Element) =>
+    btn.setAttribute("aria-label", `Switch to ${current() === "dark" ? "light" : "dark"} theme`);
+  document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
+    label(btn);
+    btn.addEventListener("click", () => {
+      const next = current() === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch {}
+      label(btn);
+    });
+  });
+</script>

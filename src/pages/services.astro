@@ -1,0 +1,144 @@
+---
+// Services, rebuilt from the "Services" mockup; fees live only on the FAQ.
+import Base from "@/layouts/Base.astro";
+import BandCard from "@/components/ui/BandCard.astro";
+import AudienceCard from "@/components/home/AudienceCard.astro";
+import AudienceSection from "@/components/services/AudienceSection.astro";
+import { site } from "@/config/site";
+import jsonLd from "@/data/jsonld-services.json";
+
+
+const glance = [
+  ["Free consultation", "A 15-minute Zoom call with Dr. Trampush"],
+  ["4 to 8 hours of testing", "Spread across several sessions"],
+  ["Report and feedback", "A written report, then a session to go over it"],
+  ["Ages 5 through adult", "Serving all of Southern California"],
+];
+
+const children = [
+  { href: "/adhd/", topic: "ADHD", reason: "Trouble paying attention, sitting still or finishing work" },
+  { href: "/adhd-in-girls/", topic: "ADHD in girls", reason: "A daughter whose attention problems may have been missed" },
+  { href: "/dyslexia/", topic: "Dyslexia and learning differences", reason: "Reading, spelling or math is much harder than expected" },
+  { href: "/autism/", topic: "Autism", reason: "Differences in social connection, communication or sensory needs" },
+  { href: "/executive-function/", topic: "Executive function", reason: "Trouble planning, getting organized or managing emotions" },
+  { href: "/testing-accommodations/", topic: "Testing accommodations", reason: "Needs extra time or other accommodations at school or on the SAT or ACT" },
+  { href: "/concussion/", topic: "Concussion", reason: "A head injury or sports concussion" },
+  { href: "/pediatric-neuropsychology/", topic: "Giftedness, OCD and more", reason: "Very bright but struggling, or perfectionism and OCD" },
+];
+const adults = [
+  { href: "/adult-onset-adhd/", topic: "Adult-onset ADHD", reason: "Focus problems you have had for years, or ADHD that may have been missed" },
+  { href: "/emerging-adulthood/", topic: "Emerging adulthood", reason: "New struggles in college or an early career" },
+  { href: "/testing-accommodations/", topic: "Testing accommodations", reason: "Documentation for the LSAT, MCAT or GRE, or for workplace accommodations" },
+  { href: "/adult-neuropsychology/", topic: "Memory and cognitive assessment", reason: "Changes in memory, attention or thinking" },
+  { href: "/concussion/", topic: "Concussion", reason: "After a concussion or sports injury" },
+  { href: "/adult-neuropsychology/", topic: "Baseline testing", reason: "A baseline of how you think today, to compare against later" },
+];
+
+const legal = [
+  { href: "/independent-medical-exam/", title: "Independent medical exams", text: "Neurocognitive and personality examinations in the medicolegal context, for private law firms and federal agencies.", link: "About IMEs" },
+  { href: "/mental-health-diversion/", title: "Mental health diversion", text: "Neuropsychological evaluations for pretrial diversion under California SB 215.", link: "About diversion evaluations" },
+  { href: "/forensic-neuropsychology/", title: "Competency and expert testimony", text: "Competency evaluations, criminal responsibility assessments and expert witness testimony.", link: "About forensic services" },
+];
+
+---
+<Base
+  title="Neuropsychological Services in Los Angeles | BrainWorkup"
+  description="Neurocognitive examination and psychodiagnostic clarification services are provided for pediatric populations, forensic and medicolegal cases, and adults."
+  jsonLd={jsonLd}
+>
+  <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <div class="flex max-w-reading flex-col gap-5">
+        <p class="m-0 font-bold text-eyebrow">Services</p>
+        <h1 class="m-0 text-display tracking-tight">Find the right evaluation, for your child, yourself or your client</h1>
+        <p class="m-0 text-lede text-text-muted">
+          Dr. Joey Trampush provides neuropsychological evaluations for children, teens and adults, and for attorneys and courts. Choose the group that fits, or book a free 15-minute consultation and we will help you decide.
+        </p>
+      </div>
+      <nav aria-label="Jump to an audience" class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,18.75rem),1fr))] gap-5">
+        <AudienceCard href="#children" tone="child" title="Children and teens" label="For parents">Evaluations for your child or teen.</AudienceCard>
+        <AudienceCard href="#adults" tone="adult" title="Adults" label="For yourself">Evaluations for adults, including adult ADHD.</AudienceCard>
+        <AudienceCard href="#legal" tone="legal" title="Legal matters" label="For attorneys and courts">Forensic and medicolegal evaluations.</AudienceCard>
+      </nav>
+      <dl aria-label="At a glance" class="m-0 grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-3">
+        {glance.map(([term, detail]) => (
+          <div class="flex flex-col gap-1 rounded-tile bg-surface p-5">
+            <dt class="font-heading text-xl font-semibold">{term}</dt>
+            <dd class="m-0 text-text-muted">{detail}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </header>
+
+  <AudienceSection
+    id="children"
+    ground="bg"
+    eyebrow="For parents"
+    title="Evaluations for children and teens"
+    intro="If you are worried about how your child learns, pays attention, gets along with others or copes, an evaluation shows what is going on and what will help at home and at school."
+    reasonsHeading="Common reasons families reach out"
+    reasons={children}
+    byAge={[
+      { href: "/preschool/", label: "Preschool and young children" },
+      { href: "/school-age/", label: "School-age children and tweens" },
+      { href: "/adolescent/", label: "Teens and high schoolers" },
+    ]}
+    receive={[
+      "A written report on your child's strengths and challenges",
+      "A feedback session to go over the results with you",
+      "Practical recommendations for home and school",
+      "Recommendations for IEP and 504 plans and accommodations",
+    ]}
+    more={{ href: "/pediatric-neuropsychology/", label: "More about pediatric evaluations" }}
+  />
+
+  <AudienceSection
+    id="adults"
+    ground="surface"
+    eyebrow="For adults"
+    title="Evaluations for yourself"
+    intro="For adults who want clear answers about attention, learning, memory or thinking, and documentation for school, testing agencies and work."
+    reasonsHeading="Common reasons adults reach out"
+    reasons={adults}
+    receive={[
+      "A written report with a diagnosis, if one applies",
+      "A feedback session to go over the results",
+      "Recommendations for school, work and daily life",
+      "Documentation for testing agencies and workplace accommodations",
+    ]}
+    more={{ href: "/adult-neuropsychology/", label: "More about adult evaluations" }}
+  />
+
+  <section id="legal" aria-labelledby="legal-h" class="scroll-mt-6 bg-band px-gutter py-section text-on-band [&_:focus-visible]:outline-focus-on-band">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <div class="flex max-w-reading flex-col gap-3">
+        <p class="m-0 font-bold text-band-link">For attorneys and courts</p>
+        <h2 id="legal-h" class="m-0 text-h2">Forensic and medicolegal evaluations</h2>
+        <p class="m-0 text-lede text-on-band-muted">
+          Dr. Trampush conducts neurocognitive and personality examinations for private law firms and federal agencies, and serves as an expert witness. Medical-legal reports are grounded in evidence-based testing and objective analysis.
+        </p>
+      </div>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16.25rem),1fr))] gap-4.5">
+        {legal.map((c) => (
+          <BandCard href={c.href} title={c.title} link={c.link}>{c.text}</BandCard>
+        ))}
+      </div>
+      <div class="flex flex-wrap gap-10">
+        <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-3">
+          <h3 class="m-0 text-2xl">How a case begins</h3>
+          <ol class="m-0 list-decimal pl-5">
+            <li class="my-1">A consultation to discuss the referral question and the records involved</li>
+            <li class="my-1">Record review, interview and evidence-based testing</li>
+            <li class="my-1">A medical-legal report, followed by testimony if the case requires it</li>
+          </ol>
+        </div>
+        <div class="flex min-w-0 flex-[1_1_20rem] flex-col items-start gap-3">
+          <a href={site.phoneHref} class="font-bold text-band-link hover:text-on-band">Discuss a case: {site.phone}</a>
+          <a href="/joey-trampush/" class="text-band-link hover:text-on-band">Dr. Trampush's background</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Base>

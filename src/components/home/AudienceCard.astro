@@ -1,0 +1,31 @@
+---
+// Spec: specs/components/audience-card.md
+interface Props {
+  href: string;
+  tone: "child" | "adult" | "legal";
+  title: string;
+  label: string;
+}
+const { href, tone, title, label } = Astro.props;
+const tones = {
+  child: { card: "bg-card-child", ink: "text-card-child-ink", disc: "fill-sun" },
+  adult: { card: "bg-card-adult", ink: "text-card-adult-ink", disc: "fill-sage" },
+  legal: { card: "bg-card-legal", ink: "text-card-legal-ink", disc: "fill-pacific-pale" },
+}[tone];
+---
+<a href={href} class:list={["group flex flex-col gap-3 rounded-card p-7 text-text no-underline hover:text-text", tones.card]}>
+  <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
+    <circle cx="28" cy="28" r="28" class={tones.disc} />
+    {tone === "legal" ? (
+      <path d="M28 14 v28 M18 42 h20 M16 20 h24 M16 20 l-6 12 h12 z M40 20 l-6 12 h12 z" fill="none" class="stroke-text" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    ) : (
+      <>
+        <circle cx="28" cy={tone === "child" ? 22 : 21} r="8" fill="none" class="stroke-text" stroke-width="3" />
+        <path d={tone === "child" ? "M14 44 c2 -9 8 -13 14 -13 s12 4 14 13" : "M12 46 c2 -11 9 -15 16 -15 s14 4 16 15"} fill="none" class="stroke-text" stroke-width="3" stroke-linecap="round" />
+      </>
+    )}
+  </svg>
+  <span class="font-heading text-[1.625rem] leading-tight font-semibold">{title}</span>
+  <span><slot /></span>
+  <span class:list={["mt-auto font-bold group-hover:underline", tones.ink]}>{label}</span>
+</a>

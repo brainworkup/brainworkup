@@ -1,0 +1,14 @@
+---
+import Base from "@/layouts/Base.astro";
+import { site } from "@/config/site";
+---
+<Base title="Page not found | BrainWorkup Neuropsychology" description="This page could not be found." noindex>
+  <section class="mx-auto flex max-w-reading flex-col gap-5 px-gutter py-section">
+    <h1 class="m-0 text-display">Page not found</h1>
+    <p class="m-0 text-lede text-text-muted">The page may have moved. The links below cover most of the site, or call us at {site.phone}.</p>
+    <div class="flex flex-wrap gap-3">
+      <a href="/services/" class="font-bold">Our services</a>
+      <a href="/" class="font-bold">Home</a>
+    </div>
+  </section>
+</Base>

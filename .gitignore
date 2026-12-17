@@ -10,8 +10,6 @@ _notes_on_website_design.md
 # /_site/
 .Rproj.user
 # posts/
-package-lock.json
-package.json
 yarn.lock
 .dbxignore
 static/
@@ -22,7 +20,7 @@ node_modules/
 local/
 _local/
 # img/
-data/
+/data/
 /_local/**
 docs/faq/insurance.md
 docs/pediatric-neuropsychology/nvld.qmd
@@ -179,3 +177,8 @@ brand.yml/
 
 post-render 2.js
 front-office-agent/
+
+# Astro
+dist/
+.astro/
+_site/

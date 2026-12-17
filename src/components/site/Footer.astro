@@ -1,0 +1,36 @@
+---
+// Two parts: topics index on the sunset gradient, then a narrow band strip.
+// Spec: specs/components/footer.md
+import { getCollection } from "astro:content";
+import { nav } from "@/config/site";
+const year = new Date().getFullYear();
+
+// Compact index of every evaluation topic (services.yml), alphabetical within each group.
+const order = ["pediatric", "adult", "forensic", "conditions"];
+const groupTitle: Record<string, string> = { pediatric: "Children and teens", adult: "Adults", forensic: "Medicolegal", conditions: "Areas of expertise" };
+const groups = (await getCollection("services"))
+  .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
+  .map((g) => ({ id: g.id, title: groupTitle[g.id] ?? g.data.title, links: [...g.data.links].sort((a, b) => a.text.localeCompare(b.text)) }));
+---
+<footer>
+  <div class="bg-linear-to-b from-sky to-sun-pale px-gutter py-10 text-text">
+    <nav aria-label="Evaluation topics" class="mx-auto grid max-w-page grid-cols-[repeat(auto-fit,minmax(min(100%,11rem),1fr))] gap-x-8 gap-y-6 text-sm">
+      {groups.map((g) => (
+        <div class="flex flex-col gap-2">
+          <h2 class="m-0 font-heading text-base font-semibold">{g.title}</h2>
+          <ul class="m-0 flex list-none flex-col gap-1.5 p-0">
+            {g.links.map((l) => <li><a href={l.href} class="text-text no-underline hover:text-text hover:underline">{l.text}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </nav>
+  </div>
+  <div class="bg-band px-gutter py-5 text-[0.9375rem] text-on-band [&_:focus-visible]:outline-focus-on-band">
+    <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-x-8 gap-y-3">
+      <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
+        {nav.map((item) => <a href={item.href} class="text-on-band hover:text-band-link">{item.label === "Dr. Trampush" ? "About" : item.label}</a>)}
+      </nav>
+      <p class="m-0 text-on-band-muted">&copy; 2017&ndash;{year} brainworkup</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,103 @@
+---
+import Base from "@/layouts/Base.astro";
+import Hero from "@/components/home/Hero.astro";
+import AudienceCard from "@/components/home/AudienceCard.astro";
+import BandCard from "@/components/ui/BandCard.astro";
+import jsonLd from "@/data/jsonld-home.json";
+
+const services = [
+  {
+    title: "ADHD assessment",
+    href: "/adhd/",
+    link: "About ADHD testing",
+    points: ["Comprehensive testing beyond basic questionnaires", "Measures attention patterns and executive functioning", "Clear diagnosis and practical recommendations", "Ages 5 through adult"],
+  },
+  {
+    title: "Autism evaluation",
+    href: "/autism/",
+    link: "About autism evaluations",
+    points: ["Evidence-based diagnostic protocols", "Social communication and sensory processing", "Experience with subtle and complex presentations"],
+  },
+  {
+    title: "Learning disability testing",
+    href: "/dyslexia/",
+    link: "About learning disability testing",
+    points: ["Dyslexia, dyscalculia and processing disorders", "Detailed analysis of academic and cognitive skills", "Recommendations for IEP and 504 plans"],
+  },
+  {
+    title: "Testing accommodations",
+    href: "/testing-accommodations/",
+    link: "About accommodation evaluations",
+    points: ["Documentation for SAT, ACT, LSAT, MCAT and GRE", "Reports that meet strict testing agency requirements", "College disability services documentation"],
+  },
+];
+
+const approach = [
+  { title: "Measured", text: "Advanced statistical analysis and pattern detection", bg: "bg-surface-warm" },
+  { title: "Shown", text: "Custom visualizations of each cognitive profile", bg: "bg-card-adult" },
+  { title: "Explained", text: "Practical recommendations you can act on", bg: "bg-card-child" },
+  { title: "Discussed", text: "A feedback session to discuss the results and treatment recommendations", bg: "bg-card-legal" },
+];
+---
+<Base
+  title="Neuropsychologist in Los Angeles | BrainWorkup Neuropsychology"
+  description="BrainWorkup Neuropsychology provides expert neuropsychological evaluations for ADHD, dyslexia, learning disorders, autism, executive function, and forensic assessments in Los Angeles and Southern California."
+  jsonLd={jsonLd}
+>
+  <Hero />
+
+  <section aria-labelledby="paths" class="px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-col gap-7">
+      <h2 id="paths" class="m-0 text-h2">Who is the evaluation for?</h2>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,18.75rem),1fr))] gap-5">
+        <AudienceCard href="/pediatric-neuropsychology/" tone="child" title="My child or teen" label="Pediatric neuropsychology">
+          ADHD, autism, dyslexia and learning differences, ADHD in girls, academic testing and twice-exceptional identification.
+        </AudienceCard>
+        <AudienceCard href="/adult-neuropsychology/" tone="adult" title="Myself, as an adult" label="Adult neuropsychology">
+          Adult-onset ADHD, memory and cognitive assessment, and documentation for workplace accommodations.
+        </AudienceCard>
+        <AudienceCard href="/forensic-neuropsychology/" tone="legal" title="A legal matter" label="Forensic neuropsychology">
+          For attorneys and courts: independent medical exams, mental health diversion evaluations and expert witness testimony.
+        </AudienceCard>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="evaluations" class="bg-band px-gutter py-section text-on-band [&_:focus-visible]:outline-focus-on-band">
+    <div class="mx-auto flex max-w-page flex-col gap-8">
+      <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+        <h2 id="evaluations" class="m-0 text-h2">Our evaluations</h2>
+        <a href="/services/" class="font-bold text-band-link hover:text-on-band">All services</a>
+      </div>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16.25rem),1fr))] gap-4.5">
+        {services.map((s) => (
+          <BandCard href={s.href} title={s.title} link={s.link}>
+            <ul class="m-0 list-disc pl-5">
+              {s.points.map((p) => <li class="my-1">{p}</li>)}
+            </ul>
+          </BandCard>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="approach" class="px-gutter py-section">
+    <div class="mx-auto flex max-w-page flex-wrap items-center gap-10">
+      <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
+        <h2 id="approach" class="m-0 text-h2">Complex test results, made easy to understand</h2>
+        <p class="m-0 max-w-[36em] text-text-muted">
+          We transform complex assessment data into clear, actionable insights. Custom visualizations make each cognitive profile easy to follow, and technical findings are translated into practical recommendations for home, school and work.
+        </p>
+      </div>
+      <div class="grid min-w-0 flex-[1_1_24rem] grid-cols-2 gap-3.5">
+        {approach.map((a) => (
+          <div class:list={["flex flex-col gap-1.5 rounded-tile p-5.5", a.bg]}>
+            <span class="font-heading text-[1.3125rem] font-semibold">{a.title}</span>
+            <span class="text-text-muted">{a.text}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+</Base>
