@@ -19,6 +19,11 @@ that source is in git history before the `astro-malibu` branch.)
 - `@astrojs/sitemap` makes `sitemap-index.xml`.
 - **Netlify builds the site** (`netlify.toml`: `npm run build`, publish `dist`).
   Static only; no server runtime.
+- **Cloudflare Pages** (project `brainworkup`) also builds `main` with
+  `npm run build` to `dist` and serves the apex `brainworkup.org`. Astro 7
+  needs Node >=22.23.4; Cloudflare's v2 build image defaults to Node 18, so
+  the repo `.node-version` (and the Pages project `NODE_VERSION` env var)
+  pin 22.23.4. `www.brainworkup.org` CNAMEs to Netlify, which 301s to the apex.
 - Botpress chat (lazy-loaded), Google Analytics behind a consent banner.
 
 ## Commands
