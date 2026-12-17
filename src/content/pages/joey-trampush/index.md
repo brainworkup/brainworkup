@@ -96,7 +96,7 @@ My approach is grounded in the utilization of open-source data science tools, al
 
 #### Curriculum Vitae
 
-- [online](https://resume-request-form-cd-55a85ec211.netlify.app/)
+- [online](/joey-trampush/cv/)
 
 - [Download CV (PDF)](/joey-trampush/cv.pdf)
 
