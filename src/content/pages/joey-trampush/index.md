@@ -120,9 +120,9 @@ complex interactions between genetics and neuropsychology.
 
 --------------------------------------------------------------------------------
 
-#### Curriculum Vitae
+### Curriculum Vitae
 
-- [online](/joey-trampush/cv/)
+- [Online](/joey-trampush/cv/)
 
 - [Download CV (PDF)](/joey-trampush/cv.pdf)
 
