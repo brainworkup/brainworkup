@@ -26,7 +26,7 @@ const group = groups.find((g) => g.data.links.some((l) => l.href === path));
       <div class="flex max-w-reading min-w-0 flex-[1_1_28rem] flex-col gap-4">
         {group && <p class="m-0 font-bold text-eyebrow">{group.data.title}</p>}
         <h1 class="m-0 text-display tracking-tight">{title}</h1>
-        {subtitle && <p class="m-0 text-lede text-text-muted">{subtitle}</p>}
+        {subtitle && <p class="m-0 text-lede text-text-muted whitespace-pre-line">{subtitle}</p>}
       </div>
       {headerImage && image && (
         <Image
