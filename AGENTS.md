@@ -17,13 +17,13 @@ that source is in git history before the `astro-malibu` branch.)
 - **Tailwind 4** through `@tailwindcss/vite`; no `tailwind.config`.
 - Fonts through the Astro Fonts API (Outfit headings, Karla body), self-hosted.
 - `@astrojs/sitemap` makes `sitemap-index.xml`.
-- **Netlify builds the site** (`netlify.toml`: `npm run build`, publish `dist`).
-  Static only; no server runtime.
-- **Cloudflare Pages** (project `brainworkup`) also builds `main` with
-  `npm run build` to `dist` and serves the apex `brainworkup.org`. Astro 7
-  needs Node >=22.23.4; Cloudflare's v2 build image defaults to Node 18, so
-  the repo `.node-version` (and the Pages project `NODE_VERSION` env var)
-  pin 22.23.4. `www.brainworkup.org` CNAMEs to Netlify, which 301s to the apex.
+- **Cloudflare Pages** (project `brainworkup`) builds `main` with
+  `npm run build` to `dist` and serves `brainworkup.org`. Astro 7 needs
+  Node >=22.23.4: the repo `.node-version` and the Pages project's
+  `NODE_VERSION` env var pin 22.23.4. Netlify is retired. `www.brainworkup.org`
+  and the legacy domains (`brainworkup.com`, `.io`, `.net`, `joeytrampush.com`,
+  `joey.brainworkup.org`, `t.brainworkup.org`) 301 to the apex via Cloudflare
+  Redirect Rules (dashboard, not in the repo). Static only; no server runtime.
 - Botpress chat (lazy-loaded), Google Analytics behind a consent banner.
 
 ## Commands

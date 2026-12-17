@@ -19,11 +19,9 @@ Here are some ideas to get you started:
 
 Static repository for brainworkup.org/.io/.com
 
-## Built with Astro + Tailwind, deployed on Netlify
+## Built with Astro + Tailwind, deployed on Cloudflare Pages
 
 See `CLAUDE.md` for commands and structure, and `specs/` for the design tokens.
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/104efd43-d6ca-45be-b3cc-806c026e306c/deploy-status)](https://app.netlify.com/sites/brainworkup/deploys)
 
 ## Welcome
 
