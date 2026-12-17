@@ -58,6 +58,7 @@ below its minimum.
 | `text` on `sun-pale` | footer topics, bottom of gradient | 8.27 | 9.71 | 4.5 |
 | `on-nav` on `nav` | navbar pill label | 7.73 | 7.73 | 4.5 |
 | `on-nav` on `nav-hover` | navbar pill label, hover | 6.39 | 6.39 | 4.5 |
+| `on-nav` on `nav-shadow` | navbar pill label, current page | 6.80 | 6.80 | 4.5 |
 | `focus` on `bg` | focus ring (non-text) | 5.55 | 8.72 | 3 |
 | `focus` on `sky` | focus ring on footer gradient, top (non-text) | 3.86 | 6.18 | 3 |
 | `focus` on `sun-pale` | focus ring on footer gradient, bottom (non-text) | 4.77 | 6.18 | 3 |

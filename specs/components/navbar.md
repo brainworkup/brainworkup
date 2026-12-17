@@ -12,8 +12,8 @@
    placeholder striped sunset, plus "brainworkup / Neuropsychology"), then the
    four main links from `nav` in `site.ts` as peach `Button` pills with a
    light green shadow, all
-   160 x 44px and the same colour (the current page underlined,
-   `aria-current="page"`), then the theme
+   160 x 44px and the same colour (the current page reverses its ground and
+   shadow colours and sets `aria-current="page"`), then the theme
    toggle. No separate call-to-action button.
 
 The nav

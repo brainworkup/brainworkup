@@ -72,6 +72,7 @@ const PAIRS = [
   ["text", "sun-pale", 4.5, "footer topics, bottom of gradient"],
   ["on-nav", "nav", 4.5, "navbar pill label"],
   ["on-nav", "nav-hover", 4.5, "navbar pill label, hover"],
+  ["on-nav", "nav-shadow", 4.5, "navbar pill label, current page"],
   ["focus", "bg", 3, "focus ring (non-text)"],
   ["focus", "sky", 3, "focus ring on footer gradient, top (non-text)"],
   ["focus", "sun-pale", 3, "focus ring on footer gradient, bottom (non-text)"],
