@@ -6,11 +6,11 @@
 Contact). There is no "Schedule an evaluation" button any more: Joey wants a
 subtle site (Dec 2026), so every other call to action is a plain text link.
 
-| Prop | Values |
-| --- | --- |
-| `href` | URL, required |
+| Prop      | Values                                                                                                                    |
+| --------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `href`    | URL, required                                                                                                             |
 | `current` | `true` marks the current page: `aria-current="page"` and swaps the pill’s two colours (ground `nav-shadow`, shadow `nav`) |
-| `class` | optional extra classes |
+| `class`   | optional extra classes                                                                                                    |
 
 In the navbar all four are one size: 160px wide (`w-40`), 44px tall.
 Ground `nav` (peach `apricot-200` `#ffd8b3`; hover `nav-hover`, `apricot-300`),

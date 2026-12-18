@@ -15,10 +15,24 @@ const primitives = Object.fromEntries(
 const resolve = (expr) => {
   const v = expr.match(/^var\((--mb-[\w-]+)\)$/);
   if (v) return primitives[v[1]];
-  const m = expr.match(/^color-mix\(in srgb, var\((--mb-[\w-]+)\) (\d+(?:\.\d+)?)%, var\((--mb-[\w-]+)\)\)$/);
+  const m = expr.match(
+    /^color-mix\(in srgb, var\((--mb-[\w-]+)\) (\d+(?:\.\d+)?)%, var\((--mb-[\w-]+)\)\)$/,
+  );
   if (!m) throw new Error(`contrast: cannot resolve ${expr}`);
   const [a, b, t] = [primitives[m[1]], primitives[m[3]], Number(m[2]) / 100];
-  return "#" + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * t + parseInt(b.slice(i, i + 2), 16) * (1 - t)).toString(16).padStart(2, "0")).join("");
+  return (
+    "#" +
+    [1, 3, 5]
+      .map((i) =>
+        Math.round(
+          parseInt(a.slice(i, i + 2), 16) * t +
+            parseInt(b.slice(i, i + 2), 16) * (1 - t),
+        )
+          .toString(16)
+          .padStart(2, "0"),
+      )
+      .join("")
+  );
 };
 // Split light-dark(A, B) at its top-level comma.
 const splitPair = (inner) => {
@@ -26,12 +40,17 @@ const splitPair = (inner) => {
   for (let i = 0; i < inner.length; i++) {
     if (inner[i] === "(") depth++;
     else if (inner[i] === ")") depth--;
-    else if (inner[i] === "," && depth === 0) return [inner.slice(0, i).trim(), inner.slice(i + 1).trim()];
+    else if (inner[i] === "," && depth === 0)
+      return [inner.slice(0, i).trim(), inner.slice(i + 1).trim()];
   }
   throw new Error(`contrast: bad light-dark(${inner})`);
 };
 const roles = Object.fromEntries(
-  [...readFileSync("src/styles/global.css", "utf8").matchAll(/--color-([\w-]+):\s*light-dark\((.*)\);/g)].map((m) => {
+  [
+    ...readFileSync("src/styles/global.css", "utf8").matchAll(
+      /--color-([\w-]+):\s*light-dark\((.*)\);/g,
+    ),
+  ].map((m) => {
     const [light, dark] = splitPair(m[2]);
     return [m[1], { light: resolve(light), dark: resolve(dark) }];
   }),

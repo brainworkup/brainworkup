@@ -48,17 +48,38 @@
   --color-photo-frame: light-dark(var(--mb-pacific-700), var(--mb-sand-50));
 
   /* audience cards */
-  --color-card-child: light-dark(var(--mb-sun-100), color-mix(in srgb, var(--mb-sun-300) 14%, var(--mb-night-950)));
+  --color-card-child: light-dark(
+    var(--mb-sun-100),
+    color-mix(in srgb, var(--mb-sun-300) 14%, var(--mb-night-950))
+  );
   --color-card-child-ink: light-dark(var(--mb-coral-700), var(--mb-sun-200));
-  --color-card-adult: light-dark(var(--mb-sage-200), color-mix(in srgb, var(--mb-sage-500) 14%, var(--mb-night-950)));
+  --color-card-adult: light-dark(
+    var(--mb-sage-200),
+    color-mix(in srgb, var(--mb-sage-500) 14%, var(--mb-night-950))
+  );
   --color-card-adult-ink: light-dark(var(--mb-teal-800), var(--mb-sage-300));
-  --color-card-legal: light-dark(var(--mb-pacific-100), color-mix(in srgb, var(--mb-pacific-500) 14%, var(--mb-night-950)));
-  --color-card-legal-ink: light-dark(var(--mb-pacific-700), var(--mb-pacific-300));
+  --color-card-legal: light-dark(
+    var(--mb-pacific-100),
+    color-mix(in srgb, var(--mb-pacific-500) 14%, var(--mb-night-950))
+  );
+  --color-card-legal-ink: light-dark(
+    var(--mb-pacific-700),
+    var(--mb-pacific-300)
+  );
 
   /* callouts (Markdown pages) */
-  --color-note: light-dark(var(--mb-pacific-100), color-mix(in srgb, var(--mb-pacific-500) 14%, var(--mb-night-950)));
-  --color-tip: light-dark(var(--mb-sage-200), color-mix(in srgb, var(--mb-sage-500) 14%, var(--mb-night-950)));
-  --color-important: light-dark(var(--mb-apricot-100), color-mix(in srgb, var(--mb-coral-400) 14%, var(--mb-night-950)));
+  --color-note: light-dark(
+    var(--mb-pacific-100),
+    color-mix(in srgb, var(--mb-pacific-500) 14%, var(--mb-night-950))
+  );
+  --color-tip: light-dark(
+    var(--mb-sage-200),
+    color-mix(in srgb, var(--mb-sage-500) 14%, var(--mb-night-950))
+  );
+  --color-important: light-dark(
+    var(--mb-apricot-100),
+    color-mix(in srgb, var(--mb-coral-400) 14%, var(--mb-night-950))
+  );
 
   /* decorative only, never text: sunset stripes, card rules, illustration */
   --color-sun: light-dark(var(--mb-sun-300), var(--mb-sun-200));
@@ -68,7 +89,10 @@
   --color-sage: light-dark(var(--mb-sage-500), var(--mb-sage-300));
   --color-teal: light-dark(var(--mb-teal-600), var(--mb-teal-400));
   --color-pacific: light-dark(var(--mb-pacific-700), var(--mb-pacific-500));
-  --color-pacific-pale: light-dark(var(--mb-pacific-400), var(--mb-pacific-500));
+  --color-pacific-pale: light-dark(
+    var(--mb-pacific-400),
+    var(--mb-pacific-500)
+  );
   --color-sky: light-dark(var(--mb-coral-300), var(--mb-night-800));
 
   /* type: site sizes, 17px base (not Luria's dense 13px) */

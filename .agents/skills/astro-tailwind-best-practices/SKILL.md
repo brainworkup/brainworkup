@@ -69,14 +69,16 @@ Use it instead of pasting `<link>` tags to Google Fonts or hand-writing
    import { defineConfig, fontProviders } from "astro/config";
 
    export default defineConfig({
-     fonts: [{
-       provider: fontProviders.fontsource(),
-       name: "Inter",
-       cssVariable: "--font-inter",
-       weights: [400, 500, 600],
-       styles: ["normal"],
-       subsets: ["latin"],
-     }],
+     fonts: [
+       {
+         provider: fontProviders.fontsource(),
+         name: "Inter",
+         cssVariable: "--font-inter",
+         weights: [400, 500, 600],
+         styles: ["normal"],
+         subsets: ["latin"],
+       },
+     ],
    });
    ```
 

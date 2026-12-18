@@ -56,6 +56,7 @@ marked as such.
   The field then resolves to an `ImageMetadata` object with real dimensions.
   Pass it straight to `<Image />` from `astro:assets`; never treat it as a
   string path. (Note: `image().refine()` custom checks are unsupported.)
+
 - Link entries across collections with `reference("collection-name")`
   instead of storing raw ids in strings.
 - Changing a schema is a three-part task (field convention): update the
@@ -85,6 +86,7 @@ Two working patterns; check which one the project already uses:
 
   Every `getCollection()` call site must apply the filter, including RSS
   feeds and sitemaps, which are the classic leak (field convention).
+
 - **Underscore-prefixed filenames** excluded by the loader pattern
   (field convention: one exclusion point, no filters to forget):
 

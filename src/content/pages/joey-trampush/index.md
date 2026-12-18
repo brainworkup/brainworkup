@@ -74,7 +74,7 @@ a member of the American Psychological Association, the International
 Neuropsychological Society, and the Society for Biological Psychiatry, and a
 licensed psychologist in California and New York.
 
---------------------------------------------------------------------------------
+---
 
 ## Education/Training
 
@@ -96,7 +96,7 @@ licensed psychologist in California and New York.
 - Bowling Green State University, Bowling Green, OH (2000)
   - **B.A., Psychology, Minor: Sociology**
 
---------------------------------------------------------------------------------
+---
 
 ## Research Interests
 
@@ -118,7 +118,7 @@ complex interactions between genetics and neuropsychology.
 - **Data Science:** Utilizing data-driven approaches to enrich our understanding
   of psychiatric conditions.
 
---------------------------------------------------------------------------------
+---
 
 ### Curriculum Vitae
 
@@ -128,7 +128,7 @@ complex interactions between genetics and neuropsychology.
 
 - [Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
 
---------------------------------------------------------------------------------
+---
 
 ## Contact Me
 
