@@ -35,6 +35,11 @@ updating the entry ids in `src/config/site.ts`. A question made required in
 Google but left out here fails every submission, with an error the page
 cannot see.
 
+**Security policy.** `public/_headers` allows `https://docs.google.com` in
+`connect-src` for this request. A different endpoint origin has to be added
+there too, or the browser blocks every submission. `astro preview` does not
+apply `_headers`, so check the deployed site after changing either.
+
 ## Moving to a form service
 
 If Google stops accepting these posts, or the reply has to be readable,
