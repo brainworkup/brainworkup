@@ -1,0 +1,48 @@
+---
+interface Props {
+  active?: boolean;
+  step?: string;
+  class?: string;
+}
+
+const { active = false, step, class: className = "" } = Astro.props;
+const hasStep = typeof step === "string" && step.length > 0;
+---
+
+<li
+  aria-current={active ? "step" : undefined}
+  class:list={["group relative flex gap-5 pb-10 last:pb-0 sm:gap-6", className]}
+>
+  <div class="relative flex shrink-0 flex-col items-center">
+    {
+      hasStep ? (
+        <span
+          aria-hidden="true"
+          class:list={[
+            "relative z-10 flex size-9 items-center justify-center rounded-full border-2 font-heading text-xs font-semibold tracking-wide transition-colors",
+            active
+              ? "border-accent bg-accent text-accent-foreground"
+              : "border-border bg-surface text-heading",
+          ]}
+        >
+          {step}
+        </span>
+      ) : (
+        <span
+          aria-hidden="true"
+          class:list={[
+            "relative z-10 mt-1.5 flex size-3.5 items-center justify-center rounded-full border-2 transition-colors",
+            active
+              ? "border-accent/40 bg-accent ring-4 ring-surface"
+              : "border-border bg-surface",
+          ]}
+        />
+      )
+    }
+    <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden" />
+  </div>
+
+  <div class:list={["min-w-0 flex-1", hasStep ? "pt-1" : ""]}>
+    <slot />
+  </div>
+</li>

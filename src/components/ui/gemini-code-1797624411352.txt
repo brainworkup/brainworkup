@@ -1,0 +1,11 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className = "" } = Astro.props;
+---
+
+<ol class:list={["not-prose m-0 list-none p-0 font-body", className]}>
+  <slot />
+</ol>
