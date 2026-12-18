@@ -35,6 +35,8 @@
   --color-on-nav: light-dark(var(--mb-ink-900), var(--mb-ink-900));
   --color-nav-shadow: light-dark(var(--mb-green-300), var(--mb-green-300));
   --color-focus: light-dark(var(--mb-pacific-700), var(--mb-pacific-300));
+  /* form control outline: border is too faint (1.3:1) to show where a field ends */
+  --color-field-border: light-dark(var(--mb-ink-600), var(--mb-night-500));
 
   /* band: navbar top strip, services section, footer */
   --color-band: light-dark(var(--mb-ink-900), var(--mb-night-900));

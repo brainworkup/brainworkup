@@ -18,3 +18,7 @@ bold label `on-nav` (`ink-900`), 4px offset shadow in `nav-shadow` (light green
 `green-300` `#aadfaa`). The same in both themes (Joey's pick, Dec 2026).
 The current page reverses them: ground `nav-shadow`, shadow `nav` (no underline).
 Label contrast measured in `color.md`.
+
+The one `<button>` outside the consent banner is the contact form's Send
+message (`InquiryForm.astro`), an accent pill like the banner's Accept. See
+`inquiry-form.md`.
