@@ -45,6 +45,8 @@ const PAIRS = [
   ["text-muted", "surface", 4.5, "secondary text on surface"],
   ["text-muted", "surface-warm", 4.5, "hero lede over warm ground"],
   ["eyebrow", "bg", 4.5, "hero eyebrow"],
+  ["text", "surface-warm", 4.5, "text at the warm end of a page gradient"],
+  ["eyebrow", "surface-warm", 4.5, "eyebrow, worst case at the warm end of a gradient"],
   ["link", "bg", 4.5, "links"],
   ["link-hover", "bg", 4.5, "links, hover"],
   ["link", "surface", 4.5, "links on surface"],
@@ -77,6 +79,9 @@ const PAIRS = [
   ["focus", "sky", 3, "focus ring on footer gradient, top (non-text)"],
   ["focus", "sun-pale", 3, "focus ring on footer gradient, bottom (non-text)"],
   ["focus-on-band", "band", 3, "focus ring on band (non-text)"],
+  ["field-border", "surface", 3, "form field outline on its card (non-text)"],
+  ["field-border", "bg", 3, "form field outline against its fill (non-text)"],
+  ["focus", "surface-warm", 3, "focus ring at the warm end of a page gradient (non-text)"],
   ["photo-frame", "bg", 3, "About photo frame (non-text)"],
   [
     "photo-frame",

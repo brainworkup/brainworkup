@@ -16,6 +16,7 @@ table lists the anchors the main roles sit on.
 | `band` | `ink-900` `#2f4256` | `night-900` `#2a273f` | top strip, forensic band, footer strip |
 | `nav` / `on-nav` | `apricot-200` `#ffd8b3` / `ink-900` | same | navbar pills; shadow `nav-shadow` = `green-300` `#aadfaa` |
 | `focus` | `pacific-700` `#3c63a6` | `pacific-300` `#b4bcdb` | `focus-on-band` uses `sun-300` on the ink band |
+| `field-border` | `ink-600` `#657588` | `night-500` `#87809c` | form field outlines; `border` (`sand-300`) is 1.3:1 against a card, too faint to show where a field ends |
 | card / callout grounds | `*-100` / `*-200` tints | 14% of the hue over `night-950` | computed with `color-mix` in Sunset |
 | decorative | `sun-300`, `apricot-400`, `coral-500`, `sage-500`, `teal-600`, `pacific-700`, `coral-300` | Sunset steps of the same hues | stripes, rules, illustration; never text |
 
@@ -32,6 +33,8 @@ below its minimum.
 | `text-muted` on `surface` | secondary text on surface | 6.52 | 8.27 | 4.5 |
 | `text-muted` on `surface-warm` | hero lede over warm ground | 5.65 | 8.27 | 4.5 |
 | `eyebrow` on `bg` | hero eyebrow | 5.38 | 7.16 | 4.5 |
+| `text` on `surface-warm` | text at the warm end of a page gradient | 8.60 | 12.00 | 4.5 |
+| `eyebrow` on `surface-warm` | eyebrow, worst case at the warm end of a gradient | 4.81 | 6.27 | 4.5 |
 | `link` on `bg` | links | 5.02 | 7.09 | 4.5 |
 | `link-hover` on `bg` | links, hover | 7.35 | 10.15 | 4.5 |
 | `link` on `surface` | links on surface | 5.19 | 6.21 | 4.5 |
@@ -48,6 +51,7 @@ below its minimum.
 | `text` on `card-adult` | audience card: adult | 8.04 | 10.82 | 4.5 |
 | `text-muted` on `card-adult` | approach tile: Shown | 5.28 | 7.47 | 4.5 |
 | `text-muted` on `card-child` | approach tile: Explained | 5.43 | 6.85 | 4.5 |
+| `text-muted` on `card-legal` | approach tile: Discussed | 5.51 | 7.59 | 4.5 |
 | `card-adult-ink` on `card-adult` | audience card label: adult | 5.90 | 7.19 | 4.5 |
 | `text` on `card-legal` | audience card: legal | 8.40 | 11.00 | 4.5 |
 | `card-legal-ink` on `card-legal` | audience card label: legal | 4.85 | 7.00 | 4.5 |
@@ -63,5 +67,8 @@ below its minimum.
 | `focus` on `sky` | focus ring on footer gradient, top (non-text) | 3.86 | 6.18 | 3 |
 | `focus` on `sun-pale` | focus ring on footer gradient, bottom (non-text) | 4.77 | 6.18 | 3 |
 | `focus-on-band` on `band` | focus ring on band (non-text) | 6.57 | 7.64 | 3 |
+| `field-border` on `surface` | form field outline on its card (non-text) | 4.54 | 3.83 | 3 |
+| `field-border` on `bg` | form field outline against its fill (non-text) | 4.39 | 4.37 | 3 |
+| `focus` on `surface-warm` | focus ring at the warm end of a page gradient (non-text) | 4.96 | 7.64 | 3 |
 | `photo-frame` on `bg` | About photo frame (non-text) | 5.55 | 15.80 | 3 |
 | `photo-frame` on `surface-warm` | About photo frame on warm ground (non-text) | 4.96 | 13.85 | 3 |

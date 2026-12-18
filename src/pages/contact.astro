@@ -1,54 +1,90 @@
 ---
 import Base from "@/layouts/Base.astro";
+import InquiryForm from "@/components/site/InquiryForm.astro";
 import { site } from "@/config/site";
 import jsonLd from "@/data/jsonld-contact.json";
 
+// An office as a Google Maps search link.
+const mapLink = (o: (typeof site.offices)[number]) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${o.street}, ${o.city}`)}`;
+const newTab = { target: "_blank", rel: "noopener noreferrer" };
+// Contact details: one 24px line icon beside the text. Links are ink with a quiet
+// underline, as in the footer: coral falls to 4.49:1 over the warm end of the gradient.
+const row = "grid grid-cols-[1.5rem_1fr] items-start gap-x-4";
+const icon = "mt-0.5 size-6";
+const stroke = { fill: "none", stroke: "currentColor", "stroke-width": 1.75, "stroke-linecap": "round", "stroke-linejoin": "round" } as const;
+const link = "text-text underline decoration-text-muted underline-offset-4 hover:decoration-text";
 ---
 <Base
   title="Contact a Neuropsychologist in Los Angeles | BrainWorkup"
   description={`Schedule your free 15-minute consultation with BrainWorkup in Los Angeles. Call ${site.phone} or submit an online inquiry.`}
   jsonLd={jsonLd}
 >
-  <header class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
-    <div class="mx-auto flex max-w-page flex-col gap-5">
-      <p class="m-0 font-bold text-eyebrow">{site.serviceArea}, {site.ages}</p>
-      <h1 class="m-0 text-display tracking-tight">Contact us</h1>
-      <p class="m-0 max-w-reading text-lede text-text-muted">
-        Take the first step toward understanding your or your child's learning, attention, or cognitive challenges. Our no-obligation consultation helps determine if our assessment services are the right fit for your needs.
-      </p>
+  <div class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+    <div class="mx-auto grid max-w-page items-start gap-x-16 gap-y-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-y-10">
+      <header class="flex flex-col gap-5">
+        <p class="m-0 font-bold text-eyebrow">{site.serviceArea}, {site.ages}</p>
+        <h1 class="m-0 text-display tracking-tight">Contact us</h1>
+        <p class="m-0 text-lede text-text-muted">
+          Have a question, or ready to schedule an evaluation? Call, email, or send a message and we will reply.
+        </p>
+      </header>
+
+      <section aria-labelledby="reach-us">
+        <h2 id="reach-us" class="sr-only">Call, email or book</h2>
+        <ul class="m-0 flex list-none flex-col gap-4 p-0">
+          <li class={row}>
+            <svg viewBox="0 0 24 24" class={icon} aria-hidden="true" {...stroke}>
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              ></path>
+            </svg>
+            <a href={site.phoneHref} class={link}>{site.phone}</a>
+          </li>
+          <li class={row}>
+            <svg viewBox="0 0 24 24" class={icon} aria-hidden="true" {...stroke}>
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+            <a href={site.emailHref} class={link}>{site.email}</a>
+          </li>
+          <li class={row}>
+            <svg viewBox="0 0 24 24" class={icon} aria-hidden="true" {...stroke}>
+              <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+              <path d="M8 3v4M16 3v4M3 10h18"></path>
+            </svg>
+            <p class="m-0">
+              <a href={site.bookingUrl} class={link} {...newTab}>Book a consultation<span class="sr-only"> (opens in a new tab)</span></a><br />
+              <span class="text-text-muted">Pick a time for a free 15-minute call with Dr. Trampush.</span>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <div id="online-inquiry" class="scroll-mt-6 lg:col-start-2 lg:row-span-3 lg:row-start-1">
+        <InquiryForm />
+      </div>
+
+      <section aria-labelledby="offices" class="flex flex-col gap-4">
+        <h2 id="offices" class="sr-only">Offices</h2>
+        <ul class="m-0 flex list-none flex-col gap-4 p-0">
+          {site.offices.map((o) => (
+            <li class={row}>
+              <svg viewBox="0 0 24 24" class={icon} aria-hidden="true" {...stroke}>
+                <path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+              <a href={mapLink(o)} class={link} {...newTab}>
+                <strong>{o.name}</strong><br />
+                {o.street}<br />
+                {o.city}
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="m-0 text-text-muted">In-person testing appointments take place at our offices, both inside the BizHaus Coworking and Private Office Space.</p>
+      </section>
     </div>
-  </header>
-
-  <div class="mx-auto flex max-w-page flex-col gap-14 px-gutter py-section">
-    <section aria-labelledby="online-inquiry" class="flex flex-col gap-6">
-      <h2 id="online-inquiry" class="m-0 scroll-mt-6 text-h2">Two easy ways to schedule your consultation</h2>
-      <div id="calendar" class="flex flex-col gap-3">
-        <h3 class="m-0 text-2xl">Option 1: Book online</h3>
-        <p class="m-0">Select a convenient time for your free 15-minute consultation with Dr. Trampush.</p>
-        <iframe src={site.bookingUrl} title="Book a consultation with Dr. Trampush (Motion)" class="h-[600px] w-full rounded-card border border-border bg-surface" loading="lazy"></iframe>
-      </div>
-      <div class="flex flex-col gap-3 rounded-card bg-surface p-6">
-        <h3 class="m-0 text-2xl">Option 2: Quick inquiry form</h3>
-        <p class="m-0">Prefer we contact you? Complete this brief form and we will reply with available consultation times.</p>
-        <a href={site.inquiryFormUrl} class="font-bold">Complete the inquiry form</a>
-      </div>
-    </section>
-
-    <section aria-labelledby="offices" class="flex flex-col gap-6">
-      <h2 id="offices" class="m-0 text-h2">Contact information and offices</h2>
-      <p class="m-0">
-        <strong>Phone:</strong> <a href={site.phoneHref}>{site.phone}</a><br />
-        <strong>Email:</strong> <a href={site.emailHref}>{site.email}</a>
-      </p>
-      <p class="m-0 max-w-reading">We have two office locations, in Marina del Rey and El Segundo, for in-person testing appointments. Both are inside the BizHaus Coworking and Private Office Space.</p>
-      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,22rem),1fr))] gap-6">
-        {site.offices.map((o) => (
-          <div class="flex flex-col gap-3">
-            <p class="m-0"><strong>BrainWorkup {o.name}</strong><br />{o.street}<br />{o.city}</p>
-            <iframe src={o.mapEmbed} title={`Map of the ${o.name} office`} class="h-[22rem] w-full rounded-card border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-        ))}
-      </div>
-    </section>
   </div>
 </Base>

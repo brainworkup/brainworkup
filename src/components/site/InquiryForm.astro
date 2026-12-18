@@ -1,0 +1,138 @@
+---
+// Contact page inquiry form. It looks like part of the site, but the answers go to
+// the practice's Google Form (site.inquiryForm), so they keep landing in the same
+// response sheet. With JavaScript the answers are sent in place and the form swaps
+// for a thank-you; without it the browser posts normally and Google shows its own page.
+// Spec: specs/components/inquiry-form.md
+import { site } from "@/config/site";
+const { action, fields } = site.inquiryForm;
+// Text controls: outlined field with its label above.
+const field = "w-full rounded-tile border border-field-border bg-bg px-4 py-3 text-base text-text";
+const short = [
+  { key: "firstName", label: "First name", type: "text", autocomplete: "given-name", required: true },
+  { key: "lastName", label: "Last name", type: "text", autocomplete: "family-name", required: true },
+  { key: "email", label: "Email", type: "email", autocomplete: "email", required: true },
+  { key: "phone", label: "Phone (optional)", type: "tel", autocomplete: "tel", required: false },
+] as const;
+---
+<div data-inquiry class="rounded-card border border-border bg-surface p-6 sm:p-8">
+  <form method="post" action={action} aria-labelledby="inquiry-title" class="flex flex-col gap-5">
+    <h2 id="inquiry-title" class="sr-only">Send a message</h2>
+    <p class="m-0 text-text-muted"><span class="font-bold text-accent" aria-hidden="true">*</span><span class="sr-only">Asterisk means</span> Required</p>
+    <div class="grid gap-5 sm:grid-cols-2">
+      {short.map((f) => (
+        <div class="flex flex-col gap-2">
+          <label for={`inquiry-${f.autocomplete}`} class="font-semibold">
+            {f.label}{f.required && <span class="text-accent" aria-hidden="true">&nbsp;*</span>}
+          </label>
+          <input
+            id={`inquiry-${f.autocomplete}`}
+            name={fields[f.key]}
+            type={f.type}
+            autocomplete={f.autocomplete}
+            required={f.required || undefined}
+            class={field}
+          />
+        </div>
+      ))}
+    </div>
+    <div class="flex flex-col gap-2">
+      <label for="inquiry-message" class="font-semibold">
+        What else would you like us to know?<span class="text-accent" aria-hidden="true">&nbsp;*</span>
+      </label>
+      <textarea id="inquiry-message" name={fields.message} rows="4" required class={`${field} resize-y`}></textarea>
+    </div>
+    <!-- Google's own form sends these two with every response. -->
+    <input type="hidden" name="fvv" value="1" />
+    <input type="hidden" name="pageHistory" value="0" />
+    <button type="submit" class="min-h-12 self-start rounded-pill bg-accent px-7 font-bold text-on-accent hover:bg-accent-hover disabled:opacity-60">
+      Send message
+    </button>
+  </form>
+
+  <div data-inquiry-done hidden tabindex="-1" class="flex flex-col gap-3">
+    <h2 class="m-0 text-2xl">Thank you. Your message is on its way.</h2>
+    <p class="m-0">
+      We will reply to the email address you gave us. If you have not heard from us within two business days, please email{" "}
+      <a href={site.emailHref}>{site.email}</a> or call <a href={site.phoneHref}>{site.phone}</a>.
+    </p>
+  </div>
+
+  <div data-inquiry-failed hidden tabindex="-1" class="flex flex-col gap-3">
+    <h2 class="m-0 text-2xl">That may not have gone through</h2>
+    <p class="m-0">
+      We could not confirm it was sent, so your message is still here. Try again, or email{" "}
+      <a href={site.emailHref}>{site.email}</a>, call <a href={site.phoneHref}>{site.phone}</a> or{" "}
+      <a href={site.inquiryFormUrl} target="_blank" rel="noopener noreferrer">use the form on its own page</a>.
+    </p>
+    <button type="button" data-inquiry-retry class="self-start rounded-pill border-2 border-text px-5 py-2 font-bold text-text">
+      Back to the form
+    </button>
+  </div>
+</div>
+
+<style>
+  /* Browsers paint autofilled fields with their own pale ground; keep the theme's. */
+  input:-webkit-autofill {
+    -webkit-text-fill-color: var(--color-text);
+    -webkit-box-shadow: 0 0 0 100px var(--color-bg) inset;
+  }
+</style>
+
+<script>
+  // Send the answers without leaving the page, then swap the form for a thank-you.
+  // Google's reply is opaque (it sends no CORS headers), so "sent" means the request
+  // was answered, not blocked: a network failure, or 15 seconds of silence, rejects
+  // the fetch and brings up the retry message with everything typed still in place.
+  const root = document.querySelector<HTMLElement>("[data-inquiry]");
+  const form = root?.querySelector("form");
+  if (root && form) {
+    const button = form.querySelector("button");
+    const controls = () => [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input, textarea")];
+    const show = (name: "done" | "failed") => {
+      form.hidden = true;
+      const panel = root.querySelector<HTMLElement>(`[data-inquiry-${name}]`);
+      if (panel) {
+        panel.hidden = false;
+        panel.focus();
+      }
+    };
+    form.addEventListener("submit", async (event) => {
+      // Fires only once the browser's own required-field check has passed.
+      event.preventDefault();
+      // Google turns away an answer that is nothing but spaces, which the browser lets through.
+      const blank = controls().find((el) => el.required && !el.value.trim());
+      if (blank) {
+        blank.setCustomValidity("Please fill out this field.");
+        blank.reportValidity();
+        blank.addEventListener("input", () => blank.setCustomValidity(""), { once: true });
+        return;
+      }
+      const stop = new AbortController();
+      const timer = setTimeout(() => stop.abort(), 15000);
+      button?.setAttribute("disabled", "");
+      if (button) button.textContent = "Sending…";
+      try {
+        await fetch(form.action, {
+          method: form.method,
+          mode: "no-cors",
+          body: new URLSearchParams(controls().map((el) => [el.name, el.value])),
+          signal: stop.signal,
+        });
+        show("done");
+      } catch {
+        show("failed");
+      } finally {
+        clearTimeout(timer);
+        button?.removeAttribute("disabled");
+        if (button) button.textContent = "Send message";
+      }
+    });
+    root.querySelector("[data-inquiry-retry]")?.addEventListener("click", () => {
+      const panel = root.querySelector<HTMLElement>("[data-inquiry-failed]");
+      if (panel) panel.hidden = true;
+      form.hidden = false;
+      button?.focus();
+    });
+  }
+</script>
