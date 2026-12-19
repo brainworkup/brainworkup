@@ -34,5 +34,8 @@
       "ai-ready-templates": true
     },
     "gitdoc.enabled": true,
+    "workbench.colorCustomizations": {
+      "statusBar.border": "#4267d7"
+    },
   },
 }
