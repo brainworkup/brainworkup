@@ -33,5 +33,6 @@
       "**/*.code-search": true,
       "ai-ready-templates": true
     },
+    "gitdoc.enabled": true,
   },
 }
