@@ -1,17 +1,78 @@
 ---
 // Spec: specs/components/hero.md
 import { site } from "@/config/site";
+import Button from "@/components/ui/Button.astro";
 import SunsetArt from "./SunsetArt.astro";
+
+const stroke = {
+  fill: "none",
+  stroke: "currentColor",
+  "stroke-width": 1.75,
+  "stroke-linecap": "round",
+  "stroke-linejoin": "round",
+} as const;
 ---
-<section class="flex flex-wrap items-center gap-10 bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
-  <div class="flex max-w-[37.5rem] min-w-0 flex-[1_1_26rem] flex-col gap-5">
-    <p class="m-0 font-bold text-eyebrow">{site.serviceArea}, {site.ages}</p>
-    <h1 class="m-0 text-display tracking-tight">Careful evaluations. Clear answers.</h1>
-    <p class="m-0 max-w-[34em] text-lede text-text-muted">
-      Led by Dr. Joey Trampush, <strong>brainworkup,</strong> combines comprehensive testing with clear, actionable recommendations for children, adolescents, and adults.
-    </p>
-  </div>
-  <div class="mx-auto max-w-[38.75rem] min-w-0 flex-[1_1_25rem]">
-    <SunsetArt />
+<section class="bg-linear-to-b from-bg to-surface-warm px-gutter py-section">
+  <div class="mx-auto flex max-w-page flex-col gap-10 lg:gap-12">
+    <div class="grid items-end gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-12">
+      <div class="flex flex-col gap-4">
+        <p class="m-0 inline-flex items-center gap-2 font-heading text-xs font-semibold tracking-widest uppercase text-eyebrow">
+          <svg viewBox="0 0 24 24" class="size-4 shrink-0" aria-hidden="true" {...stroke}>
+            <path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z" />
+            <circle cx="12" cy="10" r="2.5" />
+          </svg>
+          Southern California Neuropsychology
+        </p>
+        <h1 class="m-0 text-display tracking-tight text-text">
+          A clearer understanding starts <span class="text-link">here.</span>
+        </h1>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <p class="m-0 text-lede text-text-muted">
+          Expert neuropsychological evaluations for ADHD, autism, learning differences, and cognitive concerns — with practical answers for the road ahead.
+        </p>
+        <div class="flex flex-wrap items-center gap-5">
+          <Button href="/contact/">Schedule a consultation</Button>
+          <a
+            href="/services/"
+            class="inline-flex min-h-11 items-center gap-2 font-heading text-base font-semibold text-text no-underline transition-colors hover:text-link"
+          >
+            Explore our services
+            <svg viewBox="0 0 24 24" class="size-4 shrink-0" aria-hidden="true" {...stroke}>
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid overflow-hidden rounded-card border border-border bg-surface lg:grid-cols-2">
+      <div class="flex flex-col justify-center gap-5 p-8 sm:p-10 lg:p-12">
+        <p class="m-0 font-heading text-xs font-semibold tracking-widest uppercase text-eyebrow">
+          The whole picture matters
+        </p>
+        <h2 class="m-0 text-h2 text-text">
+          Understanding how you think is the first step forward.
+        </h2>
+        <p class="m-0 max-w-[34em] text-base leading-relaxed text-text-muted">
+          Led by Dr. Joey Trampush, <strong>brainworkup</strong> combines comprehensive testing with clear, actionable recommendations for children, adolescents, and adults ({site.ages}).
+        </p>
+        <a
+          href="/joey-trampush/"
+          class="inline-flex items-center gap-2 self-start font-heading text-base font-semibold text-link no-underline hover:text-link-hover hover:underline"
+        >
+          Meet Dr. Trampush
+          <svg viewBox="0 0 24 24" class="size-4 shrink-0" aria-hidden="true" {...stroke}>
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+      <div class="flex items-center justify-center bg-surface-warm p-6 sm:p-8 lg:p-10">
+        <div class="w-full max-w-[32rem]">
+          <SunsetArt />
+        </div>
+      </div>
+    </div>
   </div>
 </section>

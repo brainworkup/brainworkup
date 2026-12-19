@@ -158,7 +158,7 @@ a developer.
 
 ## Current interests
 
-I started learning with about *language Learning models* or *LLMs* during the
+I started learning with about _language Learning models_ or _LLMs_ during the
 pandemic. Like everyone, I was spending a lot time isolated. Coding has
 something I've alwasys loved doing but have never been very good at it. But
 because of the circumstances, i had extra time to learn to code in more depth
