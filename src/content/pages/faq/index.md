@@ -119,45 +119,76 @@ disorders and more.
 
 ## Evaluation Process
 
-<ol <ol class="my-8 max-w-reading list-none p-0">
-  <li aria-current="step" class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
-    <div class="relative flex shrink-0 flex-col items-center">
-      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-accent bg-accent font-heading text-xs font-semibold tracking-wide text-on-accent">01</span>
-      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
-    </div>
-    <div class="min-w-0 flex-1 pt-1">
-      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 1 · 15 minutes</p>
-      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Free consultation</h3>
-      <p class="m-0 text-base leading-relaxed text-text">Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.</p>
-    </div>
-  </li>
+<figure class="my-8 flex flex-col gap-6" aria-label="Neuropsychological evaluation timeline">
+  <ol class="m-0 list-none p-0 pl-0">
+    <li class="group relative mt-0 flex gap-4 pb-6 sm:gap-5">
+      <div class="relative flex shrink-0 flex-col items-center">
+        <span aria-hidden="true" class="relative z-10 inline-flex size-11 items-center justify-center rounded-pill bg-accent font-heading text-sm font-bold tracking-wide text-on-accent">01</span>
+        <span aria-hidden="true" class="mt-2 w-0.5 flex-1 bg-border"></span>
+      </div>
+      <div class="flex min-w-0 flex-1 flex-col gap-3 rounded-card border border-border bg-surface p-5 sm:p-6">
+        <div class="flex flex-col gap-2">
+          <p class="m-0 font-heading text-xs font-semibold tracking-wider uppercase text-text-muted">Visit 01 · NSE</p>
+          <h3 class="m-0 mt-0 font-heading text-xl font-semibold leading-snug text-text">Neurobehavioral Status Exam</h3>
+          <p class="m-0 inline-flex self-start rounded-pill bg-card-child px-3 py-1 text-xs font-semibold text-card-child-ink">Zoom · ~1 hour · Tue–Fri (mornings or evenings)</p>
+        </div>
+        <p class="m-0 text-base leading-relaxed text-text">We meet on Zoom to review developmental, medical, academic, and behavioral history alongside parent, teacher, or self/observer rating scales.</p>
+        <ul class="m-0 flex list-disc flex-col gap-1 border-t border-border pt-3 pl-5 text-sm leading-relaxed text-text-muted">
+          <li class="mt-0">Parents meet with Dr. Trampush (or the adult client directly)</li>
+          <li class="mt-0">Review of prior records, teacher ratings, and questionnaires</li>
+          <li class="mt-0">Clarifies the referral question and tailors the testing battery</li>
+        </ul>
+      </div>
+    </li>
 
-  <li class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
-    <div class="relative flex shrink-0 flex-col items-center">
-      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-border bg-surface font-heading text-xs font-semibold tracking-wide text-text">02</span>
-      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
-    </div>
-    <div class="min-w-0 flex-1 pt-1">
-      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 2 · 4 to 8 hours</p>
-      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Assessment</h3>
-      <p class="m-0 text-base leading-relaxed text-text">Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions).</p>
-    </div>
-  </li>
+    <li class="group relative mt-0 flex gap-4 pb-6 sm:gap-5">
+      <div class="relative flex shrink-0 flex-col items-center">
+        <span aria-hidden="true" class="relative z-10 inline-flex size-11 items-center justify-center rounded-pill bg-accent font-heading text-sm font-bold tracking-wide text-on-accent">02</span>
+        <span aria-hidden="true" class="mt-2 w-0.5 flex-1 bg-border"></span>
+      </div>
+      <div class="flex min-w-0 flex-1 flex-col gap-3 rounded-card border border-border bg-surface p-5 sm:p-6">
+        <div class="flex flex-col gap-2">
+          <p class="m-0 font-heading text-xs font-semibold tracking-wider uppercase text-text-muted">Visit 02 · Testing</p>
+          <h3 class="m-0 mt-0 font-heading text-xl font-semibold leading-snug text-text">Neuropsychological Testing</h3>
+          <p class="m-0 inline-flex self-start rounded-pill bg-card-adult px-3 py-1 text-xs font-semibold text-card-adult-ink">In person · Sat/Sun · 2–4 hours per visit</p>
+        </div>
+        <p class="m-0 text-base leading-relaxed text-text">Comprehensive, individualized cognitive, academic, executive function, memory, and social-emotional testing at our Marina del Rey or El Segundo office.</p>
+        <ul class="m-0 flex list-disc flex-col gap-1 border-t border-border pt-3 pl-5 text-sm leading-relaxed text-text-muted">
+          <li class="mt-0">Children and teens: typically 2–3 visits</li>
+          <li class="mt-0">Adults: typically 1–2 visits</li>
+          <li class="mt-0">Classroom observations are arranged on a case-by-case basis*</li>
+        </ul>
+      </div>
+    </li>
 
-  <li class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
-    <div class="relative flex shrink-0 flex-col items-center">
-      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-border bg-surface font-heading text-xs font-semibold tracking-wide text-text">03</span>
-      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
-    </div>
-    <div class="min-w-0 flex-1 pt-1">
-      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 3 · Feedback and report</p>
-      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Results and action plan</h3>
-      <p class="m-0 text-base leading-relaxed text-text">Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.</p>
-    </div>
-  </li>
-</ol>
+    <li class="group relative mt-0 flex gap-4 pb-0 sm:gap-5">
+      <div class="relative flex shrink-0 flex-col items-center">
+        <span aria-hidden="true" class="relative z-10 inline-flex size-11 items-center justify-center rounded-pill bg-accent font-heading text-sm font-bold tracking-wide text-on-accent">03</span>
+      </div>
+      <div class="flex min-w-0 flex-1 flex-col gap-3 rounded-card border border-border bg-surface p-5 sm:p-6">
+        <div class="flex flex-col gap-2">
+          <p class="m-0 font-heading text-xs font-semibold tracking-wider uppercase text-text-muted">Visit 03 · SIRF</p>
+          <h3 class="m-0 mt-0 font-heading text-xl font-semibold leading-snug text-text">Summary, Impressions, Report &amp; Feedback</h3>
+          <p class="m-0 inline-flex self-start rounded-pill bg-card-legal px-3 py-1 text-xs font-semibold text-card-legal-ink">Zoom or in person · ~1 hour</p>
+        </div>
+        <p class="m-0 text-base leading-relaxed text-text">After scoring and data integration, we walk through visual profiles of your results, diagnostic impressions, practical recommendations, and your written report.</p>
+        <ul class="m-0 flex list-disc flex-col gap-1 border-t border-border pt-3 pl-5 text-sm leading-relaxed text-text-muted">
+          <li class="mt-0">Summary of cognitive strengths and areas of challenge</li>
+          <li class="mt-0">Clinical impressions and diagnosis, if applicable</li>
+          <li class="mt-0">Actionable feedback for home, school, or work plus the full report</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
 
-</ol>
+  <div class="flex flex-col gap-2.5 rounded-card border border-border bg-surface-warm p-5 sm:p-6">
+    <span class="inline-flex self-start rounded-pill bg-surface px-3 py-1 font-heading text-xs font-semibold tracking-wide uppercase text-text">Post-report follow-up</span>
+    <p class="m-0 font-heading text-lg font-semibold text-text">Complimentary 1-hour follow-up session</p>
+    <p class="m-0 text-base leading-relaxed text-text-muted">After you have had time to review the written report, one complimentary 1-hour follow-up session may be scheduled to answer questions, clarify recommendations, or discuss next steps. Additional consultations, IEP meetings, or ongoing school and provider coordination are billed at the standard hourly rate.</p>
+  </div>
+
+  <figcaption class="m-0 text-sm text-text-muted">* Classroom observations are optional and arranged on a case-by-case basis when helpful for understanding how a student functions with teachers and peers.</figcaption>
+</figure>
 
 <aside class="callout note">
 

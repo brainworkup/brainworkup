@@ -2,7 +2,6 @@
 // Services, rebuilt from the "Services" mockup; fees live only on the FAQ.
 import Base from "@/layouts/Base.astro";
 import BandCard from "@/components/ui/BandCard.astro";
-import EvaluationTimeline from "@/components/ui/EvaluationTimeline.astro";
 import AudienceCard from "@/components/home/AudienceCard.astro";
 import AudienceSection from "@/components/services/AudienceSection.astro";
 import { site } from "@/config/site";
@@ -71,19 +70,6 @@ const legal = [
       </dl>
     </div>
   </header>
-
-  <section id="process" aria-labelledby="process-h" class="scroll-mt-6 border-b border-border bg-bg px-gutter py-section">
-    <div class="mx-auto flex max-w-page flex-col gap-8">
-      <div class="flex max-w-reading flex-col gap-3">
-        <p class="m-0 font-bold text-eyebrow">Evaluation process</p>
-        <h2 id="process-h" class="m-0 text-h2">What to expect across three visits</h2>
-        <p class="m-0 text-lede text-text-muted">
-          Most evaluations move through three structured stages from initial history to written report and feedback.
-        </p>
-      </div>
-      <EvaluationTimeline />
-    </div>
-  </section>
 
   <AudienceSection
     id="children"
