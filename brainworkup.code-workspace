@@ -1,8 +1,9 @@
 {
   "folders": [
     {
-      "path": ".",
-    },
+      "name": "✨  root",
+      "path": "."
+    }
   ],
   "settings": {
     "deno.logFile": false,
