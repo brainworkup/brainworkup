@@ -1,6 +1,6 @@
 // Single source for practice facts. Change a phone number or link here, nowhere else.
 export const site = {
-  name: "BrainWorkup Neuropsychology",
+  name: "brainworkup",
   legalName: "BrainWorkup Neuropsychology, LLC",
   url: "https://brainworkup.org",
   description:
