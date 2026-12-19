@@ -11,8 +11,27 @@
     "workbench.iconTheme": "Monokai Pro Icons",
     "editor.inlineSuggest.edits.allowCodeShifting": "never",
     "editor.inlineSuggest.enabled": false,
-    "workbench.colorCustomizations": {
-      "statusBar.border": "#4267d7"
+    "files.exclude": {
+      "**/.git": true,
+      "**/.svn": true,
+      "**/.hg": true,
+      "**/.jj": true,
+      "**/.DS_Store": true,
+      "**/Thumbs.db": true,
+      "**/.cache": true,
+      "**/.next": true,
+      "**/CVS": true,
+      "**/dist": false,
+      ".history": true,
+      ".quarto": true,
+      ".vscode": true,
+      "ai-ready-templates": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/bower_components": true,
+      "**/*.code-search": true,
+      "ai-ready-templates": true
     },
   },
 }

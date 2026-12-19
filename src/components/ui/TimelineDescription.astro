@@ -7,7 +7,10 @@ const { class: className = "" } = Astro.props;
 ---
 
 <p
-  class:list={["m-0 max-w-prose text-base leading-relaxed text-body", className]}
+  class:list={[
+    "m-0 max-w-reading text-base leading-relaxed text-text",
+    className,
+  ]}
 >
   <slot />
 </p>

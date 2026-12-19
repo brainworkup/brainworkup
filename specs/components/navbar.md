@@ -10,11 +10,11 @@
    `focus-on-band`.
 2. **Header** on `bg` with a `border` rule: wordmark (`Wordmark.astro`, the
    placeholder striped sunset, plus "brainworkup / Neuropsychology"), then the
-   four main links from `nav` in `site.ts` as peach `Button` pills with a
-   light green shadow, all
-   160 x 44px and the same colour (the current page reverses its ground and
-   shadow colours and sets `aria-current="page"`), then the theme
-   toggle. No separate call-to-action button.
+   three main links (`Dr. Trampush`, `Services`, `FAQ`) from `nav` in `site.ts`
+   as clean normal-font text links (subtle `surface` pill + `link` colour on
+   hover and when active with `aria-current="page"`), the borderless theme
+   toggle, a vertical `border` divider on wider screens, and a prominent bubbly
+   accent `Button` pill for `Contact`.
 
 The nav
 wraps with flexbox instead of collapsing behind a menu button: five items fit

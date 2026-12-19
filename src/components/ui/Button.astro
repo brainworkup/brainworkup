@@ -1,6 +1,5 @@
 ---
-// Pill link-button: peach, bold ink label, light green offset shadow. Used for the four main
-// navbar links; same size and colour, the current page swaps the two colours.
+// Prominent pill CTA link-button (used for Contact in the navbar).
 // Spec: specs/components/button.md
 interface Props {
   href: string;
@@ -13,10 +12,8 @@ const { href, current = false, class: extra } = Astro.props;
   href={href}
   aria-current={current ? "page" : undefined}
   class:list={[
-    "inline-flex min-h-11 items-center justify-center rounded-pill px-5 py-2.5 font-bold text-on-nav no-underline transition-colors",
-    current
-      ? "bg-nav-shadow shadow-[0_6px_0_-2px_var(--color-nav)]"
-      : "bg-nav shadow-[0_6px_0_-2px_var(--color-nav-shadow)] hover:bg-nav-hover hover:text-on-nav",
+    "inline-flex min-h-12 items-center justify-center rounded-pill px-7 py-2.5 font-heading text-base font-semibold text-on-accent no-underline transition-colors hover:text-on-accent",
+    current ? "bg-accent-hover" : "bg-accent hover:bg-accent-hover",
     extra,
   ]}
 ><slot /></a>

@@ -48,10 +48,13 @@ const splitPair = (inner) => {
 const roles = Object.fromEntries(
   [
     ...readFileSync("src/styles/global.css", "utf8").matchAll(
-      /--color-([\w-]+):\s*light-dark\((.*)\);/g,
+      /--color-([\w-]+):\s*light-dark\(([\s\S]*?)\);/g,
     ),
   ].map((m) => {
-    const [light, dark] = splitPair(m[2]);
+    // Prettier wraps long light-dark() values across lines: collapse them first.
+    const [light, dark] = splitPair(
+      m[2].replace(/\s+/g, " ").replace(/\(\s+/g, "(").replace(/\s+\)/g, ")"),
+    );
     return [m[1], { light: resolve(light), dark: resolve(dark) }];
   }),
 );

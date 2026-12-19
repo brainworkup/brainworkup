@@ -1,9 +1,8 @@
 ---
 title: Frequently Asked Questions
-titleMeta: Neuropsychological Evaluation FAQ | BrainWorkup Los Angeles
+titleMeta: Neuropsychological Evaluation FAQ | brainworkup
 subtitle: Common questions about our neuropsychological evaluation services
 description: Answers to common questions about neuropsychological evaluations, ADHD testing, dyslexia assessments, and what to expect at BrainWorkup Neuropsychology in Los Angeles.
-image: ./logo-transparent-384.webp
 imageAlt: BrainWorkup Neuropsychology — frequently asked questions about neuropsychological evaluations.
 jsonLd:
   "@context": https://schema.org
@@ -120,19 +119,44 @@ disorders and more.
 
 ## Evaluation Process
 
-<ol class="grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-4 p-0">
-  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
-    <h3 class="m-0 text-xl">1. Free consultation</h3>
-    <p class="m-0">Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.</p>
+<ol <ol class="my-8 max-w-reading list-none p-0">
+  <li aria-current="step" class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
+    <div class="relative flex shrink-0 flex-col items-center">
+      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-accent bg-accent font-heading text-xs font-semibold tracking-wide text-on-accent">01</span>
+      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
+    </div>
+    <div class="min-w-0 flex-1 pt-1">
+      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 1 · 15 minutes</p>
+      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Free consultation</h3>
+      <p class="m-0 text-base leading-relaxed text-text">Schedule a 15-minute Zoom call with Dr. Trampush to discuss your concerns and determine if our services meet your needs.</p>
+    </div>
   </li>
-  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
-    <h3 class="m-0 text-xl">2. Assessment</h3>
-    <p class="m-0">Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions).</p>
+
+  <li class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
+    <div class="relative flex shrink-0 flex-col items-center">
+      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-border bg-surface font-heading text-xs font-semibold tracking-wide text-text">02</span>
+      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
+    </div>
+    <div class="min-w-0 flex-1 pt-1">
+      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 2 · 4 to 8 hours</p>
+      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Assessment</h3>
+      <p class="m-0 text-base leading-relaxed text-text">Complete comprehensive testing tailored to your specific concerns (typically 4 to 8 hours across multiple sessions).</p>
+    </div>
   </li>
-  <li class="mt-0 flex flex-col gap-2 rounded-card bg-surface p-6">
-    <h3 class="m-0 text-xl">3. Results and action plan</h3>
-    <p class="m-0">Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.</p>
+
+  <li class="group relative mt-0 flex gap-5 pb-10 last:pb-0 sm:gap-6">
+    <div class="relative flex shrink-0 flex-col items-center">
+      <span aria-hidden="true" class="relative z-10 flex size-9 items-center justify-center rounded-full border-2 border-border bg-surface font-heading text-xs font-semibold tracking-wide text-text">03</span>
+      <span aria-hidden="true" class="w-px flex-1 bg-border group-last:hidden"></span>
+    </div>
+    <div class="min-w-0 flex-1 pt-1">
+      <p class="m-0 mb-1 text-xs font-medium tracking-wide uppercase text-text-muted">Step 3 · Feedback and report</p>
+      <h3 class="m-0 mb-1.5 font-heading text-lg font-semibold leading-snug text-text">Results and action plan</h3>
+      <p class="m-0 text-base leading-relaxed text-text">Receive detailed findings, diagnosis (if applicable), and actionable recommendations for home, school, or work.</p>
+    </div>
   </li>
+</ol>
+
 </ol>
 
 <aside class="callout note">

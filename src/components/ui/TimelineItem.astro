@@ -21,8 +21,8 @@ const hasStep = typeof step === "string" && step.length > 0;
           class:list={[
             "relative z-10 flex size-9 items-center justify-center rounded-full border-2 font-heading text-xs font-semibold tracking-wide transition-colors",
             active
-              ? "border-accent bg-accent text-accent-foreground"
-              : "border-border bg-surface text-heading",
+              ? "border-accent bg-accent text-on-accent"
+              : "border-border bg-surface text-text",
           ]}
         >
           {step}
@@ -33,7 +33,7 @@ const hasStep = typeof step === "string" && step.length > 0;
           class:list={[
             "relative z-10 mt-1.5 flex size-3.5 items-center justify-center rounded-full border-2 transition-colors",
             active
-              ? "border-accent/40 bg-accent ring-4 ring-surface"
+              ? "border-accent bg-accent ring-4 ring-bg"
               : "border-border bg-surface",
           ]}
         />

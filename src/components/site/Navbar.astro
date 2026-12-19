@@ -6,6 +6,8 @@ import Button from "@/components/ui/Button.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import SocialLinks from "./SocialLinks.astro";
 const path = Astro.url.pathname;
+const links = nav.filter((item) => item.href !== "/contact/");
+const contact = nav.find((item) => item.href === "/contact/");
 ---
 <div class="flex items-center bg-band px-gutter py-0.5 [&_:focus-visible]:outline-focus-on-band">
   <SocialLinks />
@@ -18,10 +20,32 @@ const path = Astro.url.pathname;
       <span class="text-sm text-text-muted">Neuropsychology</span>
     </span>
   </a>
-  <nav aria-label="Main" class="flex flex-wrap items-center gap-x-3 gap-y-3">
-    {nav.map((item) => (
-      <Button href={item.href} current={path.startsWith(item.href)} class="w-40">{item.label}</Button>
-    ))}
+  <nav aria-label="Main" class="flex flex-wrap items-center gap-x-1 gap-y-2 sm:gap-x-2">
+    {links.map((item) => {
+      const current = path.startsWith(item.href);
+      return (
+        <a
+          href={item.href}
+          aria-current={current ? "page" : undefined}
+          class:list={[
+            "inline-flex min-h-11 items-center rounded-pill px-4 py-2 text-base no-underline transition-colors",
+            current
+              ? "bg-surface font-semibold text-link"
+              : "font-medium text-text hover:bg-surface hover:text-link",
+          ]}
+        >
+          {item.label}
+        </a>
+      );
+    })}
     <ThemeToggle />
+    {contact && (
+      <>
+        <span class="mx-2 hidden h-6 w-px bg-border sm:inline-block" aria-hidden="true" />
+        <Button href={contact.href} current={path.startsWith(contact.href)}>
+          {contact.label}
+        </Button>
+      </>
+    )}
   </nav>
 </header>

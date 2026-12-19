@@ -1,0 +1,126 @@
+---
+// Three-visit evaluation process timeline figure + post-report follow-up policy.
+interface Props {
+  class?: string;
+}
+
+const { class: className = "" } = Astro.props;
+
+const visits = [
+  {
+    number: "01",
+    short: "NSE",
+    title: "Neurobehavioral Status Exam",
+    schedule: "Zoom · ~1 hour · Tue–Fri (mornings or evenings)",
+    pillTone: "bg-card-child text-card-child-ink",
+    summary:
+      "We meet on Zoom to review developmental, medical, academic, and behavioral history alongside parent, teacher, or self/observer rating scales.",
+    details: [
+      "Parents meet with Dr. Trampush (or the adult client directly)",
+      "Review of prior records, teacher ratings, and questionnaires",
+      "Clarifies the referral question and tailors the testing battery",
+    ],
+  },
+  {
+    number: "02",
+    short: "Testing",
+    title: "Neuropsychological Testing",
+    schedule: "In person · Sat/Sun · 2–4 hours per visit",
+    pillTone: "bg-card-adult text-card-adult-ink",
+    summary:
+      "Comprehensive, individualized cognitive, academic, executive function, memory, and social-emotional testing at our Marina del Rey or El Segundo office.",
+    details: [
+      "Children and teens: typically 2–3 visits",
+      "Adults: typically 1–2 visits",
+      "Classroom observations are arranged on a case-by-case basis*",
+    ],
+  },
+  {
+    number: "03",
+    short: "SIRF",
+    title: "Summary, Impressions, Report & Feedback",
+    schedule: "Zoom or in person · ~1 hour",
+    pillTone: "bg-card-legal text-card-legal-ink",
+    summary:
+      "After scoring and data integration, we walk through visual profiles of your results, diagnostic impressions, practical recommendations, and your written report.",
+    details: [
+      "Summary of cognitive strengths and areas of challenge",
+      "Clinical impressions and diagnosis, if applicable",
+      "Actionable feedback for home, school, or work plus the full report",
+    ],
+  },
+] as const;
+---
+
+<figure class:list={["m-0 flex flex-col gap-6", className]} aria-label="Neuropsychological evaluation timeline">
+  <div class="relative">
+    <!-- Continuous horizontal rail connecting the 3 visit markers on desktop -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute top-6 right-12 left-12 hidden h-0.5 bg-border lg:block"
+    ></div>
+
+    <ol class="m-0 grid list-none grid-cols-1 gap-6 p-0 lg:grid-cols-3">
+      {visits.map((visit) => (
+        <li class="relative flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span
+              class="relative z-10 inline-flex size-12 shrink-0 items-center justify-center rounded-pill bg-accent font-heading text-base font-bold tracking-wide text-on-accent"
+              aria-hidden="true"
+            >
+              {visit.number}
+            </span>
+            <span class="font-heading text-xs font-semibold tracking-wider uppercase text-text-muted">
+              Visit {visit.number} · {visit.short}
+            </span>
+          </div>
+
+          <div class="flex flex-1 flex-col gap-4 rounded-card border border-border bg-surface p-6">
+            <div class="flex flex-col gap-2">
+              <h3 class="m-0 font-heading text-xl font-semibold leading-snug text-text">
+                {visit.title}
+              </h3>
+              <p
+                class:list={[
+                  "m-0 inline-flex self-start rounded-pill px-3 py-1 text-xs font-semibold",
+                  visit.pillTone,
+                ]}
+              >
+                {visit.schedule}
+              </p>
+            </div>
+
+            <p class="m-0 text-base leading-relaxed text-text">
+              {visit.summary}
+            </p>
+
+            <ul class="m-0 mt-auto flex list-disc flex-col gap-1.5 border-t border-border pt-4 pl-5 text-sm leading-relaxed text-text-muted">
+              {visit.details.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+
+  <!-- Post-report follow-up boundary -->
+  <div class="flex flex-col gap-3 rounded-card border border-border bg-surface-warm p-6 sm:flex-row sm:items-start sm:gap-5">
+    <span class="inline-flex shrink-0 self-start rounded-pill bg-surface px-3.5 py-1.5 font-heading text-xs font-semibold tracking-wide uppercase text-text">
+      Post-report follow-up
+    </span>
+    <div class="flex flex-col gap-1.5">
+      <p class="m-0 font-heading text-lg font-semibold text-text">
+        Complimentary 1-hour follow-up session
+      </p>
+      <p class="m-0 max-w-reading text-base leading-relaxed text-text-muted">
+        After you have had time to review the written report, one complimentary 1-hour follow-up session may be scheduled to answer questions, clarify recommendations, or discuss next steps. Additional consultations, IEP meetings, or ongoing school and provider coordination are billed at the standard hourly rate.
+      </p>
+    </div>
+  </div>
+
+  <figcaption class="m-0 text-sm text-text-muted">
+    * Classroom observations are optional and arranged on a case-by-case basis when helpful for understanding how a student functions with teachers and peers.
+  </figcaption>
+</figure>
