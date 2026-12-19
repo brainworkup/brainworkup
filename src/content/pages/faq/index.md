@@ -211,11 +211,11 @@ quick questions:
   begins? If pre-authorization is needed for the evaluation itself, I can help
   complete the paperwork after our initial visit.
 
-## Telemedicine and In-Person Testing
+<!-- ## Telemedicine and In-Person Testing
 
 I keep the schedule as practical as possible for busy families and working
 adults. The initial Neurobehavioral Status Exam is held on Zoom during the week
 (Tuesday through Friday, mornings or evenings), in-person testing takes place on
 weekends at our Marina del Rey or El Segundo office, and the feedback session
 can be held on Zoom or in person. Occasionally, in-person testing can be
-arranged at your home for an additional fee — just ask during your consultation.
+arranged at your home for an additional fee — just ask during your consultation. -->
