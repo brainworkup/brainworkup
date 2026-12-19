@@ -4,10 +4,10 @@ Read the relevant spec before changing UI. Palette: Malibu by Michael Andreuzza
 (Sunrise = light, Sunset = dark). Structure copied from the Luria specs; sizes
 are the site's own (17px base).
 
-  | Path          | Contents                                                                           |
-  | ------------- | ---------------------------------------------------------------------------------- |
-  | `color.md`    | Every colour role, both themes, with measured contrast                             |
-  | `components/` | One spec per component: button, hero, audience card, navbar, footer, inquiry form  |
+| Path          | Contents                                                                          |
+| ------------- | --------------------------------------------------------------------------------- |
+| `color.md`    | Every colour role, both themes, with measured contrast                            |
+| `components/` | One spec per component: button, hero, audience card, navbar, footer, inquiry form |
 
 ## Token layers
 

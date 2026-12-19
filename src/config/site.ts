@@ -15,7 +15,8 @@ export const site = {
   // landing in the same response sheet. Names are the form's entry ids: in the form
   // editor, a question's menu > Pre-filled link shows them.
   inquiryForm: {
-    action: "https://docs.google.com/forms/d/e/1FAIpQLSduQNZuSL27eeF8etEeKnLYg0WgFWN-5BaAwapsS4paUzcuZg/formResponse",
+    action:
+      "https://docs.google.com/forms/d/e/1FAIpQLSduQNZuSL27eeF8etEeKnLYg0WgFWN-5BaAwapsS4paUzcuZg/formResponse",
     fields: {
       firstName: "entry.2005620554",
       lastName: "entry.1803977352",
