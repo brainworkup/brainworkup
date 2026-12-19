@@ -55,149 +55,126 @@ jsonLd:
 
 ## Welcome
 
-I am the founder of and chief neuropsychologist at **brainworkup**, and an
-Assistant Professor of Psychiatry and the Behavioral Sciences at the [Keck
-School of Medicine of USC's Department of Psychiatry and the Behavioral
-Sciences](https://keck.usc.edu/psychiatry/). My primary goal is to provide
-diagnostic clarity for children and adults, helping them gain a deeper
-understanding of themselves and their potential.
+I am the Founder and Chief Neuropsychologist at BrainWorkup, and an Assistant
+Professor of Psychiatry and the Behavioral Sciences in the Department of
+Psychiatry and the Behavioral Sciences at the Keck School of Medicine of USC.
 
-My two-decade career spans research and clinical practice, focusing on
-neuropsychology, psychiatric genetics, and data science. As a clinical pediatric
-neuropsychologist, I've spent over a decade diagnosing cognitive and emotional
-difficulties in children and young adults, while my research investigates the
-genetic underpinnings of behavior and mental health.
+My goal is simple: give families diagnostic clarity. Children and adults deserve
+to understand how their brains work and what their potential really looks like,
+without waiting months or paying thousands out of pocket.
 
-My work is published in a lot of really good scientific journals like Pediatris,
-Molecular Psychiatry, Nature Communications, and Nature Genetics. I'm a member
-of the American Psychological Association, the International Neuropsychological
-Society, and the Society for Biological Psychiatry, and a licensed psychologist
-in California and New York.
+My career has spanned two decades of research and clinical practice at the
+intersection of neuropsychology, psychiatric genetics, and data science. As a
+clinical pediatric neuropsychologist for over a decade, I diagnose cognitive and
+emotional difficulties in children and young adults. My research has focused on
+the genetic underpinnings of behavior and mental health.
 
-My first position in the field as a a research assistant at the UC Irvine Child
-Development Center. With no experience, I was thrown into the largest study ever
-done on preschoolers with ADHD.
+My work has been published in leading scientific journals including
+_Pediatrics_, _Molecular Psychiatry_, _Nature Communications,_ and _Nature
+Genetics_. I am a member of the American Psychological Association, the
+International Neuropsychological Society, and the Society for Biological
+Psychiatry, and I am licensed in California and New York.
 
-I can offer a unique glimpse into the intersection of neuropsychology and
-neuroscience, providing new and hopefully helpful insights into the complex
-interactions of the human mind.
+My first role in the field was as a research assistant at the UC Irvine Child
+Development Center. With no experience, I was brought into the largest preschool
+ADHD study ever conducted.
 
-## Education/Training
+I bring a unique perspective to the intersection of neuropsychology and
+neuroscience, with the aim of providing useful, honest insights into the complex
+reality of the human mind.
 
-- NIH/National Institute of Mental Health, Bethesda, MD (2012)
-  - **Postdoctoral Fellowship, Psychiatric Genetics**
+**Education / Training**
 
-- CUNY Graduate Center, New York, NY (2010)
-  - **Ph.D., Clinical Neuropsychology**
+- **NIH / National Institute of Mental Health, Bethesda, MD, 2012** —
+  Postdoctoral Fellowship, Psychiatric Genetics
+- **CUNY Graduate Center, New York, NY, 2010** — Ph.D., Clinical Neuropsychology
+- **Henry Ford Hospital, Detroit, MI, 2009** — Predoctoral Internship, APA
+  Accredited Pediatric Neuropsychology
+- **CUNY Graduate Center, New York, NY, 2008** — M.Phil., Clinical
+  Neuropsychology
+- **CUNY Queens College, Flushing, NY, 2007** — M.A.,
+  Neuroscience/Neuropsychology
+- **Bowling Green State University, Bowling Green, OH, 2000** — B.A.,
+  Psychology, Minor Sociology
 
-- Henry Ford Hospital, Detroit, MI (2009)
-  - **Predoctoral Internship (APA accredited), Pediatric Neuropsychology**
+**Research Interests**
 
-- CUNY Graduate Center, New York, NY (2008)
-  - **M.Phil., Clinical Neuropsychology**
+I work at the confluence of neuropsychology and genetics to understand how
+molecular variation influences behavior and risk for psychiatric illness. My
+work is built on open-source data science tools that let our team explore the
+interactions between genetics and neuropsychology in rigorous, reproducible
+ways.
 
-- CUNY Queens College, Flushing, NY (2007)
-  - **M.A., Neuroscience/Neuropsychology**
+- Molecular Genetics
+- Neuropsychology
+- Neurodevelopment
+- Data Science
 
-- Bowling Green State University, Bowling Green, OH (2000)
-  - **B.A., Psychology, Minor: Sociology**
-
-## Research Interests
-
-As a researcher, I operate at the confluence of neuropsychology and genetics,
-striving to comprehend how molecular genetics influence behavior and the risk
-for psychiatric illness. My approach is grounded in the utilization of
-open-source data science tools, allowing my colleagues and I to delve into the
-complex interactions between genetics and neuropsychology.
-
-- **Molecular Genetics:** Exploring the genetic underpinnings of behavior and
-  mental health.
-
-- **Neuropsychology:** Delving into the cognitive aspects of mental health
-  conditions.
-
-- **Neurodevelopment:** Understanding how the brain develops and changes from
-  childhood into adulthood.
-
-- **Data Science:** Utilizing data-driven approaches to enrich our understanding
-  of psychiatric conditions.
-
-- [Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
-
-- [CV](/joey-trampush/cv/)
+[Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
+\| [CV](/joey-trampush/cv/)
 
 ## Fun facts about me
 
-I've lived two very different lives; a young athelete who loved sports
-(especially football) but hated school; and a young adult into neuroscience,
-neuropsychology, taught himself molecular genetics while getting a PhD, and now
-a developer.
+I’ve lived two very different lives: the athlete who loved sports, especially
+football, and hated school; and the adult who fell in love with neuroscience,
+taught himself molecular genetics while getting a Ph.D., and became a builder.
 
-- I grew up in Huntington Beach
-- I lived in New York City for 10 years
-- I lived off 8 Mile Road in Detroit and off Park Avenue in NYC
-- I went to Catholic school as a kid, until I didn't ... and got expelled in
-  sixth grade (hmmm ... maybe that's why kids with disruptive behaviioral
-  disorders are my favorite patients ...)
-- Went to junior high with HOF TE Tony Gonzalez
-- I was team captain of the #1 ranked high school football team in the nation my
-  senior year at Mater Dei (You're in good company if you play for Mater Dei ...
-  think Matt Leinart, Bryce Young, Amon-Ra St. Brown, and endless others)
-- Tom Brady overthrew me at a UCLA football (I was wide open and would have
-  scored a TD ... thanks a lot Tom)
-- I have 4 degrees in psychology: bachelors, two master's, and PhD -- yet, I
-  failed Psych 101 my first year of college (an actual "F" ... I have a copy of
-  it still)
-- I turned down a job offer for a postdoc from Harvard University (my PhD
-  advisor Jeff said no grad students has ever done that)
-- Instead of Harvard, I accepted an offer from NIH to do a postdoc in studying
-  the molecular genetics of schizophrenia in Washington, DC
-- I was an Endowed Professor of Psychiatry at USC for several years, which is
-  considered the highest honor in academia (yes, the same kid who got expelled
-  from Catholic school and failed Psych 101)
+- Grew up in Huntington Beach
+- Lived in New York City for 10 years
+- Lived off 8 Mile Road in Detroit and off Park Ave in NYC
+- Went to Catholic school as a kid. Got expelled in sixth grade. Maybe that’s
+  why kids with disruptive behavioral disorders are my favorite patients
+- Went to junior high with Hall of Fame TE Tony Gonzalez
+- Was team captain of the #1 ranked high school football team in the nation my
+  senior year at Mater Dei
+- Tom Brady overthrew me at a UCLA football game. I was wide open. Would have
+  been a TD. Thanks a lot, Tom
+- I have 4 degrees in psychology — BA, two MAs, PhD — and I failed Psych 101 my
+  first year of college with an actual F. I still have the grade report
+- Turned down a postdoc offer from Harvard. My PhD advisor Jeff said no graduate
+  student has ever done that
+- Instead went to NIH for a postdoc studying the molecular genetics of
+  schizophrenia in Washington, DC
+- Was an Endowed Professor of Psychiatry at USC for several years — widely
+  considered the highest academic honor. Yes, from the kid who got expelled from
+  Catholic school and failed Psych 101
 
-## Current interests
+## Current interests — Luria
 
-I started learning with about _language Learning models_ or _LLMs_ during the
-pandemic. Like everyone, I was spending a lot time isolated. Coding has
-something I've alwasys loved doing but have never been very good at it. But
-because of the circumstances, i had extra time to learn to code in more depth
-and started to get hooked on it. A very small number of people were using them
-relative to now.
+I started exploring language learning models during the pandemic. I’d always
+loved coding but never been great at it. With more time, I started learning in
+depth and got hooked. Very few people were using these tools then.
 
-I continued to learn how to code and was trying to build littlel helper app that
-could automate my clinical work (report writing, analyzing a patient's
-neuropsych data). The tools just kept getting better and better and the model
-faster and smarter.
+I kept learning and tried to build a small helper app that could automate parts
+of my clinical work — report writing, analyzing neuropsych data. The tools kept
+getting better, faster, and smarter.
 
-Fast forward to early 2026, around April of this year. The system I was building
-was scaling in speed and intelligence the same way the field was, and I
-convinced myself that other neuropsychologits doing the ssame work by hand for
-hours and hours a day would benefit from using it too. but to build it for real
-as a real medical AI applicaiton, I would need funding.
+Fast forward to April 2026. The system I was building was scaling in speed and
+intelligence as fast as the field was. I realized other neuroneuropsychologists
+were doing the same work by hand for hours every day, and they would benefit
+from this too. To build it for real as a medical AI application, I’d need
+funding.
 
-So i basically stopped eerything i was doing, went underground, and worked on
-building Luria full time.
+So I stopped everything I was doing, went quiet, and worked on Luria full time.
 
 Luria turns a clinician’s prior report style and raw neuropsych PDFs into a
-private, AI-assisted report-generation workflow that saves 3–4 hours per
+private, AI-assisted report generation workflow. It saves 3–4 hours per
 evaluation while preserving clinical voice.
 
-It was a massive risk, and still is. But i believe in it so much i couldn't not
-do it. And 2026 has been paradigms shifting experience.
+It was a massive risk, and still is. I believe in it so much I couldn’t not do
+it. 2026 has been paradigm-shifting.
 
-I want to be able to use Luria to do things like take insurance and get
-reimbursed at a fair rate, and offer neuropsych evals to kids whose parent cant
-manage several thousandss of dollars out of pociet. So that's my latest
-obsession, getting Luria to market and embracing the technology.
+My goal with Luria is clear: enable fair reimbursement through insurance, and
+make high-quality neuropsych evaluations accessible to kids whose parents can’t
+afford several thousand dollars out of pocket.
 
-I know folks are worried what AI will do to society; that's why, for the first
-time, I share this personal information. AI is amazing and good and everyday its
-exciting to see who built what and all the amazing tools.
+I know people are worried about what AI will do to society. That’s why I’m
+sharing this publicly for the first time. AI is incredible, and every day it’s
+exciting to see what people are building. I’m choosing to build something that
+helps clinicians do better work and helps families get care.
 
 Joey
 
 Chief Neuropsychologist\
-**brainworkup**\
-CA License PSY29212\
-NY License XXXXX
+[**brainworkup**](https://brainworkup.org)\
+CA License PSY29212 \| NY License XXXXX
