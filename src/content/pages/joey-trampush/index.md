@@ -124,7 +124,7 @@ complex interactions between genetics and neuropsychology.
 
 - [Google Scholar](https://scholar.google.com/citations?user=uG4qu4IAAAAJ&hl=en)
 
-- **[CV]**(/joey-trampush/cv/)
+- [CV](/joey-trampush/cv/)
 
 ## Fun facts about me
 
