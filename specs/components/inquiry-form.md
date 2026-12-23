@@ -24,6 +24,15 @@ standalone form (`site.inquiryFormUrl`).
 - Validation is the browser's own (`required`, `type="email"`), plus a check
   that an answer is not only spaces, which Google rejects.
 
+## Spam
+
+The form has one honeypot: a "Website" field hidden off-screen, away from
+assistive technology and the tab order (`data-inquiry-trap`). If it has a value
+at submit, the page shows the same thank-you and does not call Google. It only
+covers submissions that go through the page's script: the no-JavaScript post and
+a bot posting straight to `formResponse` both bypass it. A stronger check
+(Cloudflare Turnstile behind a Pages Function) would have to happen on a server.
+
 Do not post into a hidden frame instead: Chrome fires `load` on a failed
 navigation too, so a blocked request looked like a success (found while
 building, Dec 2026).

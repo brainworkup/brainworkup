@@ -42,6 +42,12 @@ const short = [
       </label>
       <textarea id="inquiry-message" name={fields.message} rows="4" required class={`${field} resize-y`}></textarea>
     </div>
+    <!-- Honeypot: off-screen and hidden from assistive technology. A bot that
+         fills it gets the thank-you panel and nothing is sent to Google. -->
+    <div class="inquiry-trap" aria-hidden="true">
+      <label for="inquiry-website">Website</label>
+      <input id="inquiry-website" name="website" type="text" tabindex="-1" autocomplete="off" data-inquiry-trap />
+    </div>
     <!-- Google's own form sends these two with every response. -->
     <input type="hidden" name="fvv" value="1" />
     <input type="hidden" name="pageHistory" value="0" />
@@ -72,6 +78,15 @@ const short = [
 </div>
 
 <style>
+  /* Honeypot for bots: in the document, out of sight and out of the tab order. */
+  .inquiry-trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
   /* Browsers paint autofilled fields with their own pale ground; keep the theme's. */
   input:-webkit-autofill {
     -webkit-text-fill-color: var(--color-text);
@@ -89,6 +104,7 @@ const short = [
   if (root && form) {
     const button = form.querySelector("button");
     const controls = () => [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input, textarea")];
+    const trap = form.querySelector<HTMLInputElement>("[data-inquiry-trap]");
     const show = (name: "done" | "failed") => {
       form.hidden = true;
       const panel = root.querySelector<HTMLElement>(`[data-inquiry-${name}]`);
@@ -100,6 +116,11 @@ const short = [
     form.addEventListener("submit", async (event) => {
       // Fires only once the browser's own required-field check has passed.
       event.preventDefault();
+      // A filled honeypot means a bot. Show what a person sees and send nothing.
+      if (trap?.value) {
+        show("done");
+        return;
+      }
       // Google turns away an answer that is nothing but spaces, which the browser lets through.
       const blank = controls().find((el) => el.required && !el.value.trim());
       if (blank) {
