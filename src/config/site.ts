@@ -20,7 +20,7 @@ export const site = {
     fields: {
       firstName: "entry.2005620554",
       lastName: "entry.1803977352",
-      email: "entry.1045781291",
+      email: "entry.171980405",
       phone: "entry.1166974658",
       message: "entry.839337160",
     },
